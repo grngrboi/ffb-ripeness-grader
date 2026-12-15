@@ -1,0 +1,1351 @@
+id,average_pct,predicted,manual,status,check
+Belum Masak (1),19.39,over ripe,unripe,Misclassified,
+Belum Masak (2),14.0,over ripe,unripe,Misclassified,
+Belum Masak (3),14.07,over ripe,unripe,Misclassified,
+Belum Masak (4),17.43,over ripe,unripe,Misclassified,
+Belum Masak (5),0.07,unripe,unripe,OK,
+Belum Masak (6),0.45,unripe,unripe,OK,
+Belum Masak (7),1.27,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (8),0.58,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (9),0.44,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (10),0.81,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (11),0.11,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (12),0.07,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (13),0.36,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (14),0.13,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (15),0.91,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (16),3.28,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (17),0.71,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (18),0.28,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (19),2.4,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (20),0.94,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (21),3.2,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (22),2.21,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (23),0.41,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (24),0.74,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (25),0.31,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (26),0.6,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (27),0.05,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (28),0.35,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (29),0.43,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (30),0.3,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (31),0.47,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (32),0.1,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (33),0.27,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (34),3.05,over ripe,unripe,Misclassified,
+Belum Masak (35),0.93,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (36),0.46,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (37),0.49,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (38),2.03,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (39),0.42,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (40),0.4,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (41),1.93,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (42),0.41,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (43),0.22,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (44),0.13,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (45),0.11,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (46),1.21,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (47),1.76,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (48),3.12,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (49),0.3,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (50),0.51,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (51),2.4,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (52),3.07,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (53),1.39,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (54),3.2,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (55),1.85,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (56),0.36,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (57),0.28,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (58),1.52,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (59),1.48,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (60),2.44,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (61),3.32,over ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (62),0.27,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (64),0.31,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (65),0.48,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (66),0.81,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (67),0.38,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (68),0.08,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (69),0.1,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (70),0.13,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (71),0.15,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (72),0.4,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (73),0.47,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (74),0.59,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (75),0.34,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (76),0.08,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (77),0.1,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (78),0.14,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (79),0.02,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (80),0.27,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (81),0.27,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (82),3.58,over ripe,unripe,Misclassified,
+Belum Masak (83),0.03,unripe,unripe,OK,
+Belum Masak (84),21.57,over ripe,unripe,Misclassified,
+Belum Masak (85),5.31,over ripe,unripe,Misclassified,
+Belum Masak (86),3.73,over ripe,unripe,Misclassified,
+Belum Masak (87),10.05,over ripe,unripe,Misclassified,
+Belum Masak (88),5.09,over ripe,unripe,Misclassified,
+Belum Masak (89),9.29,over ripe,unripe,Misclassified,
+Belum Masak (90),21.48,over ripe,unripe,Misclassified,
+Belum Masak (91),7.6,over ripe,unripe,Misclassified,
+Belum Masak (92),0.06,unripe,unripe,OK,
+Belum Masak (93),0.0,unripe,unripe,OK,
+Belum Masak (94),4.34,over ripe,unripe,Misclassified,
+Belum Masak (95),11.1,over ripe,unripe,Misclassified,
+Belum Masak (96),0.16,unripe,unripe,OK,
+Belum Masak (97),0.03,unripe,unripe,OK,
+Belum Masak (98),1.48,unripe,unripe,OK,
+Belum Masak (99),5.01,over ripe,unripe,Misclassified,
+Belum Masak (100),1.89,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (101),2.48,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (102),0.83,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (103),2.35,ripe,unripe,Misclassified,
+Belum Masak (104),0.51,unripe,unripe,OK,
+Belum Masak (105),1.22,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (106),3.93,over ripe,unripe,Misclassified,
+Belum Masak (107),4.04,over ripe,unripe,Misclassified,
+Belum Masak (108),5.17,over ripe,unripe,Misclassified,
+Belum Masak (109),2.83,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (110),5.14,over ripe,unripe,Misclassified,
+Belum Masak (111),2.13,unripe,unripe,OK,
+Belum Masak (112),15.2,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (113),0.23,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (114),0.78,unripe,unripe,OK,
+Belum Masak (115),0.12,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (116),4.96,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (117),0.09,unripe,unripe,OK,
+Belum Masak (118),0.5,unripe,unripe,OK,
+Belum Masak (119),0.23,unripe,unripe,OK,
+Belum Masak (120),1.5,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (121),0.71,unripe,unripe,OK,
+Belum Masak (122),2.76,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (123),1.25,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (124),0.19,unripe,unripe,OK,
+Belum Masak (125),1.03,unripe,unripe,OK,
+Belum Masak (126),3.64,over ripe,unripe,Misclassified,
+Belum Masak (127),2.67,ripe,unripe,Misclassified,
+Belum Masak (128),0.15,unripe,unripe,OK,
+Belum Masak (129),1.84,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (130),0.19,unripe,unripe,OK,
+Belum Masak (131),0.3,unripe,unripe,OK,
+Belum Masak (133),0.35,unripe,unripe,OK,
+Belum Masak (134),0.3,unripe,unripe,OK,
+Belum Masak (135),0.38,unripe,unripe,OK,
+Belum Masak (136),0.03,unripe,unripe,OK,
+Belum Masak (137),0.23,unripe,unripe,OK,
+Belum Masak (138),0.01,unripe,unripe,OK,
+Belum Masak (139),10.44,over ripe,unripe,Misclassified,
+Belum Masak (140),0.84,unripe,unripe,OK,
+Belum Masak (141),1.4,unripe,unripe,OK,
+Belum Masak (142),0.3,unripe,unripe,OK,
+Belum Masak (143),0.23,unripe,unripe,OK,
+Belum Masak (144),0.81,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (145),1.23,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (146),0.66,unripe,unripe,OK,
+Belum Masak (147),0.63,unripe,unripe,OK,
+Belum Masak (148),2.9,ripe,unripe,Misclassified,
+Belum Masak (149),0.5,unripe,unripe,OK,
+Belum Masak (150),0.44,unripe,unripe,OK,
+Belum Masak (151),0.2,unripe,unripe,OK,
+Belum Masak (152),2.03,unripe,unripe,OK,
+Belum Masak (153),7.49,over ripe,unripe,Misclassified,
+Belum Masak (154),4.99,over ripe,unripe,Misclassified,
+Belum Masak (155),5.62,over ripe,unripe,Misclassified,
+Belum Masak (156),0.14,unripe,unripe,OK,
+Belum Masak (157),1.27,unripe,unripe,OK,
+Belum Masak (158),0.65,unripe,unripe,OK,
+Belum Masak (159),0.03,unripe,unripe,OK,
+Belum Masak (160),1.52,unripe,unripe,OK,
+Belum Masak (161),3.59,over ripe,unripe,Misclassified,
+Belum Masak (162),4.37,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (163),2.11,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (164),0.79,unripe,unripe,OK,
+Belum Masak (165),0.88,unripe,unripe,OK,
+Belum Masak (166),0.29,unripe,unripe,OK,
+Belum Masak (167),0.25,unripe,unripe,OK,
+Belum Masak (168),9.87,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (169),1.8,unripe,unripe,OK,
+Belum Masak (170),0.48,unripe,unripe,OK,
+Belum Masak (171),0.71,unripe,unripe,OK,
+Belum Masak (172),1.28,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (173),2.43,ripe,unripe,Misclassified,
+Belum Masak (174),3.4,over ripe,unripe,Misclassified,
+Belum Masak (175),0.39,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (176),2.61,ripe,unripe,Misclassified,
+Belum Masak (177),12.14,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (178),5.07,over ripe,unripe,Misclassified,
+Belum Masak (179),2.31,ripe,unripe,Misclassified,
+Belum Masak (180),0.8,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (181),2.15,unripe,unripe,OK,
+Belum Masak (182),4.21,over ripe,unripe,Misclassified,
+Belum Masak (183),3.0,over ripe,unripe,Misclassified,
+Belum Masak (184),5.58,over ripe,unripe,Misclassified,
+Belum Masak (185),7.06,over ripe,unripe,Misclassified,
+Belum Masak (186),0.51,unripe,unripe,OK,
+Belum Masak (187),4.85,over ripe,unripe,Misclassified,
+Belum Masak (188),3.25,over ripe,unripe,Misclassified,
+Belum Masak (189),0.95,unripe,unripe,OK,
+Belum Masak (190),0.24,unripe,unripe,OK,
+Belum Masak (191),1.59,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (192),2.14,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (193),0.99,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (194),0.71,unripe,unripe,OK,
+Belum Masak (195),1.39,unripe,unripe,OK,
+Belum Masak (196),0.73,unripe,unripe,OK,
+Belum Masak (197),15.26,over ripe,unripe,Misclassified,
+Belum Masak (198),3.27,over ripe,unripe,Misclassified,
+Belum Masak (199),0.33,unripe,unripe,OK,
+Belum Masak (201),13.55,over ripe,unripe,Misclassified,
+Belum Masak (202),3.14,over ripe,unripe,Misclassified,
+Belum Masak (203),1.34,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (204),10.11,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (205),9.01,over ripe,unripe,Misclassified,
+Belum Masak (207),10.11,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (208),0.99,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (209),1.45,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (210),2.31,ripe,unripe,Misclassified,
+Belum Masak (211),4.42,over ripe,unripe,Misclassified,
+Belum Masak (212),1.8,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (213),4.18,over ripe,unripe,Misclassified,
+Belum Masak (214),2.95,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (215),2.83,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (216),2.29,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (217),2.3,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (218),4.53,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (219),3.42,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (220),2.41,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (221),2.42,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (222),1.59,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (223),12.67,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (224),1.75,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (225),1.29,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (226),5.31,over ripe,unripe,Misclassified,
+Belum Masak (227),2.19,unripe,unripe,OK,
+Belum Masak (228),2.45,ripe,unripe,Misclassified,
+Belum Masak (229),5.79,over ripe,unripe,Misclassified,
+Belum Masak (230),5.06,over ripe,unripe,Misclassified,
+Belum Masak (231),1.15,unripe,unripe,OK,
+Belum Masak (232),2.42,ripe,unripe,Misclassified,
+Belum Masak (233),3.06,over ripe,unripe,Misclassified,
+Belum Masak (234),1.94,unripe,unripe,OK,
+Belum Masak (235),0.84,unripe,unripe,OK,
+Belum Masak (236),3.43,over ripe,unripe,Misclassified,
+Belum Masak (237),1.82,unripe,unripe,OK,
+Belum Masak (238),1.3,unripe,unripe,OK,
+Belum Masak (239),2.53,ripe,unripe,Misclassified,
+Belum Masak (240),9.03,over ripe,unripe,Misclassified,
+Belum Masak (241),0.39,unripe,unripe,OK,
+Belum Masak (242),0.51,unripe,unripe,OK,
+Belum Masak (243),1.93,unripe,unripe,OK,
+Belum Masak (244),1.65,unripe,unripe,OK,
+Belum Masak (245),2.38,ripe,unripe,Misclassified,
+Belum Masak (246),10.68,over ripe,unripe,Misclassified,
+Belum Masak (247),2.57,ripe,unripe,Misclassified,
+Belum Masak (248),1.99,unripe,unripe,OK,
+Belum Masak (249),2.61,ripe,unripe,Misclassified,
+Belum Masak (250),0.4,unripe,unripe,OK,
+Belum Masak (251),1.13,unripe,unripe,OK,
+Belum Masak (252),2.42,ripe,unripe,Misclassified,
+Belum Masak (253),0.77,unripe,unripe,OK,
+Belum Masak (254),8.18,over ripe,unripe,Misclassified,
+Belum Masak (255),14.32,over ripe,unripe,Misclassified,
+Belum Masak (256),11.24,over ripe,unripe,Misclassified,
+Belum Masak (257),2.15,unripe,unripe,OK,
+Belum Masak (258),1.66,unripe,unripe,OK,
+Belum Masak (259),5.85,over ripe,unripe,Misclassified,
+Belum Masak (260),3.44,over ripe,unripe,Misclassified,
+Belum Masak (261),2.47,ripe,unripe,Misclassified,
+Belum Masak (262),1.12,unripe,unripe,OK,
+Belum Masak (263),6.71,over ripe,unripe,Misclassified,
+Belum Masak (264),8.74,over ripe,unripe,Misclassified,
+Belum Masak (265),17.35,over ripe,unripe,Misclassified,
+Belum Masak (266),18.56,over ripe,unripe,Misclassified,
+Belum Masak (267),9.29,over ripe,unripe,Misclassified,
+Belum Masak (268),21.18,over ripe,unripe,Misclassified,
+Belum Masak (269),2.71,ripe,unripe,Misclassified,
+Belum Masak (270),1.32,unripe,unripe,OK,
+Belum Masak (271),7.92,over ripe,unripe,Misclassified,
+Belum Masak (272),2.86,ripe,unripe,Misclassified,
+Belum Masak (273),3.44,over ripe,unripe,Misclassified,
+Belum Masak (274),3.99,over ripe,unripe,Misclassified,
+Belum Masak (275),0.62,unripe,unripe,OK,
+Belum Masak (276),2.43,ripe,unripe,Misclassified,
+Belum Masak (277),1.63,unripe,unripe,OK,
+Belum Masak (278),2.64,ripe,unripe,Misclassified,
+Belum Masak (279),0.0,unripe,unripe,OK,
+Belum Masak (280),2.07,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (281),1.37,unripe,unripe,OK,
+Belum Masak (282),2.4,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (283),1.15,unripe,unripe,OK,
+Belum Masak (284),3.25,over ripe,unripe,Misclassified,
+Belum Masak (285),0.97,unripe,unripe,OK,
+Belum Masak (286),3.3,over ripe,unripe,Misclassified,
+Belum Masak (287),4.48,over ripe,unripe,Misclassified,
+Belum Masak (288),3.14,over ripe,unripe,Misclassified,
+Belum Masak (289),4.26,over ripe,unripe,Misclassified,
+Belum Masak (290),4.1,over ripe,unripe,Misclassified,
+Belum Masak (291),16.05,over ripe,unripe,Misclassified,
+Belum Masak (292),7.77,over ripe,unripe,Misclassified,
+Belum Masak (293),6.24,over ripe,unripe,Misclassified,
+Belum Masak (294),1.45,unripe,unripe,OK,
+Belum Masak (295),4.08,over ripe,unripe,Misclassified,
+Belum Masak (296),3.05,over ripe,unripe,Misclassified,
+Belum Masak (297),3.26,over ripe,unripe,Misclassified,
+Belum Masak (298),5.89,over ripe,unripe,Misclassified,
+Belum Masak (299),6.34,over ripe,unripe,Misclassified,
+Belum Masak (300),7.61,over ripe,unripe,Misclassified,
+Belum Masak (301),6.84,over ripe,unripe,Misclassified,
+Belum Masak (302),0.02,unripe,unripe,OK,
+Belum Masak (303),0.11,unripe,unripe,OK,
+Belum Masak (304),0.07,unripe,unripe,OK,
+Belum Masak (306),6.32,over ripe,unripe,Misclassified,
+Belum Masak (307),9.21,over ripe,unripe,Misclassified,
+Belum Masak (308),1.03,unripe,unripe,OK,
+Belum Masak (309),1.22,unripe,unripe,OK,
+Belum Masak (310),2.12,unripe,unripe,OK,
+Belum Masak (312),0.96,unripe,unripe,OK,
+Belum Masak (313),0.79,unripe,unripe,OK,
+Belum Masak (314),1.82,unripe,unripe,OK,
+Belum Masak (315),0.49,unripe,unripe,OK,
+Belum Masak (316),0.25,unripe,unripe,OK,
+Belum Masak (317),4.68,over ripe,unripe,Misclassified,
+Belum Masak (318),3.27,over ripe,unripe,Misclassified,
+Belum Masak (319),0.57,unripe,unripe,OK,
+Belum Masak (320),1.1,unripe,unripe,OK,
+Belum Masak (321),9.56,over ripe,unripe,Misclassified,
+Belum Masak (322),7.87,over ripe,unripe,Misclassified,
+Belum Masak (323),8.33,over ripe,unripe,Misclassified,
+Belum Masak (324),2.11,unripe,unripe,OK,
+Belum Masak (325),0.52,unripe,unripe,OK,
+Belum Masak (326),0.1,unripe,unripe,OK,
+Belum Masak (327),0.39,unripe,unripe,OK,
+Belum Masak (328),0.4,unripe,unripe,OK,
+Belum Masak (329),0.84,unripe,unripe,OK,
+Belum Masak (330),19.39,over ripe,unripe,Misclassified,
+Belum Masak (331),14.0,over ripe,unripe,Misclassified,
+Belum Masak (332),14.07,over ripe,unripe,Misclassified,
+Belum Masak (333),17.43,over ripe,unripe,Misclassified,
+Belum Masak (334),1.29,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (335),6.02,over ripe,unripe,Misclassified,
+Belum Masak (336),9.47,over ripe,unripe,Misclassified,
+Belum Masak (337),2.13,unripe,unripe,OK,
+Belum Masak (338),5.14,over ripe,unripe,Misclassified,
+Belum Masak (339),0.8,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (340),0.46,unripe,unripe,OK,
+Belum Masak (341),2.29,ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (342),0.46,unripe,unripe,OK,
+Belum Masak (343),12.37,over ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Belum Masak (344),1.48,unripe,unripe,OK,
+Belum Masak (345),0.07,unripe,unripe,OK,
+Belum Masak (346),0.39,unripe,unripe,OK,
+Belum Masak (348),0.09,unripe,unripe,OK,
+Belum Masak (349),5.13,over ripe,unripe,Misclassified,
+Belum Masak (350),1.17,unripe,unripe,OK,
+Belum Masak (351),0.0,unripe,unripe,OK,
+Belum Masak (352),4.21,over ripe,unripe,Misclassified,
+Belum Masak (353),0.3,unripe,unripe,OK,
+Belum Masak (354),0.15,unripe,unripe,OK,
+Belum Masak (355),0.09,unripe,unripe,OK,
+Belum Masak (356),0.61,unripe,unripe,OK,
+Belum Masak (357),0.34,unripe,unripe,OK,
+Belum Masak (358),2.19,unripe,unripe,OK,
+Belum Masak (359),2.45,ripe,unripe,Misclassified,
+Belum Masak (360),5.79,over ripe,unripe,Misclassified,
+Belum Masak (361),5.06,over ripe,unripe,Misclassified,
+Belum Masak (362),1.15,unripe,unripe,OK,
+Belum Masak (363),2.42,ripe,unripe,Misclassified,
+Belum Masak (364),3.06,over ripe,unripe,Misclassified,
+Belum Masak (365),1.94,unripe,unripe,OK,
+Belum Masak (366),0.84,unripe,unripe,OK,
+Belum Masak (367),3.43,over ripe,unripe,Misclassified,
+Belum Masak (368),1.82,unripe,unripe,OK,
+Belum Masak (369),1.3,unripe,unripe,OK,
+Belum Masak (370),2.53,ripe,unripe,Misclassified,
+Belum Masak (371),0.39,unripe,unripe,OK,
+Belum Masak (372),0.51,unripe,unripe,OK,
+Belum Masak (373),1.93,unripe,unripe,OK,
+Belum Masak (374),1.65,unripe,unripe,OK,
+Belum Masak (375),2.38,ripe,unripe,Misclassified,
+Belum Masak (376),10.68,over ripe,unripe,Misclassified,
+Belum Masak (377),2.57,ripe,unripe,Misclassified,
+Belum Masak (378),1.99,unripe,unripe,OK,
+Belum Masak (379),2.61,ripe,unripe,Misclassified,
+Belum Masak (380),0.4,unripe,unripe,OK,
+Belum Masak (381),1.13,unripe,unripe,OK,
+Belum Masak (382),2.42,ripe,unripe,Misclassified,
+Belum Masak (383),0.77,unripe,unripe,OK,
+Belum Masak (384),8.18,over ripe,unripe,Misclassified,
+Belum Masak (385),14.32,over ripe,unripe,Misclassified,
+Belum Masak (386),11.24,over ripe,unripe,Misclassified,
+Belum Masak (387),2.15,unripe,unripe,OK,
+Belum Masak (388),1.66,unripe,unripe,OK,
+Belum Masak (389),5.85,over ripe,unripe,Misclassified,
+Belum Masak (390),3.44,over ripe,unripe,Misclassified,
+Belum Masak (391),2.47,ripe,unripe,Misclassified,
+Belum Masak (392),1.12,unripe,unripe,OK,
+Belum Masak (393),6.71,over ripe,unripe,Misclassified,
+Belum Masak (395),17.35,over ripe,unripe,Misclassified,
+Belum Masak (396),18.56,over ripe,unripe,Misclassified,
+Belum Masak (397),9.29,over ripe,unripe,Misclassified,
+Belum Masak (398),21.18,over ripe,unripe,Misclassified,
+Belum Masak (399),2.71,ripe,unripe,Misclassified,
+Belum Masak (400),1.32,unripe,unripe,OK,
+Belum Masak (401),7.92,over ripe,unripe,Misclassified,
+Belum Masak (402),2.86,ripe,unripe,Misclassified,
+Belum Masak (403),3.44,over ripe,unripe,Misclassified,
+Belum Masak (404),3.99,over ripe,unripe,Misclassified,
+Belum Masak (405),0.62,unripe,unripe,OK,
+Belum Masak (406),2.4,ripe,unripe,Misclassified,
+Belum Masak (407),2.43,ripe,unripe,Misclassified,
+Belum Masak (408),1.63,unripe,unripe,OK,
+Belum Masak (409),2.64,ripe,unripe,Misclassified,
+Belum Masak (410),0.0,unripe,unripe,OK,
+Belum Masak (411),2.07,unripe,unripe,OK,black or white bars at the edges were ignored
+Belum Masak (412),1.37,unripe,unripe,OK,
+Belum Masak (413),2.4,ripe,unripe,Misclassified,black or white bars at the edges were ignored
+Belum Masak (414),1.15,unripe,unripe,OK,
+Belum Masak (415),3.25,over ripe,unripe,Misclassified,
+Belum Masak (416),0.97,unripe,unripe,OK,
+Belum Masak (417),3.3,over ripe,unripe,Misclassified,
+Belum Masak (418),4.48,over ripe,unripe,Misclassified,
+Belum Masak (419),3.14,over ripe,unripe,Misclassified,
+Belum Masak (420),4.26,over ripe,unripe,Misclassified,
+Belum Masak (421),4.1,over ripe,unripe,Misclassified,
+Belum Masak (422),16.05,over ripe,unripe,Misclassified,
+Belum Masak (423),7.77,over ripe,unripe,Misclassified,
+Belum Masak (424),6.24,over ripe,unripe,Misclassified,
+Belum Masak (425),1.45,unripe,unripe,OK,
+Belum Masak (426),4.08,over ripe,unripe,Misclassified,
+Belum Masak (427),3.05,over ripe,unripe,Misclassified,
+Belum Masak (428),3.26,over ripe,unripe,Misclassified,
+Belum Masak (429),5.89,over ripe,unripe,Misclassified,
+Belum Masak (430),6.34,over ripe,unripe,Misclassified,
+Belum Masak (431),7.61,over ripe,unripe,Misclassified,
+Belum Masak (432),6.84,over ripe,unripe,Misclassified,
+Belum Masak (433),0.02,unripe,unripe,OK,
+Belum Masak (434),0.11,unripe,unripe,OK,
+Belum Masak (435),0.07,unripe,unripe,OK,
+Belum Masak (436),1.88,unripe,unripe,OK,
+Belum Masak (437),6.32,over ripe,unripe,Misclassified,
+Belum Masak (438),9.21,over ripe,unripe,Misclassified,
+Belum Masak (439),1.03,unripe,unripe,OK,
+Belum Masak (440),1.22,unripe,unripe,OK,
+Belum Masak (441),2.12,unripe,unripe,OK,
+Belum Masak (442),1.48,unripe,unripe,OK,
+Belum Masak (443),0.96,unripe,unripe,OK,
+Belum Masak (445),1.82,unripe,unripe,OK,
+Belum Masak (446),0.49,unripe,unripe,OK,
+Belum Masak (447),0.25,unripe,unripe,OK,
+Belum Masak (448),4.68,over ripe,unripe,Misclassified,
+Belum Masak (449),3.27,over ripe,unripe,Misclassified,
+Belum Masak (450),0.57,unripe,unripe,OK,
+Belum Masak (451),1.1,unripe,unripe,OK,
+Belum Masak (453),7.87,over ripe,unripe,Misclassified,
+Belum Masak (454),8.33,over ripe,unripe,Misclassified,
+Belum Masak (455),2.11,unripe,unripe,OK,
+Belum Masak (456),0.52,unripe,unripe,OK,
+Belum Masak (457),0.1,unripe,unripe,OK,
+Belum Masak (458),0.39,unripe,unripe,OK,
+Belum Masak (459),0.4,unripe,unripe,OK,
+Belum Masak (460),0.84,unripe,unripe,OK,
+Masak (1),8.95,over ripe,ripe,Misclassified,
+Masak (2),14.87,over ripe,ripe,Misclassified,
+Masak (5),5.13,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (7),1.02,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (8),7.3,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (9),7.61,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (10),8.56,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (11),3.88,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (12),1.8,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (13),3.3,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (14),4.08,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (16),2.83,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (17),2.51,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (18),2.9,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (19),2.38,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (20),0.1,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (21),7.88,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (22),3.02,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (23),6.05,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (24),4.11,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (25),2.21,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (26),6.97,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (27),4.46,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (28),2.75,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (29),0.52,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (30),7.93,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (31),5.38,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (32),4.76,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (33),2.89,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (34),0.98,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (35),0.58,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (36),0.77,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (37),1.35,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (38),2.36,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (39),2.36,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (40),1.54,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (41),1.32,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (42),6.2,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (43),1.6,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (44),1.55,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (45),0.31,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (46),1.27,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (47),0.3,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (48),0.46,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (49),8.17,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (50),0.2,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (51),5.09,over ripe,ripe,Misclassified,
+Masak (52),5.14,over ripe,ripe,Misclassified,
+Masak (53),4.4,over ripe,ripe,Misclassified,
+Masak (54),7.91,over ripe,ripe,Misclassified,
+Masak (55),2.45,ripe,ripe,OK,
+Masak (56),12.82,over ripe,ripe,Misclassified,
+Masak (57),10.68,over ripe,ripe,Misclassified,
+Masak (58),12.16,over ripe,ripe,Misclassified,
+Masak (59),10.59,over ripe,ripe,Misclassified,
+Masak (60),3.88,over ripe,ripe,Misclassified,
+Masak (61),8.98,over ripe,ripe,Misclassified,
+Masak (62),10.97,over ripe,ripe,Misclassified,
+Masak (63),12.25,over ripe,ripe,Misclassified,
+Masak (64),11.14,over ripe,ripe,Misclassified,
+Masak (65),14.46,over ripe,ripe,Misclassified,
+Masak (66),0.66,unripe,ripe,Misclassified,
+Masak (67),6.73,over ripe,ripe,Misclassified,
+Masak (68),28.41,over ripe,ripe,Misclassified,
+Masak (69),5.6,over ripe,ripe,Misclassified,
+Masak (70),19.87,over ripe,ripe,Misclassified,
+Masak (71),29.76,over ripe,ripe,Misclassified,
+Masak (72),7.06,over ripe,ripe,Misclassified,
+Masak (73),2.44,ripe,ripe,OK,
+Masak (74),10.09,over ripe,ripe,Misclassified,
+Masak (75),39.45,over ripe,ripe,Misclassified,
+Masak (77),27.16,over ripe,ripe,Misclassified,
+Masak (78),29.29,over ripe,ripe,Misclassified,
+Masak (79),28.65,over ripe,ripe,Misclassified,
+Masak (80),12.66,over ripe,ripe,Misclassified,
+Masak (81),5.98,over ripe,ripe,Misclassified,
+Masak (82),12.55,over ripe,ripe,Misclassified,
+Masak (83),17.55,over ripe,ripe,Misclassified,
+Masak (84),28.55,over ripe,ripe,Misclassified,
+Masak (85),10.87,over ripe,ripe,Misclassified,
+Masak (86),23.14,over ripe,ripe,Misclassified,
+Masak (87),11.89,over ripe,ripe,Misclassified,
+Masak (88),5.72,over ripe,ripe,Misclassified,
+Masak (89),7.06,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (90),10.72,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (91),5.63,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (92),5.13,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (93),4.46,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (94),5.14,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (95),2.13,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (96),2.83,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (97),1.86,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (98),2.28,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (99),6.76,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (100),7.52,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (101),10.1,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (102),15.61,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (103),8.26,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (104),1.14,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (105),1.02,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (106),1.57,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (107),2.16,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (108),1.81,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (109),5.16,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (110),3.4,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (111),1.99,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (112),2.37,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (113),2.4,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (114),4.75,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (115),4.37,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (116),5.18,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (117),3.61,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (118),4.1,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (119),2.84,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (120),11.41,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (121),4.34,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (126),7.61,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (130),13.59,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (138),3.88,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (139),2.25,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (140),2.16,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (141),3.92,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (142),4.29,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (143),6.83,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (144),5.78,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (145),5.85,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (149),7.0,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (150),7.89,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (151),10.35,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (152),10.97,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (153),11.34,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (157),1.61,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (159),1.53,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (161),2.2,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (166),5.06,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (167),4.55,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (170),2.62,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (173),2.79,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (174),2.83,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (181),3.54,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (182),5.46,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (183),2.77,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (184),2.9,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (187),1.75,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (188),3.04,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (190),2.59,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (191),2.9,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (192),4.54,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (193),2.38,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (194),2.53,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (195),3.53,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (197),0.1,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (198),0.11,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (199),0.24,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (200),0.16,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (201),0.24,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (202),0.33,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (203),0.36,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (204),10.7,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (205),7.88,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (206),9.55,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (207),9.95,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (208),9.02,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (209),8.11,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (210),8.31,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (211),9.97,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (212),10.07,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (213),11.14,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (214),12.99,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (215),3.02,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (216),5.46,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (217),4.91,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (218),5.27,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (219),6.2,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (220),5.12,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (221),3.88,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (222),4.25,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (223),3.57,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (224),3.71,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (225),6.08,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (226),6.35,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (227),6.41,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (228),6.05,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (229),6.4,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (230),4.11,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (231),3.38,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (233),3.28,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (234),2.9,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (235),2.37,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (236),2.21,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (237),5.79,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (238),4.49,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (239),4.14,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (240),6.97,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (241),4.92,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (242),1.23,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (243),6.83,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (244),7.93,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (245),5.65,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (246),4.61,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (247),5.38,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (248),5.43,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (249),5.09,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (250),2.67,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (251),2.96,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (252),2.86,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (253),2.45,ripe,ripe,OK,black or white bars at the edges were ignored
+Masak (254),1.57,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (255),10.19,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (256),0.26,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (257),5.84,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (258),11.91,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (259),6.49,over ripe,ripe,Misclassified,
+Masak (260),10.64,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (261),14.2,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (262),8.78,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (263),8.41,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (264),3.81,over ripe,ripe,Misclassified,
+Masak (265),1.98,unripe,ripe,Misclassified,
+Masak (266),6.83,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (267),6.24,over ripe,ripe,Misclassified,
+Masak (268),2.51,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (269),5.73,over ripe,ripe,Misclassified,
+Masak (270),1.1,unripe,ripe,Misclassified,
+Masak (271),3.53,over ripe,ripe,Misclassified,
+Masak (272),6.75,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (273),11.48,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (274),11.78,over ripe,ripe,Misclassified,
+Masak (275),17.74,over ripe,ripe,Misclassified,
+Masak (276),7.85,over ripe,ripe,Misclassified,
+Masak (277),9.86,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (278),9.97,over ripe,ripe,Misclassified,
+Masak (279),12.64,over ripe,ripe,Misclassified,
+Masak (280),8.26,over ripe,ripe,Misclassified,
+Masak (281),8.45,over ripe,ripe,Misclassified,
+Masak (282),9.08,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (283),7.81,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (284),2.54,ripe,ripe,OK,
+Masak (285),2.0,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (286),8.0,over ripe,ripe,Misclassified,
+Masak (288),33.32,over ripe,ripe,Misclassified,
+Masak (289),10.61,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (290),9.79,over ripe,ripe,Misclassified,
+Masak (291),6.52,over ripe,ripe,Misclassified,
+Masak (292),12.83,over ripe,ripe,Misclassified,
+Masak (293),3.59,over ripe,ripe,Misclassified,
+Masak (294),9.86,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (295),12.01,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (296),3.08,over ripe,ripe,Misclassified,
+Masak (297),1.57,unripe,ripe,Misclassified,
+Masak (298),1.68,unripe,ripe,Misclassified,
+Masak (299),7.72,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (300),2.24,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (301),1.12,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (302),3.86,over ripe,ripe,Misclassified,
+Masak (303),4.05,over ripe,ripe,Misclassified,
+Masak (304),4.31,over ripe,ripe,Misclassified,
+Masak (305),4.22,over ripe,ripe,Misclassified,
+Masak (306),3.9,over ripe,ripe,Misclassified,
+Masak (307),4.08,over ripe,ripe,Misclassified,
+Masak (308),3.91,over ripe,ripe,Misclassified,
+Masak (309),3.43,over ripe,ripe,Misclassified,
+Masak (310),2.01,unripe,ripe,Misclassified,
+Masak (311),9.43,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (312),7.04,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (313),8.17,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (314),6.58,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (315),21.46,over ripe,ripe,Misclassified,
+Masak (316),22.46,over ripe,ripe,Misclassified,
+Masak (317),23.15,over ripe,ripe,Misclassified,
+Masak (318),8.84,over ripe,ripe,Misclassified,
+Masak (319),6.77,over ripe,ripe,Misclassified,
+Masak (320),8.35,over ripe,ripe,Misclassified,
+Masak (321),6.2,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (322),6.8,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (323),11.16,over ripe,ripe,Misclassified,
+Masak (324),19.14,over ripe,ripe,Misclassified,
+Masak (325),10.51,over ripe,ripe,Misclassified,
+Masak (326),4.17,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (327),12.0,over ripe,ripe,Misclassified,
+Masak (328),7.91,over ripe,ripe,Misclassified,
+Masak (329),5.73,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (330),3.96,over ripe,ripe,Misclassified,
+Masak (331),5.84,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (332),4.06,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (333),2.85,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (334),13.58,over ripe,ripe,Misclassified,
+Masak (335),12.42,over ripe,ripe,Misclassified,
+Masak (336),2.78,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (337),1.74,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (338),3.0,over ripe,ripe,Misclassified,
+Masak (339),3.95,over ripe,ripe,Misclassified,
+Masak (340),3.24,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (341),12.46,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (342),5.81,over ripe,ripe,Misclassified,
+Masak (343),11.44,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (344),3.11,over ripe,ripe,Misclassified,
+Masak (345),2.51,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (346),2.83,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (347),6.12,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (348),1.65,unripe,ripe,Misclassified,
+Masak (349),0.37,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (350),4.03,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (351),0.52,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (352),5.74,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (353),1.0,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (354),3.08,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (355),7.41,over ripe,ripe,Misclassified,
+Masak (356),1.5,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (357),4.22,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (358),1.03,unripe,ripe,Misclassified,
+Masak (359),8.17,over ripe,ripe,Misclassified,
+Masak (360),21.28,over ripe,ripe,Misclassified,
+Masak (361),4.53,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (362),17.96,over ripe,ripe,Misclassified,
+Masak (363),3.85,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (364),13.27,over ripe,ripe,Misclassified,
+Masak (365),18.11,over ripe,ripe,Misclassified,
+Masak (366),12.49,over ripe,ripe,Misclassified,
+Masak (367),3.03,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (368),5.39,over ripe,ripe,Misclassified,
+Masak (369),4.27,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (370),9.7,over ripe,ripe,Misclassified,
+Masak (371),11.16,over ripe,ripe,Misclassified,
+Masak (372),8.51,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (373),8.34,over ripe,ripe,Misclassified,
+Masak (374),9.59,over ripe,ripe,Misclassified,
+Masak (375),15.32,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (376),30.34,over ripe,ripe,Misclassified,
+Masak (377),2.53,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (378),3.13,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (379),19.69,over ripe,ripe,Misclassified,
+Masak (380),10.6,over ripe,ripe,Misclassified,
+Masak (381),2.04,unripe,ripe,Misclassified,
+Masak (382),8.33,over ripe,ripe,Misclassified,
+Masak (383),10.13,over ripe,ripe,Misclassified,
+Masak (384),7.6,over ripe,ripe,Misclassified,
+Masak (385),12.39,over ripe,ripe,Misclassified,
+Masak (386),21.57,over ripe,ripe,Misclassified,
+Masak (387),1.1,unripe,ripe,Misclassified,
+Masak (388),14.13,over ripe,ripe,Misclassified,
+Masak (389),5.83,over ripe,ripe,Misclassified,
+Masak (390),7.16,over ripe,ripe,Misclassified,
+Masak (391),15.31,over ripe,ripe,Misclassified,
+Masak (392),4.66,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (393),2.64,ripe,ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (394),20.83,over ripe,ripe,Misclassified,
+Masak (395),15.7,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (396),7.59,over ripe,ripe,Misclassified,
+Masak (397),4.91,over ripe,ripe,Misclassified,
+Masak (398),15.06,over ripe,ripe,Misclassified,
+Masak (399),33.44,over ripe,ripe,Misclassified,
+Masak (400),1.34,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (401),8.61,over ripe,ripe,Misclassified,
+Masak (402),7.52,over ripe,ripe,Misclassified,
+Masak (403),8.96,over ripe,ripe,Misclassified,
+Masak (404),10.08,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (405),7.06,over ripe,ripe,Misclassified,
+Masak (406),34.66,over ripe,ripe,Misclassified,
+Masak (408),6.43,over ripe,ripe,Misclassified,
+Masak (410),3.84,over ripe,ripe,Misclassified,
+Masak (415),4.34,over ripe,ripe,Misclassified,
+Masak (419),9.6,over ripe,ripe,Misclassified,
+Masak (421),9.64,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (429),2.16,unripe,ripe,Misclassified,
+Masak (431),15.7,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (433),6.59,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (435),5.47,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (436),10.16,over ripe,ripe,Misclassified,
+Masak (437),17.38,over ripe,ripe,Misclassified,
+Masak (438),16.06,over ripe,ripe,Misclassified,
+Masak (439),4.15,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (440),18.48,over ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Masak (441),5.9,over ripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (442),15.51,over ripe,ripe,Misclassified,
+Masak (443),19.13,over ripe,ripe,Misclassified,
+Masak (444),16.08,over ripe,ripe,Misclassified,
+Masak (445),21.14,over ripe,ripe,Misclassified,
+Masak (446),0.0,unripe,ripe,Misclassified,
+Masak (447),0.19,unripe,ripe,Misclassified,
+Masak (448),0.06,unripe,ripe,Misclassified,
+Masak (449),5.18,over ripe,ripe,Misclassified,
+Masak (450),17.6,over ripe,ripe,Misclassified,
+Masak (452),12.53,over ripe,ripe,Misclassified,
+Masak (453),8.62,over ripe,ripe,Misclassified,
+Masak (454),9.61,over ripe,ripe,Misclassified,
+Masak (455),12.9,over ripe,ripe,Misclassified,
+Masak (456),5.4,over ripe,ripe,Misclassified,
+Masak (458),14.05,over ripe,ripe,Misclassified,
+Masak (459),28.36,over ripe,ripe,Misclassified,
+Masak (460),18.11,over ripe,ripe,Misclassified,
+Masak (461),14.09,over ripe,ripe,Misclassified,
+Masak (462),41.81,over ripe,ripe,Misclassified,
+Masak (463),29.9,over ripe,ripe,Misclassified,
+Masak (464),34.55,over ripe,ripe,Misclassified,
+Masak (465),40.82,over ripe,ripe,Misclassified,
+Masak (466),12.82,over ripe,ripe,Misclassified,
+Masak (467),18.59,over ripe,ripe,Misclassified,
+Masak (468),22.1,over ripe,ripe,Misclassified,
+Masak (469),31.64,over ripe,ripe,Misclassified,
+Masak (470),36.27,over ripe,ripe,Misclassified,
+Masak (471),22.99,over ripe,ripe,Misclassified,
+Masak (472),29.38,over ripe,ripe,Misclassified,
+Masak (473),3.75,over ripe,ripe,Misclassified,
+Masak (475),7.02,over ripe,ripe,Misclassified,
+Masak (476),0.4,unripe,ripe,Misclassified,
+Masak (477),0.32,unripe,ripe,Misclassified,
+Masak (478),1.12,unripe,ripe,Misclassified,
+Masak (479),10.42,over ripe,ripe,Misclassified,
+Masak (480),10.28,over ripe,ripe,Misclassified,
+Masak (481),1.59,unripe,ripe,Misclassified,black or white bars at the edges were ignored
+Masak (482),0.34,unripe,ripe,Misclassified,
+Masak (483),8.96,over ripe,ripe,Misclassified,
+Masak (484),8.31,over ripe,ripe,Misclassified,
+Masak (485),8.76,over ripe,ripe,Misclassified,
+Masak (486),14.37,over ripe,ripe,Misclassified,
+Masak (487),19.36,over ripe,ripe,Misclassified,
+Masak (488),19.09,over ripe,ripe,Misclassified,
+Masak (489),22.02,over ripe,ripe,Misclassified,
+Masak (490),41.53,over ripe,ripe,Misclassified,
+Masak (491),35.12,over ripe,ripe,Misclassified,
+Masak (492),12.78,over ripe,ripe,Misclassified,
+Masak (493),36.9,over ripe,ripe,Misclassified,
+Masak (495),19.69,over ripe,ripe,Misclassified,
+Masak (496),8.62,over ripe,ripe,Misclassified,
+Masak (499),12.29,over ripe,ripe,Misclassified,
+Masak (500),8.65,over ripe,ripe,Misclassified,
+Masak (501),16.69,over ripe,ripe,Misclassified,
+Masak (502),9.81,over ripe,ripe,Misclassified,
+Masak (503),14.65,over ripe,ripe,Misclassified,
+Masak (504),23.06,over ripe,ripe,Misclassified,
+Masak (505),24.08,over ripe,ripe,Misclassified,
+Masak (506),47.43,over ripe,ripe,Misclassified,
+Masak (507),10.58,over ripe,ripe,Misclassified,
+Masak (509),31.75,over ripe,ripe,Misclassified,
+Masak (510),8.51,over ripe,ripe,Misclassified,
+Masak (511),17.25,over ripe,ripe,Misclassified,
+Masak (512),29.31,over ripe,ripe,Misclassified,
+Masak (513),14.49,over ripe,ripe,Misclassified,
+Masak (514),16.77,over ripe,ripe,Misclassified,
+Masak (515),3.75,over ripe,ripe,Misclassified,
+Masak (516),3.11,over ripe,ripe,Misclassified,
+Masak (517),4.06,over ripe,ripe,Misclassified,
+Masak (518),11.36,over ripe,ripe,Misclassified,
+Masak (519),7.76,over ripe,ripe,Misclassified,
+Masak (520),30.89,over ripe,ripe,Misclassified,
+Masak (521),16.45,over ripe,ripe,Misclassified,
+Masak (522),8.56,over ripe,ripe,Misclassified,
+Masak (524),9.31,over ripe,ripe,Misclassified,
+Masak (525),4.94,over ripe,ripe,Misclassified,
+Terlalu Masak (1),2.59,ripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (2),12.45,over ripe,over ripe,OK,
+Terlalu Masak (3),17.22,over ripe,over ripe,OK,
+Terlalu Masak (4),3.21,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (5),3.84,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (6),4.65,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (7),2.93,ripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (8),4.15,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (9),12.18,over ripe,over ripe,OK,
+Terlalu Masak (10),16.35,over ripe,over ripe,OK,
+Terlalu Masak (11),11.44,over ripe,over ripe,OK,
+Terlalu Masak (12),10.16,over ripe,over ripe,OK,
+Terlalu Masak (13),22.91,over ripe,over ripe,OK,
+Terlalu Masak (14),23.83,over ripe,over ripe,OK,
+Terlalu Masak (15),22.45,over ripe,over ripe,OK,
+Terlalu Masak (16),5.96,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (17),5.72,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (18),8.04,over ripe,over ripe,OK,
+Terlalu Masak (19),4.38,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (24),2.95,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (25),5.33,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (26),3.31,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (27),6.96,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (31),8.13,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (32),9.2,over ripe,over ripe,OK,
+Terlalu Masak (33),9.67,over ripe,over ripe,OK,
+Terlalu Masak (34),7.35,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (35),6.86,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (37),1.39,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (38),2.88,ripe,over ripe,Misclassified,
+Terlalu Masak (39),1.97,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (40),8.37,over ripe,over ripe,OK,
+Terlalu Masak (41),15.44,over ripe,over ripe,OK,
+Terlalu Masak (42),0.81,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (43),1.36,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (44),1.48,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (45),1.07,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (46),3.07,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (47),2.38,ripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (49),6.39,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (50),6.79,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (51),3.38,over ripe,over ripe,OK,
+Terlalu Masak (52),2.1,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (53),3.5,over ripe,over ripe,OK,
+Terlalu Masak (54),2.1,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (55),3.38,over ripe,over ripe,OK,
+Terlalu Masak (56),11.89,over ripe,over ripe,OK,
+Terlalu Masak (57),18.65,over ripe,over ripe,OK,
+Terlalu Masak (58),14.73,over ripe,over ripe,OK,
+Terlalu Masak (59),1.5,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (60),2.53,ripe,over ripe,Misclassified,
+Terlalu Masak (61),1.64,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (62),12.64,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (63),2.1,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (64),5.31,over ripe,over ripe,OK,
+Terlalu Masak (65),3.67,over ripe,over ripe,OK,
+Terlalu Masak (66),4.49,over ripe,over ripe,OK,
+Terlalu Masak (69),1.84,unripe,over ripe,Misclassified,
+Terlalu Masak (70),3.84,over ripe,over ripe,OK,
+Terlalu Masak (74),5.63,over ripe,over ripe,OK,
+Terlalu Masak (79),2.63,ripe,over ripe,Misclassified,
+Terlalu Masak (80),3.02,over ripe,over ripe,OK,
+Terlalu Masak (83),2.77,ripe,over ripe,Misclassified,
+Terlalu Masak (84),16.05,over ripe,over ripe,OK,
+Terlalu Masak (86),16.34,over ripe,over ripe,OK,
+Terlalu Masak (87),21.28,over ripe,over ripe,OK,
+Terlalu Masak (88),18.22,over ripe,over ripe,OK,
+Terlalu Masak (92),16.25,over ripe,over ripe,OK,
+Terlalu Masak (93),9.73,over ripe,over ripe,OK,
+Terlalu Masak (94),2.08,unripe,over ripe,Misclassified,
+Terlalu Masak (99),4.45,over ripe,over ripe,OK,
+Terlalu Masak (100),4.44,over ripe,over ripe,OK,
+Terlalu Masak (101),26.02,over ripe,over ripe,OK,
+Terlalu Masak (102),4.86,over ripe,over ripe,OK,
+Terlalu Masak (103),7.54,over ripe,over ripe,OK,
+Terlalu Masak (104),5.28,over ripe,over ripe,OK,
+Terlalu Masak (105),3.53,over ripe,over ripe,OK,
+Terlalu Masak (107),15.17,over ripe,over ripe,OK,
+Terlalu Masak (108),16.13,over ripe,over ripe,OK,
+Terlalu Masak (109),15.78,over ripe,over ripe,OK,
+Terlalu Masak (110),10.27,over ripe,over ripe,OK,
+Terlalu Masak (111),11.96,over ripe,over ripe,OK,
+Terlalu Masak (113),10.21,over ripe,over ripe,OK,
+Terlalu Masak (114),8.92,over ripe,over ripe,OK,
+Terlalu Masak (115),5.71,over ripe,over ripe,OK,
+Terlalu Masak (119),2.83,ripe,over ripe,Misclassified,
+Terlalu Masak (123),4.89,over ripe,over ripe,OK,
+Terlalu Masak (124),5.56,over ripe,over ripe,OK,
+Terlalu Masak (126),0.47,unripe,over ripe,Misclassified,
+Terlalu Masak (128),2.35,ripe,over ripe,Misclassified,
+Terlalu Masak (136),3.31,over ripe,over ripe,OK,
+Terlalu Masak (137),7.72,over ripe,over ripe,OK,
+Terlalu Masak (138),9.29,over ripe,over ripe,OK,
+Terlalu Masak (139),9.45,over ripe,over ripe,OK,
+Terlalu Masak (141),5.53,over ripe,over ripe,OK,
+Terlalu Masak (142),3.64,over ripe,over ripe,OK,
+Terlalu Masak (143),4.04,over ripe,over ripe,OK,
+Terlalu Masak (145),20.17,over ripe,over ripe,OK,
+Terlalu Masak (146),12.86,over ripe,over ripe,OK,
+Terlalu Masak (148),5.58,over ripe,over ripe,OK,
+Terlalu Masak (149),5.9,over ripe,over ripe,OK,
+Terlalu Masak (150),4.75,over ripe,over ripe,OK,
+Terlalu Masak (152),6.94,over ripe,over ripe,OK,
+Terlalu Masak (153),2.11,unripe,over ripe,Misclassified,
+Terlalu Masak (154),11.09,over ripe,over ripe,OK,
+Terlalu Masak (155),12.01,over ripe,over ripe,OK,
+Terlalu Masak (157),0.85,unripe,over ripe,Misclassified,
+Terlalu Masak (158),0.86,unripe,over ripe,Misclassified,
+Terlalu Masak (159),1.29,unripe,over ripe,Misclassified,
+Terlalu Masak (162),2.34,ripe,over ripe,Misclassified,
+Terlalu Masak (163),5.15,over ripe,over ripe,OK,
+Terlalu Masak (164),4.67,over ripe,over ripe,OK,
+Terlalu Masak (165),5.06,over ripe,over ripe,OK,
+Terlalu Masak (166),5.29,over ripe,over ripe,OK,
+Terlalu Masak (167),4.43,over ripe,over ripe,OK,
+Terlalu Masak (168),17.68,over ripe,over ripe,OK,
+Terlalu Masak (169),18.29,over ripe,over ripe,OK,
+Terlalu Masak (170),17.12,over ripe,over ripe,OK,
+Terlalu Masak (173),1.83,unripe,over ripe,Misclassified,
+Terlalu Masak (175),3.06,over ripe,over ripe,OK,
+Terlalu Masak (178),6.83,over ripe,over ripe,OK,
+Terlalu Masak (179),7.75,over ripe,over ripe,OK,
+Terlalu Masak (180),7.1,over ripe,over ripe,OK,
+Terlalu Masak (181),7.19,over ripe,over ripe,OK,
+Terlalu Masak (182),1.69,unripe,over ripe,Misclassified,
+Terlalu Masak (183),2.54,ripe,over ripe,Misclassified,
+Terlalu Masak (184),15.13,over ripe,over ripe,OK,
+Terlalu Masak (185),30.07,over ripe,over ripe,OK,
+Terlalu Masak (186),29.16,over ripe,over ripe,OK,
+Terlalu Masak (187),24.91,over ripe,over ripe,OK,
+Terlalu Masak (188),21.4,over ripe,over ripe,OK,
+Terlalu Masak (189),23.06,over ripe,over ripe,OK,
+Terlalu Masak (190),19.43,over ripe,over ripe,OK,
+Terlalu Masak (191),19.41,over ripe,over ripe,OK,
+Terlalu Masak (192),18.82,over ripe,over ripe,OK,
+Terlalu Masak (193),16.29,over ripe,over ripe,OK,
+Terlalu Masak (195),8.19,over ripe,over ripe,OK,
+Terlalu Masak (196),12.39,over ripe,over ripe,OK,
+Terlalu Masak (197),1.82,unripe,over ripe,Misclassified,
+Terlalu Masak (198),18.27,over ripe,over ripe,OK,
+Terlalu Masak (199),18.44,over ripe,over ripe,OK,
+Terlalu Masak (200),16.22,over ripe,over ripe,OK,
+Terlalu Masak (201),21.72,over ripe,over ripe,OK,
+Terlalu Masak (202),20.31,over ripe,over ripe,OK,
+Terlalu Masak (203),19.33,over ripe,over ripe,OK,
+Terlalu Masak (204),24.45,over ripe,over ripe,OK,
+Terlalu Masak (205),14.63,over ripe,over ripe,OK,
+Terlalu Masak (206),16.57,over ripe,over ripe,OK,
+Terlalu Masak (207),16.18,over ripe,over ripe,OK,
+Terlalu Masak (208),20.63,over ripe,over ripe,OK,
+Terlalu Masak (209),22.16,over ripe,over ripe,OK,
+Terlalu Masak (210),5.54,over ripe,over ripe,OK,
+Terlalu Masak (211),6.45,over ripe,over ripe,OK,
+Terlalu Masak (212),2.58,ripe,over ripe,Misclassified,
+Terlalu Masak (213),6.84,over ripe,over ripe,OK,
+Terlalu Masak (214),6.43,over ripe,over ripe,OK,
+Terlalu Masak (215),4.75,over ripe,over ripe,OK,
+Terlalu Masak (216),4.04,over ripe,over ripe,OK,
+Terlalu Masak (217),10.31,over ripe,over ripe,OK,
+Terlalu Masak (218),3.87,over ripe,over ripe,OK,
+Terlalu Masak (219),6.51,over ripe,over ripe,OK,
+Terlalu Masak (220),7.52,over ripe,over ripe,OK,
+Terlalu Masak (221),4.75,over ripe,over ripe,OK,
+Terlalu Masak (223),1.89,unripe,over ripe,Misclassified,
+Terlalu Masak (224),1.45,unripe,over ripe,Misclassified,
+Terlalu Masak (225),0.06,unripe,over ripe,Misclassified,
+Terlalu Masak (226),1.78,unripe,over ripe,Misclassified,
+Terlalu Masak (227),1.62,unripe,over ripe,Misclassified,
+Terlalu Masak (228),1.82,unripe,over ripe,Misclassified,
+Terlalu Masak (229),0.54,unripe,over ripe,Misclassified,
+Terlalu Masak (230),26.24,over ripe,over ripe,OK,
+Terlalu Masak (231),21.87,over ripe,over ripe,OK,
+Terlalu Masak (232),19.65,over ripe,over ripe,OK,
+Terlalu Masak (233),35.4,over ripe,over ripe,OK,
+Terlalu Masak (234),38.94,over ripe,over ripe,OK,
+Terlalu Masak (235),25.07,over ripe,over ripe,OK,
+Terlalu Masak (236),50.03,over ripe,over ripe,OK,
+Terlalu Masak (237),46.91,over ripe,over ripe,OK,
+Terlalu Masak (238),54.07,over ripe,over ripe,OK,
+Terlalu Masak (239),18.47,over ripe,over ripe,OK,
+Terlalu Masak (240),16.16,over ripe,over ripe,OK,
+Terlalu Masak (241),20.16,over ripe,over ripe,OK,
+Terlalu Masak (242),18.61,over ripe,over ripe,OK,
+Terlalu Masak (243),14.5,over ripe,over ripe,OK,
+Terlalu Masak (244),2.67,ripe,over ripe,Misclassified,
+Terlalu Masak (245),1.78,unripe,over ripe,Misclassified,
+Terlalu Masak (246),3.19,over ripe,over ripe,OK,
+Terlalu Masak (247),3.82,over ripe,over ripe,OK,
+Terlalu Masak (248),3.92,over ripe,over ripe,OK,
+Terlalu Masak (249),6.22,over ripe,over ripe,OK,
+Terlalu Masak (250),4.87,over ripe,over ripe,OK,
+Terlalu Masak (251),6.44,over ripe,over ripe,OK,
+Terlalu Masak (252),5.99,over ripe,over ripe,OK,
+Terlalu Masak (253),4.27,over ripe,over ripe,OK,
+Terlalu Masak (254),2.63,ripe,over ripe,Misclassified,
+Terlalu Masak (255),8.59,over ripe,over ripe,OK,
+Terlalu Masak (256),27.52,over ripe,over ripe,OK,
+Terlalu Masak (257),3.72,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (258),3.22,over ripe,over ripe,OK,
+Terlalu Masak (259),1.96,unripe,over ripe,Misclassified,
+Terlalu Masak (260),2.22,ripe,over ripe,Misclassified,
+Terlalu Masak (261),21.68,over ripe,over ripe,OK,
+Terlalu Masak (262),3.02,over ripe,over ripe,OK,
+Terlalu Masak (263),2.85,ripe,over ripe,Misclassified,
+Terlalu Masak (264),10.04,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (265),9.13,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (266),10.72,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (267),12.08,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (268),8.97,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (269),8.19,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (270),3.98,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (271),2.64,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (272),2.42,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (273),2.81,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (274),4.69,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (275),4.44,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (276),4.84,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (278),1.96,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (279),2.39,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (280),2.5,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (281),1.9,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (282),6.05,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (283),8.46,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (284),7.6,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (285),12.08,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (286),3.48,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (287),2.81,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (288),4.15,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (289),4.83,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (290),4.83,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (291),2.5,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (292),1.98,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (293),2.25,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (294),1.82,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (295),2.68,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (296),3.62,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (297),3.32,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (298),2.3,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (299),1.08,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (300),7.57,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (301),5.77,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (302),4.81,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (303),5.03,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (304),4.49,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (305),4.41,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (306),2.25,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (307),1.69,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (308),1.82,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (309),2.68,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (310),2.29,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (311),3.01,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (312),4.15,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (313),2.74,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (314),1.9,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (315),2.05,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (316),2.38,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (317),3.32,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (318),2.59,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (319),2.33,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (320),3.14,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (321),3.46,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (322),3.07,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (323),2.3,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (325),1.08,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (326),2.89,ripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (327),1.57,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (328),1.03,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (329),1.26,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (330),1.24,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (331),1.48,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (332),1.57,unripe,over ripe,Misclassified,black or white bars at the edges were ignored
+Terlalu Masak (333),10.65,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (335),9.43,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (336),8.72,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (337),10.13,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (338),8.97,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (339),12.46,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (340),9.02,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (341),7.69,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (342),7.57,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (343),8.21,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (344),9.65,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (345),10.6,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (346),7.14,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (347),6.32,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (348),4.97,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (349),5.16,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (350),5.77,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (351),5.76,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (352),5.74,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (353),5.78,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (354),4.3,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (355),3.88,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (356),4.33,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (357),4.81,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (358),5.83,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (359),5.52,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (360),5.7,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (361),5.45,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (362),5.03,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (363),5.08,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (364),4.49,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (365),4.65,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (366),4.41,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (367),4.57,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (368),4.93,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (369),4.73,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (370),4.49,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (371),4.92,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (372),4.78,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (373),5.52,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (374),9.13,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (375),6.05,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (376),5.48,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (377),6.62,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (378),8.46,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (379),7.21,over ripe,over ripe,OK,black or white bars at the edges were ignored
+Terlalu Masak (380),20.97,over ripe,over ripe,OK,
+Terlalu Masak (381),7.13,over ripe,over ripe,OK,
+Terlalu Masak (382),12.89,over ripe,over ripe,OK,
+Terlalu Masak (383),2.13,unripe,over ripe,Misclassified,
+Terlalu Masak (384),4.74,over ripe,over ripe,OK,
+Terlalu Masak (385),9.41,over ripe,over ripe,OK,
+Terlalu Masak (386),15.86,over ripe,over ripe,OK,
+Terlalu Masak (387),11.62,over ripe,over ripe,OK,
+Terlalu Masak (388),3.85,over ripe,over ripe,OK,
+Terlalu Masak (389),11.39,over ripe,over ripe,OK,
+Terlalu Masak (390),6.9,over ripe,over ripe,OK,
+Terlalu Masak (391),11.07,over ripe,over ripe,OK,
+Terlalu Masak (392),7.47,over ripe,over ripe,OK,
+Terlalu Masak (393),11.77,over ripe,over ripe,OK,
+Terlalu Masak (394),3.42,over ripe,over ripe,OK,
+Terlalu Masak (395),11.78,over ripe,over ripe,OK,
+Terlalu Masak (396),7.89,over ripe,over ripe,OK,
+Terlalu Masak (397),10.96,over ripe,over ripe,OK,
+Terlalu Masak (398),9.17,over ripe,over ripe,OK,
+Terlalu Masak (399),11.23,over ripe,over ripe,OK,
+Terlalu Masak (400),5.1,over ripe,over ripe,OK,
+Terlalu Masak (401),15.87,over ripe,over ripe,OK,
+Terlalu Masak (402),0.88,unripe,over ripe,Misclassified,
+Terlalu Masak (403),17.61,over ripe,over ripe,OK,
+Terlalu Masak (404),10.59,over ripe,over ripe,OK,
+Terlalu Masak (405),12.49,over ripe,over ripe,OK,
+Terlalu Masak (406),1.27,unripe,over ripe,Misclassified,
+Terlalu Masak (407),0.23,unripe,over ripe,Misclassified,
+Terlalu Masak (408),5.37,over ripe,over ripe,OK,
+Terlalu Masak (409),13.29,over ripe,over ripe,OK,
+Terlalu Masak (410),12.89,over ripe,over ripe,OK,
+Terlalu Masak (411),8.89,over ripe,over ripe,OK,
+Terlalu Masak (412),5.12,over ripe,over ripe,OK,
+Terlalu Masak (414),14.67,over ripe,over ripe,OK,
+Terlalu Masak (415),8.52,over ripe,over ripe,OK,
+Terlalu Masak (416),13.89,over ripe,over ripe,OK,
+Terlalu Masak (417),17.05,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (418),3.27,over ripe,over ripe,OK,
+Terlalu Masak (419),2.98,over ripe,over ripe,OK,
+Terlalu Masak (420),21.34,over ripe,over ripe,OK,
+Terlalu Masak (421),8.05,over ripe,over ripe,OK,
+Terlalu Masak (422),17.6,over ripe,over ripe,OK,
+Terlalu Masak (423),9.24,over ripe,over ripe,OK,
+Terlalu Masak (424),4.14,over ripe,over ripe,OK,
+Terlalu Masak (425),25.77,over ripe,over ripe,OK,
+Terlalu Masak (426),6.66,over ripe,over ripe,OK,
+Terlalu Masak (427),22.57,over ripe,over ripe,OK,
+Terlalu Masak (428),23.59,over ripe,over ripe,OK,
+Terlalu Masak (429),1.03,unripe,over ripe,Misclassified,
+Terlalu Masak (430),6.21,over ripe,over ripe,OK,
+Terlalu Masak (431),3.5,over ripe,over ripe,OK,
+Terlalu Masak (432),4.93,over ripe,over ripe,OK,
+Terlalu Masak (433),16.58,over ripe,over ripe,OK,
+Terlalu Masak (434),28.63,over ripe,over ripe,OK,
+Terlalu Masak (435),13.32,over ripe,over ripe,OK,
+Terlalu Masak (436),37.81,over ripe,over ripe,OK,
+Terlalu Masak (437),13.38,over ripe,over ripe,OK,
+Terlalu Masak (438),3.45,over ripe,over ripe,OK,
+Terlalu Masak (439),16.96,over ripe,over ripe,OK,
+Terlalu Masak (440),24.92,over ripe,over ripe,OK,
+Terlalu Masak (441),2.46,ripe,over ripe,Misclassified,
+Terlalu Masak (442),26.92,over ripe,over ripe,OK,
+Terlalu Masak (443),26.02,over ripe,over ripe,OK,
+Terlalu Masak (444),5.13,over ripe,over ripe,OK,
+Terlalu Masak (445),10.34,over ripe,over ripe,OK,
+Terlalu Masak (446),11.5,over ripe,over ripe,OK,
+Terlalu Masak (447),3.09,over ripe,over ripe,OK,
+Terlalu Masak (448),1.88,unripe,over ripe,Misclassified,
+Terlalu Masak (449),2.15,unripe,over ripe,Misclassified,
+Terlalu Masak (450),3.79,over ripe,over ripe,OK,
+Terlalu Masak (451),9.9,over ripe,over ripe,OK,
+Terlalu Masak (452),17.54,over ripe,over ripe,OK,
+Terlalu Masak (453),6.06,over ripe,over ripe,OK,
+Terlalu Masak (454),13.16,over ripe,over ripe,OK,
+Terlalu Masak (455),1.2,unripe,over ripe,Misclassified,
+Terlalu Masak (456),3.47,over ripe,over ripe,OK,
+Terlalu Masak (457),18.25,over ripe,over ripe,OK,
+Terlalu Masak (458),3.3,over ripe,over ripe,OK,
+Terlalu Masak (459),8.02,over ripe,over ripe,OK,
+Terlalu Masak (460),28.84,over ripe,over ripe,OK,
+Terlalu Masak (461),22.27,over ripe,over ripe,OK,
+Terlalu Masak (462),12.8,over ripe,over ripe,OK,
+Terlalu Masak (463),29.26,over ripe,over ripe,OK,
+Terlalu Masak (464),27.26,over ripe,over ripe,OK,
+Terlalu Masak (465),20.48,over ripe,over ripe,OK,
+Terlalu Masak (466),10.71,over ripe,over ripe,OK,
+Terlalu Masak (467),30.27,over ripe,over ripe,OK,
+Terlalu Masak (468),4.54,over ripe,over ripe,OK,
+Terlalu Masak (469),2.16,unripe,over ripe,Misclassified,
+Terlalu Masak (470),20.84,over ripe,over ripe,OK,
+Terlalu Masak (471),31.46,over ripe,over ripe,OK,
+Terlalu Masak (472),55.13,over ripe,over ripe,OK,
+Terlalu Masak (473),1.8,unripe,over ripe,Misclassified,
+Terlalu Masak (474),1.72,unripe,over ripe,Misclassified,
+Terlalu Masak (475),16.79,over ripe,over ripe,OK,
+Terlalu Masak (476),17.88,over ripe,over ripe,OK,
+Terlalu Masak (478),2.35,ripe,over ripe,Misclassified,
+Terlalu Masak (479),1.37,unripe,over ripe,Misclassified,
+Terlalu Masak (480),1.34,unripe,over ripe,Misclassified,
+Terlalu Masak (481),5.64,over ripe,over ripe,OK,
+Terlalu Masak (483),26.07,over ripe,over ripe,OK,
+Terlalu Masak (484),2.71,ripe,over ripe,Misclassified,
+Terlalu Masak (485),5.31,over ripe,over ripe,OK,
+Terlalu Masak (486),1.65,unripe,over ripe,Misclassified,
+Terlalu Masak (487),1.46,unripe,over ripe,Misclassified,
+Terlalu Masak (488),17.22,over ripe,over ripe,OK,
+Terlalu Masak (489),4.34,over ripe,over ripe,OK,
+Terlalu Masak (490),1.15,unripe,over ripe,Misclassified,
+Terlalu Masak (491),2.55,ripe,over ripe,Misclassified,
+Terlalu Masak (492),1.36,unripe,over ripe,Misclassified,
+Terlalu Masak (493),0.33,unripe,over ripe,Misclassified,
+Terlalu Masak (494),20.69,over ripe,over ripe,OK,
+Terlalu Masak (495),19.53,over ripe,over ripe,OK,
+Terlalu Masak (496),0.92,unripe,over ripe,Misclassified,
+Terlalu Masak (497),2.94,over ripe,over ripe,OK,
+Terlalu Masak (498),16.25,over ripe,over ripe,OK,
+Terlalu Masak (499),0.88,unripe,over ripe,Misclassified,
+Terlalu Masak (500),21.87,over ripe,over ripe,OK,
+Terlalu Masak (501),2.77,ripe,over ripe,Misclassified,
+Terlalu Masak (502),2.39,ripe,over ripe,Misclassified,
+Terlalu Masak (503),15.16,over ripe,over ripe,OK,
+Terlalu Masak (504),1.39,unripe,over ripe,Misclassified,
+Terlalu Masak (505),3.02,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (506),10.49,over ripe,over ripe,OK,
+Terlalu Masak (507),6.68,over ripe,over ripe,OK,
+Terlalu Masak (508),11.94,over ripe,over ripe,OK,
+Terlalu Masak (509),5.39,over ripe,over ripe,OK,
+Terlalu Masak (510),6.17,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (511),19.11,over ripe,over ripe,OK,
+Terlalu Masak (512),3.93,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (513),2.99,over ripe,over ripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Terlalu Masak (514),6.15,over ripe,over ripe,OK,
+Terlalu Masak (515),0.73,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated

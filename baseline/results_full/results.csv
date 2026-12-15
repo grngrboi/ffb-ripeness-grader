@@ -1,0 +1,1381 @@
+id,front_pct,back_pct,average_pct,predicted,manual,status
+Belum Masak (1),27.18,,27.18,under ripe,unripe,Misclassified
+Belum Masak (2),31.42,,31.42,under ripe,unripe,Misclassified
+Belum Masak (3),18.93,,18.93,unripe,unripe,OK
+Belum Masak (4),30.91,,30.91,under ripe,unripe,Misclassified
+Belum Masak (5),0.0,,0.0,unripe,unripe,OK
+Belum Masak (6),0.44,,0.44,unripe,unripe,OK
+Belum Masak (7),8.14,,8.14,unripe,unripe,OK
+Belum Masak (8),3.3,,3.3,unripe,unripe,OK
+Belum Masak (9),5.21,,5.21,unripe,unripe,OK
+Belum Masak (10),5.79,,5.79,unripe,unripe,OK
+Belum Masak (11),4.84,,4.84,unripe,unripe,OK
+Belum Masak (12),4.19,,4.19,unripe,unripe,OK
+Belum Masak (13),5.29,,5.29,unripe,unripe,OK
+Belum Masak (14),4.05,,4.05,unripe,unripe,OK
+Belum Masak (15),4.59,,4.59,unripe,unripe,OK
+Belum Masak (16),4.12,,4.12,unripe,unripe,OK
+Belum Masak (17),4.58,,4.58,unripe,unripe,OK
+Belum Masak (18),4.11,,4.11,unripe,unripe,OK
+Belum Masak (19),4.83,,4.83,unripe,unripe,OK
+Belum Masak (20),5.33,,5.33,unripe,unripe,OK
+Belum Masak (21),10.4,,10.4,unripe,unripe,OK
+Belum Masak (22),10.72,,10.72,unripe,unripe,OK
+Belum Masak (23),3.58,,3.58,unripe,unripe,OK
+Belum Masak (24),3.78,,3.78,unripe,unripe,OK
+Belum Masak (25),4.53,,4.53,unripe,unripe,OK
+Belum Masak (26),6.71,,6.71,unripe,unripe,OK
+Belum Masak (27),1.95,,1.95,unripe,unripe,OK
+Belum Masak (28),2.7,,2.7,unripe,unripe,OK
+Belum Masak (29),1.82,,1.82,unripe,unripe,OK
+Belum Masak (30),2.64,,2.64,unripe,unripe,OK
+Belum Masak (31),1.98,,1.98,unripe,unripe,OK
+Belum Masak (32),3.8,,3.8,unripe,unripe,OK
+Belum Masak (33),8.67,,8.67,unripe,unripe,OK
+Belum Masak (34),2.19,,2.19,unripe,unripe,OK
+Belum Masak (35),7.38,,7.38,unripe,unripe,OK
+Belum Masak (36),6.02,,6.02,unripe,unripe,OK
+Belum Masak (37),5.37,,5.37,unripe,unripe,OK
+Belum Masak (38),8.89,,8.89,unripe,unripe,OK
+Belum Masak (39),8.36,,8.36,unripe,unripe,OK
+Belum Masak (40),6.23,,6.23,unripe,unripe,OK
+Belum Masak (41),4.63,,4.63,unripe,unripe,OK
+Belum Masak (42),5.24,,5.24,unripe,unripe,OK
+Belum Masak (43),6.37,,6.37,unripe,unripe,OK
+Belum Masak (44),5.06,,5.06,unripe,unripe,OK
+Belum Masak (45),4.35,,4.35,unripe,unripe,OK
+Belum Masak (46),8.32,,8.32,unripe,unripe,OK
+Belum Masak (47),3.04,,3.04,unripe,unripe,OK
+Belum Masak (48),3.88,,3.88,unripe,unripe,OK
+Belum Masak (49),3.9,,3.9,unripe,unripe,OK
+Belum Masak (50),4.18,,4.18,unripe,unripe,OK
+Belum Masak (51),4.83,,4.83,unripe,unripe,OK
+Belum Masak (52),4.26,,4.26,unripe,unripe,OK
+Belum Masak (53),8.21,,8.21,unripe,unripe,OK
+Belum Masak (54),10.4,,10.4,unripe,unripe,OK
+Belum Masak (55),8.44,,8.44,unripe,unripe,OK
+Belum Masak (56),3.62,,3.62,unripe,unripe,OK
+Belum Masak (57),4.8,,4.8,unripe,unripe,OK
+Belum Masak (58),10.41,,10.41,unripe,unripe,OK
+Belum Masak (59),10.48,,10.48,unripe,unripe,OK
+Belum Masak (60),6.24,,6.24,unripe,unripe,OK
+Belum Masak (61),6.45,,6.45,unripe,unripe,OK
+Belum Masak (62),3.64,,3.64,unripe,unripe,OK
+Belum Masak (63),0.94,,0.94,unripe,unripe,OK
+Belum Masak (64),2.4,,2.4,unripe,unripe,OK
+Belum Masak (65),2.85,,2.85,unripe,unripe,OK
+Belum Masak (66),2.44,,2.44,unripe,unripe,OK
+Belum Masak (67),3.19,,3.19,unripe,unripe,OK
+Belum Masak (68),3.39,,3.39,unripe,unripe,OK
+Belum Masak (69),2.64,,2.64,unripe,unripe,OK
+Belum Masak (70),2.44,,2.44,unripe,unripe,OK
+Belum Masak (71),1.88,,1.88,unripe,unripe,OK
+Belum Masak (72),1.65,,1.65,unripe,unripe,OK
+Belum Masak (73),1.98,,1.98,unripe,unripe,OK
+Belum Masak (74),2.77,,2.77,unripe,unripe,OK
+Belum Masak (75),2.94,,2.94,unripe,unripe,OK
+Belum Masak (76),2.85,,2.85,unripe,unripe,OK
+Belum Masak (77),3.8,,3.8,unripe,unripe,OK
+Belum Masak (78),3.86,,3.86,unripe,unripe,OK
+Belum Masak (79),2.79,,2.79,unripe,unripe,OK
+Belum Masak (80),7.12,,7.12,unripe,unripe,OK
+Belum Masak (81),8.67,,8.67,unripe,unripe,OK
+Belum Masak (82),8.16,,8.16,unripe,unripe,OK
+Belum Masak (83),3.82,,3.82,unripe,unripe,OK
+Belum Masak (84),15.78,,15.78,unripe,unripe,OK
+Belum Masak (85),3.95,,3.95,unripe,unripe,OK
+Belum Masak (86),4.74,,4.74,unripe,unripe,OK
+Belum Masak (87),13.64,,13.64,unripe,unripe,OK
+Belum Masak (88),6.77,,6.77,unripe,unripe,OK
+Belum Masak (89),6.73,,6.73,unripe,unripe,OK
+Belum Masak (90),32.79,,32.79,under ripe,unripe,Misclassified
+Belum Masak (91),8.07,,8.07,unripe,unripe,OK
+Belum Masak (92),0.14,,0.14,unripe,unripe,OK
+Belum Masak (93),0.05,,0.05,unripe,unripe,OK
+Belum Masak (94),8.8,,8.8,unripe,unripe,OK
+Belum Masak (95),10.49,,10.49,unripe,unripe,OK
+Belum Masak (96),1.3,,1.3,unripe,unripe,OK
+Belum Masak (97),0.66,,0.66,unripe,unripe,OK
+Belum Masak (98),0.99,,0.99,unripe,unripe,OK
+Belum Masak (99),8.79,,8.79,unripe,unripe,OK
+Belum Masak (100),6.59,,6.59,unripe,unripe,OK
+Belum Masak (101),1.24,,1.24,unripe,unripe,OK
+Belum Masak (102),1.61,,1.61,unripe,unripe,OK
+Belum Masak (103),1.3,,1.3,unripe,unripe,OK
+Belum Masak (104),3.63,,3.63,unripe,unripe,OK
+Belum Masak (105),0.98,,0.98,unripe,unripe,OK
+Belum Masak (106),4.1,,4.1,unripe,unripe,OK
+Belum Masak (107),3.61,,3.61,unripe,unripe,OK
+Belum Masak (108),3.4,,3.4,unripe,unripe,OK
+Belum Masak (109),1.41,,1.41,unripe,unripe,OK
+Belum Masak (110),6.59,,6.59,unripe,unripe,OK
+Belum Masak (111),1.04,,1.04,unripe,unripe,OK
+Belum Masak (112),14.67,,14.67,unripe,unripe,OK
+Belum Masak (113),5.41,,5.41,unripe,unripe,OK
+Belum Masak (114),0.52,,0.52,unripe,unripe,OK
+Belum Masak (115),7.66,,7.66,unripe,unripe,OK
+Belum Masak (116),2.04,,2.04,unripe,unripe,OK
+Belum Masak (117),1.6,,1.6,unripe,unripe,OK
+Belum Masak (118),8.1,,8.1,unripe,unripe,OK
+Belum Masak (119),4.4,,4.4,unripe,unripe,OK
+Belum Masak (120),4.76,,4.76,unripe,unripe,OK
+Belum Masak (121),1.83,,1.83,unripe,unripe,OK
+Belum Masak (122),1.9,,1.9,unripe,unripe,OK
+Belum Masak (123),2.0,,2.0,unripe,unripe,OK
+Belum Masak (124),4.34,,4.34,unripe,unripe,OK
+Belum Masak (125),0.32,,0.32,unripe,unripe,OK
+Belum Masak (126),2.86,,2.86,unripe,unripe,OK
+Belum Masak (127),4.61,,4.61,unripe,unripe,OK
+Belum Masak (128),2.03,,2.03,unripe,unripe,OK
+Belum Masak (129),5.16,,5.16,unripe,unripe,OK
+Belum Masak (130),3.21,,3.21,unripe,unripe,OK
+Belum Masak (131),5.02,,5.02,unripe,unripe,OK
+Belum Masak (132),6.06,,6.06,unripe,unripe,OK
+Belum Masak (133),3.57,,3.57,unripe,unripe,OK
+Belum Masak (134),5.78,,5.78,unripe,unripe,OK
+Belum Masak (135),0.1,,0.1,unripe,unripe,OK
+Belum Masak (136),0.03,,0.03,unripe,unripe,OK
+Belum Masak (137),0.0,,0.0,unripe,unripe,OK
+Belum Masak (138),0.16,,0.16,unripe,unripe,OK
+Belum Masak (139),3.68,,3.68,unripe,unripe,OK
+Belum Masak (140),1.85,,1.85,unripe,unripe,OK
+Belum Masak (141),3.14,,3.14,unripe,unripe,OK
+Belum Masak (142),0.8,,0.8,unripe,unripe,OK
+Belum Masak (143),1.38,,1.38,unripe,unripe,OK
+Belum Masak (144),1.39,,1.39,unripe,unripe,OK
+Belum Masak (145),2.06,,2.06,unripe,unripe,OK
+Belum Masak (146),1.36,,1.36,unripe,unripe,OK
+Belum Masak (147),0.38,,0.38,unripe,unripe,OK
+Belum Masak (148),0.77,,0.77,unripe,unripe,OK
+Belum Masak (149),0.09,,0.09,unripe,unripe,OK
+Belum Masak (150),0.21,,0.21,unripe,unripe,OK
+Belum Masak (151),0.16,,0.16,unripe,unripe,OK
+Belum Masak (152),1.75,,1.75,unripe,unripe,OK
+Belum Masak (153),2.63,,2.63,unripe,unripe,OK
+Belum Masak (154),2.13,,2.13,unripe,unripe,OK
+Belum Masak (155),2.79,,2.79,unripe,unripe,OK
+Belum Masak (156),0.47,,0.47,unripe,unripe,OK
+Belum Masak (157),0.01,,0.01,unripe,unripe,OK
+Belum Masak (158),1.0,,1.0,unripe,unripe,OK
+Belum Masak (159),0.02,,0.02,unripe,unripe,OK
+Belum Masak (160),0.25,,0.25,unripe,unripe,OK
+Belum Masak (161),2.7,,2.7,unripe,unripe,OK
+Belum Masak (162),5.04,,5.04,unripe,unripe,OK
+Belum Masak (163),7.63,,7.63,unripe,unripe,OK
+Belum Masak (164),6.26,,6.26,unripe,unripe,OK
+Belum Masak (165),6.13,,6.13,unripe,unripe,OK
+Belum Masak (166),7.41,,7.41,unripe,unripe,OK
+Belum Masak (167),0.25,,0.25,unripe,unripe,OK
+Belum Masak (168),18.45,,18.45,unripe,unripe,OK
+Belum Masak (169),1.43,,1.43,unripe,unripe,OK
+Belum Masak (170),4.57,,4.57,unripe,unripe,OK
+Belum Masak (171),2.48,,2.48,unripe,unripe,OK
+Belum Masak (172),5.42,,5.42,unripe,unripe,OK
+Belum Masak (173),2.36,,2.36,unripe,unripe,OK
+Belum Masak (174),6.33,,6.33,unripe,unripe,OK
+Belum Masak (175),0.19,,0.19,unripe,unripe,OK
+Belum Masak (176),1.11,,1.11,unripe,unripe,OK
+Belum Masak (177),10.64,,10.64,unripe,unripe,OK
+Belum Masak (178),4.81,,4.81,unripe,unripe,OK
+Belum Masak (179),7.07,,7.07,unripe,unripe,OK
+Belum Masak (180),1.49,,1.49,unripe,unripe,OK
+Belum Masak (181),4.5,,4.5,unripe,unripe,OK
+Belum Masak (182),4.58,,4.58,unripe,unripe,OK
+Belum Masak (183),14.95,,14.95,unripe,unripe,OK
+Belum Masak (184),16.53,,16.53,unripe,unripe,OK
+Belum Masak (185),18.84,,18.84,unripe,unripe,OK
+Belum Masak (186),5.27,,5.27,unripe,unripe,OK
+Belum Masak (187),4.71,,4.71,unripe,unripe,OK
+Belum Masak (188),1.77,,1.77,unripe,unripe,OK
+Belum Masak (189),12.23,,12.23,unripe,unripe,OK
+Belum Masak (190),4.0,,4.0,unripe,unripe,OK
+Belum Masak (191),4.74,,4.74,unripe,unripe,OK
+Belum Masak (192),6.38,,6.38,unripe,unripe,OK
+Belum Masak (193),2.55,,2.55,unripe,unripe,OK
+Belum Masak (194),1.0,,1.0,unripe,unripe,OK
+Belum Masak (195),4.73,,4.73,unripe,unripe,OK
+Belum Masak (196),2.77,,2.77,unripe,unripe,OK
+Belum Masak (197),24.85,,24.85,under ripe,unripe,Misclassified
+Belum Masak (198),7.13,,7.13,unripe,unripe,OK
+Belum Masak (199),1.61,,1.61,unripe,unripe,OK
+Belum Masak (200),7.09,,7.09,unripe,unripe,OK
+Belum Masak (201),18.29,,18.29,unripe,unripe,OK
+Belum Masak (202),2.91,,2.91,unripe,unripe,OK
+Belum Masak (203),1.34,,1.34,unripe,unripe,OK
+Belum Masak (204),11.17,,11.17,unripe,unripe,OK
+Belum Masak (205),12.8,,12.8,unripe,unripe,OK
+Belum Masak (206),12.8,,12.8,unripe,unripe,OK
+Belum Masak (207),11.17,,11.17,unripe,unripe,OK
+Belum Masak (208),0.52,,0.52,unripe,unripe,OK
+Belum Masak (209),0.74,,0.74,unripe,unripe,OK
+Belum Masak (210),1.35,,1.35,unripe,unripe,OK
+Belum Masak (211),3.11,,3.11,unripe,unripe,OK
+Belum Masak (212),1.23,,1.23,unripe,unripe,OK
+Belum Masak (213),5.97,,5.97,unripe,unripe,OK
+Belum Masak (214),2.14,,2.14,unripe,unripe,OK
+Belum Masak (215),1.41,,1.41,unripe,unripe,OK
+Belum Masak (216),1.46,,1.46,unripe,unripe,OK
+Belum Masak (217),4.73,,4.73,unripe,unripe,OK
+Belum Masak (218),6.8,,6.8,unripe,unripe,OK
+Belum Masak (219),5.15,,5.15,unripe,unripe,OK
+Belum Masak (220),7.6,,7.6,unripe,unripe,OK
+Belum Masak (221),6.21,,6.21,unripe,unripe,OK
+Belum Masak (222),3.8,,3.8,unripe,unripe,OK
+Belum Masak (223),18.32,,18.32,unripe,unripe,OK
+Belum Masak (224),1.23,,1.23,unripe,unripe,OK
+Belum Masak (225),1.32,,1.32,unripe,unripe,OK
+Belum Masak (226),3.42,,3.42,unripe,unripe,OK
+Belum Masak (227),3.45,,3.45,unripe,unripe,OK
+Belum Masak (228),5.7,,5.7,unripe,unripe,OK
+Belum Masak (229),14.86,,14.86,unripe,unripe,OK
+Belum Masak (230),3.27,,3.27,unripe,unripe,OK
+Belum Masak (231),7.15,,7.15,unripe,unripe,OK
+Belum Masak (232),14.48,,14.48,unripe,unripe,OK
+Belum Masak (233),11.45,,11.45,unripe,unripe,OK
+Belum Masak (234),7.83,,7.83,unripe,unripe,OK
+Belum Masak (235),7.97,,7.97,unripe,unripe,OK
+Belum Masak (236),6.19,,6.19,unripe,unripe,OK
+Belum Masak (237),7.77,,7.77,unripe,unripe,OK
+Belum Masak (238),7.05,,7.05,unripe,unripe,OK
+Belum Masak (239),10.72,,10.72,unripe,unripe,OK
+Belum Masak (240),12.26,,12.26,unripe,unripe,OK
+Belum Masak (241),3.09,,3.09,unripe,unripe,OK
+Belum Masak (242),1.96,,1.96,unripe,unripe,OK
+Belum Masak (243),4.22,,4.22,unripe,unripe,OK
+Belum Masak (244),3.79,,3.79,unripe,unripe,OK
+Belum Masak (245),4.21,,4.21,unripe,unripe,OK
+Belum Masak (246),18.2,,18.2,unripe,unripe,OK
+Belum Masak (247),7.65,,7.65,unripe,unripe,OK
+Belum Masak (248),4.9,,4.9,unripe,unripe,OK
+Belum Masak (249),4.84,,4.84,unripe,unripe,OK
+Belum Masak (250),2.24,,2.24,unripe,unripe,OK
+Belum Masak (251),2.42,,2.42,unripe,unripe,OK
+Belum Masak (252),11.59,,11.59,unripe,unripe,OK
+Belum Masak (253),9.68,,9.68,unripe,unripe,OK
+Belum Masak (254),19.97,,19.97,unripe,unripe,OK
+Belum Masak (255),16.41,,16.41,unripe,unripe,OK
+Belum Masak (256),23.91,,23.91,under ripe,unripe,Misclassified
+Belum Masak (257),4.21,,4.21,unripe,unripe,OK
+Belum Masak (258),3.08,,3.08,unripe,unripe,OK
+Belum Masak (259),19.41,,19.41,unripe,unripe,OK
+Belum Masak (260),6.99,,6.99,unripe,unripe,OK
+Belum Masak (261),7.14,,7.14,unripe,unripe,OK
+Belum Masak (262),5.96,,5.96,unripe,unripe,OK
+Belum Masak (263),19.49,,19.49,unripe,unripe,OK
+Belum Masak (264),17.86,,17.86,unripe,unripe,OK
+Belum Masak (265),24.43,,24.43,under ripe,unripe,Misclassified
+Belum Masak (266),12.32,,12.32,unripe,unripe,OK
+Belum Masak (267),15.99,,15.99,unripe,unripe,OK
+Belum Masak (268),11.2,,11.2,unripe,unripe,OK
+Belum Masak (269),15.06,,15.06,unripe,unripe,OK
+Belum Masak (270),7.33,,7.33,unripe,unripe,OK
+Belum Masak (271),3.55,,3.55,unripe,unripe,OK
+Belum Masak (272),21.35,,21.35,under ripe,unripe,Misclassified
+Belum Masak (273),8.73,,8.73,unripe,unripe,OK
+Belum Masak (274),21.68,,21.68,under ripe,unripe,Misclassified
+Belum Masak (275),5.09,,5.09,unripe,unripe,OK
+Belum Masak (276),1.93,,1.93,unripe,unripe,OK
+Belum Masak (277),9.27,,9.27,unripe,unripe,OK
+Belum Masak (278),7.65,,7.65,unripe,unripe,OK
+Belum Masak (279),0.0,,0.0,unripe,unripe,OK
+Belum Masak (280),0.0,,0.0,unripe,unripe,OK
+Belum Masak (281),5.02,,5.02,unripe,unripe,OK
+Belum Masak (282),6.24,,6.24,unripe,unripe,OK
+Belum Masak (283),2.43,,2.43,unripe,unripe,OK
+Belum Masak (284),3.8,,3.8,unripe,unripe,OK
+Belum Masak (285),6.43,,6.43,unripe,unripe,OK
+Belum Masak (286),2.84,,2.84,unripe,unripe,OK
+Belum Masak (287),3.06,,3.06,unripe,unripe,OK
+Belum Masak (288),7.02,,7.02,unripe,unripe,OK
+Belum Masak (289),7.9,,7.9,unripe,unripe,OK
+Belum Masak (290),8.6,,8.6,unripe,unripe,OK
+Belum Masak (291),21.96,,21.96,under ripe,unripe,Misclassified
+Belum Masak (292),11.75,,11.75,unripe,unripe,OK
+Belum Masak (293),13.52,,13.52,unripe,unripe,OK
+Belum Masak (294),1.92,,1.92,unripe,unripe,OK
+Belum Masak (295),10.07,,10.07,unripe,unripe,OK
+Belum Masak (296),8.31,,8.31,unripe,unripe,OK
+Belum Masak (297),3.05,,3.05,unripe,unripe,OK
+Belum Masak (298),7.47,,7.47,unripe,unripe,OK
+Belum Masak (299),13.5,,13.5,unripe,unripe,OK
+Belum Masak (300),14.24,,14.24,unripe,unripe,OK
+Belum Masak (301),14.98,,14.98,unripe,unripe,OK
+Belum Masak (302),0.22,,0.22,unripe,unripe,OK
+Belum Masak (303),5.68,,5.68,unripe,unripe,OK
+Belum Masak (304),0.86,,0.86,unripe,unripe,OK
+Belum Masak (305),7.58,,7.58,unripe,unripe,OK
+Belum Masak (306),11.96,,11.96,unripe,unripe,OK
+Belum Masak (307),15.13,,15.13,unripe,unripe,OK
+Belum Masak (308),5.0,,5.0,unripe,unripe,OK
+Belum Masak (309),5.03,,5.03,unripe,unripe,OK
+Belum Masak (310),4.72,,4.72,unripe,unripe,OK
+Belum Masak (311),3.83,,3.83,unripe,unripe,OK
+Belum Masak (312),1.61,,1.61,unripe,unripe,OK
+Belum Masak (313),5.44,,5.44,unripe,unripe,OK
+Belum Masak (314),4.79,,4.79,unripe,unripe,OK
+Belum Masak (315),3.87,,3.87,unripe,unripe,OK
+Belum Masak (316),2.0,,2.0,unripe,unripe,OK
+Belum Masak (317),9.69,,9.69,unripe,unripe,OK
+Belum Masak (318),7.88,,7.88,unripe,unripe,OK
+Belum Masak (319),5.74,,5.74,unripe,unripe,OK
+Belum Masak (320),7.11,,7.11,unripe,unripe,OK
+Belum Masak (321),17.42,,17.42,unripe,unripe,OK
+Belum Masak (322),11.77,,11.77,unripe,unripe,OK
+Belum Masak (323),11.43,,11.43,unripe,unripe,OK
+Belum Masak (324),19.09,,19.09,unripe,unripe,OK
+Belum Masak (325),9.48,,9.48,unripe,unripe,OK
+Belum Masak (326),6.29,,6.29,unripe,unripe,OK
+Belum Masak (327),0.23,,0.23,unripe,unripe,OK
+Belum Masak (328),1.52,,1.52,unripe,unripe,OK
+Belum Masak (329),5.04,,5.04,unripe,unripe,OK
+Belum Masak (330),27.18,,27.18,under ripe,unripe,Misclassified
+Belum Masak (331),31.42,,31.42,under ripe,unripe,Misclassified
+Belum Masak (332),18.93,,18.93,unripe,unripe,OK
+Belum Masak (333),30.91,,30.91,under ripe,unripe,Misclassified
+Belum Masak (334),0.75,,0.75,unripe,unripe,OK
+Belum Masak (335),5.14,,5.14,unripe,unripe,OK
+Belum Masak (336),14.34,,14.34,unripe,unripe,OK
+Belum Masak (337),1.04,,1.04,unripe,unripe,OK
+Belum Masak (338),6.59,,6.59,unripe,unripe,OK
+Belum Masak (339),1.49,,1.49,unripe,unripe,OK
+Belum Masak (340),1.2,,1.2,unripe,unripe,OK
+Belum Masak (341),1.46,,1.46,unripe,unripe,OK
+Belum Masak (342),1.2,,1.2,unripe,unripe,OK
+Belum Masak (343),11.47,,11.47,unripe,unripe,OK
+Belum Masak (344),17.08,,17.08,unripe,unripe,OK
+Belum Masak (345),6.07,,6.07,unripe,unripe,OK
+Belum Masak (346),12.57,,12.57,unripe,unripe,OK
+Belum Masak (347),8.74,,8.74,unripe,unripe,OK
+Belum Masak (348),9.44,,9.44,unripe,unripe,OK
+Belum Masak (349),14.4,,14.4,unripe,unripe,OK
+Belum Masak (350),10.7,,10.7,unripe,unripe,OK
+Belum Masak (351),5.31,,5.31,unripe,unripe,OK
+Belum Masak (352),16.07,,16.07,unripe,unripe,OK
+Belum Masak (353),14.68,,14.68,unripe,unripe,OK
+Belum Masak (354),11.08,,11.08,unripe,unripe,OK
+Belum Masak (355),0.01,,0.01,unripe,unripe,OK
+Belum Masak (356),0.06,,0.06,unripe,unripe,OK
+Belum Masak (357),0.34,,0.34,unripe,unripe,OK
+Belum Masak (358),3.45,,3.45,unripe,unripe,OK
+Belum Masak (359),5.7,,5.7,unripe,unripe,OK
+Belum Masak (360),14.86,,14.86,unripe,unripe,OK
+Belum Masak (361),3.27,,3.27,unripe,unripe,OK
+Belum Masak (362),7.15,,7.15,unripe,unripe,OK
+Belum Masak (363),14.48,,14.48,unripe,unripe,OK
+Belum Masak (364),11.45,,11.45,unripe,unripe,OK
+Belum Masak (365),7.83,,7.83,unripe,unripe,OK
+Belum Masak (366),7.97,,7.97,unripe,unripe,OK
+Belum Masak (367),6.19,,6.19,unripe,unripe,OK
+Belum Masak (368),7.77,,7.77,unripe,unripe,OK
+Belum Masak (369),7.05,,7.05,unripe,unripe,OK
+Belum Masak (370),10.72,,10.72,unripe,unripe,OK
+Belum Masak (371),3.09,,3.09,unripe,unripe,OK
+Belum Masak (372),1.96,,1.96,unripe,unripe,OK
+Belum Masak (373),4.22,,4.22,unripe,unripe,OK
+Belum Masak (374),3.79,,3.79,unripe,unripe,OK
+Belum Masak (375),4.21,,4.21,unripe,unripe,OK
+Belum Masak (376),18.2,,18.2,unripe,unripe,OK
+Belum Masak (377),7.65,,7.65,unripe,unripe,OK
+Belum Masak (378),4.9,,4.9,unripe,unripe,OK
+Belum Masak (379),4.84,,4.84,unripe,unripe,OK
+Belum Masak (380),2.24,,2.24,unripe,unripe,OK
+Belum Masak (381),2.42,,2.42,unripe,unripe,OK
+Belum Masak (382),11.59,,11.59,unripe,unripe,OK
+Belum Masak (383),9.68,,9.68,unripe,unripe,OK
+Belum Masak (384),19.97,,19.97,unripe,unripe,OK
+Belum Masak (385),16.41,,16.41,unripe,unripe,OK
+Belum Masak (386),23.91,,23.91,under ripe,unripe,Misclassified
+Belum Masak (387),4.21,,4.21,unripe,unripe,OK
+Belum Masak (388),3.08,,3.08,unripe,unripe,OK
+Belum Masak (389),19.41,,19.41,unripe,unripe,OK
+Belum Masak (390),6.99,,6.99,unripe,unripe,OK
+Belum Masak (391),7.14,,7.14,unripe,unripe,OK
+Belum Masak (392),5.96,,5.96,unripe,unripe,OK
+Belum Masak (393),19.49,,19.49,unripe,unripe,OK
+Belum Masak (394),17.86,,17.86,unripe,unripe,OK
+Belum Masak (395),24.43,,24.43,under ripe,unripe,Misclassified
+Belum Masak (396),12.32,,12.32,unripe,unripe,OK
+Belum Masak (397),15.99,,15.99,unripe,unripe,OK
+Belum Masak (398),11.2,,11.2,unripe,unripe,OK
+Belum Masak (399),15.06,,15.06,unripe,unripe,OK
+Belum Masak (400),7.33,,7.33,unripe,unripe,OK
+Belum Masak (401),3.55,,3.55,unripe,unripe,OK
+Belum Masak (402),21.35,,21.35,under ripe,unripe,Misclassified
+Belum Masak (403),8.73,,8.73,unripe,unripe,OK
+Belum Masak (404),21.68,,21.68,under ripe,unripe,Misclassified
+Belum Masak (405),5.09,,5.09,unripe,unripe,OK
+Belum Masak (406),0.82,,0.82,unripe,unripe,OK
+Belum Masak (407),1.93,,1.93,unripe,unripe,OK
+Belum Masak (408),9.27,,9.27,unripe,unripe,OK
+Belum Masak (409),7.65,,7.65,unripe,unripe,OK
+Belum Masak (410),0.0,,0.0,unripe,unripe,OK
+Belum Masak (411),0.0,,0.0,unripe,unripe,OK
+Belum Masak (412),5.02,,5.02,unripe,unripe,OK
+Belum Masak (413),6.24,,6.24,unripe,unripe,OK
+Belum Masak (414),2.43,,2.43,unripe,unripe,OK
+Belum Masak (415),3.8,,3.8,unripe,unripe,OK
+Belum Masak (416),6.43,,6.43,unripe,unripe,OK
+Belum Masak (417),2.84,,2.84,unripe,unripe,OK
+Belum Masak (418),3.06,,3.06,unripe,unripe,OK
+Belum Masak (419),7.02,,7.02,unripe,unripe,OK
+Belum Masak (420),7.9,,7.9,unripe,unripe,OK
+Belum Masak (421),8.6,,8.6,unripe,unripe,OK
+Belum Masak (422),21.96,,21.96,under ripe,unripe,Misclassified
+Belum Masak (423),11.75,,11.75,unripe,unripe,OK
+Belum Masak (424),13.52,,13.52,unripe,unripe,OK
+Belum Masak (425),1.92,,1.92,unripe,unripe,OK
+Belum Masak (426),10.07,,10.07,unripe,unripe,OK
+Belum Masak (427),8.31,,8.31,unripe,unripe,OK
+Belum Masak (428),3.05,,3.05,unripe,unripe,OK
+Belum Masak (429),7.47,,7.47,unripe,unripe,OK
+Belum Masak (430),13.5,,13.5,unripe,unripe,OK
+Belum Masak (431),14.24,,14.24,unripe,unripe,OK
+Belum Masak (432),14.98,,14.98,unripe,unripe,OK
+Belum Masak (433),0.22,,0.22,unripe,unripe,OK
+Belum Masak (434),5.68,,5.68,unripe,unripe,OK
+Belum Masak (435),0.86,,0.86,unripe,unripe,OK
+Belum Masak (436),7.58,,7.58,unripe,unripe,OK
+Belum Masak (437),11.96,,11.96,unripe,unripe,OK
+Belum Masak (438),15.13,,15.13,unripe,unripe,OK
+Belum Masak (439),5.0,,5.0,unripe,unripe,OK
+Belum Masak (440),5.03,,5.03,unripe,unripe,OK
+Belum Masak (441),4.72,,4.72,unripe,unripe,OK
+Belum Masak (442),3.83,,3.83,unripe,unripe,OK
+Belum Masak (443),1.61,,1.61,unripe,unripe,OK
+Belum Masak (444),5.44,,5.44,unripe,unripe,OK
+Belum Masak (445),4.79,,4.79,unripe,unripe,OK
+Belum Masak (446),3.87,,3.87,unripe,unripe,OK
+Belum Masak (447),2.0,,2.0,unripe,unripe,OK
+Belum Masak (448),9.69,,9.69,unripe,unripe,OK
+Belum Masak (449),7.88,,7.88,unripe,unripe,OK
+Belum Masak (450),5.74,,5.74,unripe,unripe,OK
+Belum Masak (451),7.11,,7.11,unripe,unripe,OK
+Belum Masak (452),17.42,,17.42,unripe,unripe,OK
+Belum Masak (453),11.77,,11.77,unripe,unripe,OK
+Belum Masak (454),11.43,,11.43,unripe,unripe,OK
+Belum Masak (455),19.09,,19.09,unripe,unripe,OK
+Belum Masak (456),9.48,,9.48,unripe,unripe,OK
+Belum Masak (457),6.29,,6.29,unripe,unripe,OK
+Belum Masak (458),0.23,,0.23,unripe,unripe,OK
+Belum Masak (459),1.52,,1.52,unripe,unripe,OK
+Belum Masak (460),5.04,,5.04,unripe,unripe,OK
+Masak (1),6.49,,6.49,unripe,ripe,Misclassified
+Masak (2),20.59,,20.59,under ripe,ripe,Misclassified
+Masak (5),9.74,,9.74,unripe,ripe,Misclassified
+Masak (6),4.88,,4.88,unripe,ripe,Misclassified
+Masak (7),3.11,,3.11,unripe,ripe,Misclassified
+Masak (8),8.52,,8.52,unripe,ripe,Misclassified
+Masak (9),13.18,,13.18,unripe,ripe,Misclassified
+Masak (10),12.76,,12.76,unripe,ripe,Misclassified
+Masak (11),10.01,,10.01,unripe,ripe,Misclassified
+Masak (12),5.22,,5.22,unripe,ripe,Misclassified
+Masak (13),6.77,,6.77,unripe,ripe,Misclassified
+Masak (14),7.0,,7.0,unripe,ripe,Misclassified
+Masak (15),6.66,,6.66,unripe,ripe,Misclassified
+Masak (16),6.62,,6.62,unripe,ripe,Misclassified
+Masak (17),5.35,,5.35,unripe,ripe,Misclassified
+Masak (18),7.26,,7.26,unripe,ripe,Misclassified
+Masak (19),7.01,,7.01,unripe,ripe,Misclassified
+Masak (20),5.12,,5.12,unripe,ripe,Misclassified
+Masak (21),11.33,,11.33,unripe,ripe,Misclassified
+Masak (22),8.02,,8.02,unripe,ripe,Misclassified
+Masak (23),11.01,,11.01,unripe,ripe,Misclassified
+Masak (24),10.43,,10.43,unripe,ripe,Misclassified
+Masak (25),9.78,,9.78,unripe,ripe,Misclassified
+Masak (26),7.23,,7.23,unripe,ripe,Misclassified
+Masak (27),8.85,,8.85,unripe,ripe,Misclassified
+Masak (28),6.58,,6.58,unripe,ripe,Misclassified
+Masak (29),8.72,,8.72,unripe,ripe,Misclassified
+Masak (30),8.04,,8.04,unripe,ripe,Misclassified
+Masak (31),9.28,,9.28,unripe,ripe,Misclassified
+Masak (32),6.65,,6.65,unripe,ripe,Misclassified
+Masak (33),5.92,,5.92,unripe,ripe,Misclassified
+Masak (34),4.92,,4.92,unripe,ripe,Misclassified
+Masak (35),4.45,,4.45,unripe,ripe,Misclassified
+Masak (36),4.14,,4.14,unripe,ripe,Misclassified
+Masak (37),4.5,,4.5,unripe,ripe,Misclassified
+Masak (38),8.7,,8.7,unripe,ripe,Misclassified
+Masak (39),3.84,,3.84,unripe,ripe,Misclassified
+Masak (40),5.02,,5.02,unripe,ripe,Misclassified
+Masak (41),3.22,,3.22,unripe,ripe,Misclassified
+Masak (42),4.91,,4.91,unripe,ripe,Misclassified
+Masak (43),10.3,,10.3,unripe,ripe,Misclassified
+Masak (44),14.46,,14.46,unripe,ripe,Misclassified
+Masak (45),7.91,,7.91,unripe,ripe,Misclassified
+Masak (46),7.18,,7.18,unripe,ripe,Misclassified
+Masak (47),5.35,,5.35,unripe,ripe,Misclassified
+Masak (48),5.94,,5.94,unripe,ripe,Misclassified
+Masak (49),9.27,,9.27,unripe,ripe,Misclassified
+Masak (50),1.13,,1.13,unripe,ripe,Misclassified
+Masak (51),4.94,,4.94,unripe,ripe,Misclassified
+Masak (52),3.5,,3.5,unripe,ripe,Misclassified
+Masak (53),2.76,,2.76,unripe,ripe,Misclassified
+Masak (54),2.73,,2.73,unripe,ripe,Misclassified
+Masak (55),7.56,,7.56,unripe,ripe,Misclassified
+Masak (56),10.33,,10.33,unripe,ripe,Misclassified
+Masak (57),9.56,,9.56,unripe,ripe,Misclassified
+Masak (58),6.68,,6.68,unripe,ripe,Misclassified
+Masak (59),5.51,,5.51,unripe,ripe,Misclassified
+Masak (60),9.96,,9.96,unripe,ripe,Misclassified
+Masak (61),12.27,,12.27,unripe,ripe,Misclassified
+Masak (62),14.71,,14.71,unripe,ripe,Misclassified
+Masak (63),15.11,,15.11,unripe,ripe,Misclassified
+Masak (64),13.14,,13.14,unripe,ripe,Misclassified
+Masak (65),10.67,,10.67,unripe,ripe,Misclassified
+Masak (66),0.0,,0.0,unripe,ripe,Misclassified
+Masak (67),4.01,,4.01,unripe,ripe,Misclassified
+Masak (68),4.43,,4.43,unripe,ripe,Misclassified
+Masak (69),2.78,,2.78,unripe,ripe,Misclassified
+Masak (70),7.09,,7.09,unripe,ripe,Misclassified
+Masak (71),5.91,,5.91,unripe,ripe,Misclassified
+Masak (72),2.97,,2.97,unripe,ripe,Misclassified
+Masak (73),1.5,,1.5,unripe,ripe,Misclassified
+Masak (74),0.8,,0.8,unripe,ripe,Misclassified
+Masak (75),21.75,,21.75,under ripe,ripe,Misclassified
+Masak (76),10.63,,10.63,unripe,ripe,Misclassified
+Masak (77),7.31,,7.31,unripe,ripe,Misclassified
+Masak (78),15.6,,15.6,unripe,ripe,Misclassified
+Masak (79),6.57,,6.57,unripe,ripe,Misclassified
+Masak (80),17.93,,17.93,unripe,ripe,Misclassified
+Masak (81),9.47,,9.47,unripe,ripe,Misclassified
+Masak (82),14.16,,14.16,unripe,ripe,Misclassified
+Masak (83),7.6,,7.6,unripe,ripe,Misclassified
+Masak (84),8.5,,8.5,unripe,ripe,Misclassified
+Masak (85),17.27,,17.27,unripe,ripe,Misclassified
+Masak (86),9.81,,9.81,unripe,ripe,Misclassified
+Masak (87),3.28,,3.28,unripe,ripe,Misclassified
+Masak (88),3.35,,3.35,unripe,ripe,Misclassified
+Masak (89),11.44,,11.44,unripe,ripe,Misclassified
+Masak (90),9.96,,9.96,unripe,ripe,Misclassified
+Masak (91),9.19,,9.19,unripe,ripe,Misclassified
+Masak (92),9.74,,9.74,unripe,ripe,Misclassified
+Masak (93),12.15,,12.15,unripe,ripe,Misclassified
+Masak (94),11.67,,11.67,unripe,ripe,Misclassified
+Masak (95),4.31,,4.31,unripe,ripe,Misclassified
+Masak (96),3.78,,3.78,unripe,ripe,Misclassified
+Masak (97),3.83,,3.83,unripe,ripe,Misclassified
+Masak (98),5.36,,5.36,unripe,ripe,Misclassified
+Masak (99),4.78,,4.78,unripe,ripe,Misclassified
+Masak (100),10.57,,10.57,unripe,ripe,Misclassified
+Masak (101),11.8,,11.8,unripe,ripe,Misclassified
+Masak (102),11.81,,11.81,unripe,ripe,Misclassified
+Masak (103),8.27,,8.27,unripe,ripe,Misclassified
+Masak (104),4.46,,4.46,unripe,ripe,Misclassified
+Masak (105),3.11,,3.11,unripe,ripe,Misclassified
+Masak (106),4.01,,4.01,unripe,ripe,Misclassified
+Masak (107),4.88,,4.88,unripe,ripe,Misclassified
+Masak (108),4.81,,4.81,unripe,ripe,Misclassified
+Masak (109),7.06,,7.06,unripe,ripe,Misclassified
+Masak (110),6.09,,6.09,unripe,ripe,Misclassified
+Masak (111),6.64,,6.64,unripe,ripe,Misclassified
+Masak (112),6.3,,6.3,unripe,ripe,Misclassified
+Masak (113),5.68,,5.68,unripe,ripe,Misclassified
+Masak (114),7.0,,7.0,unripe,ripe,Misclassified
+Masak (115),5.91,,5.91,unripe,ripe,Misclassified
+Masak (116),5.83,,5.83,unripe,ripe,Misclassified
+Masak (117),5.11,,5.11,unripe,ripe,Misclassified
+Masak (118),4.56,,4.56,unripe,ripe,Misclassified
+Masak (119),4.91,,4.91,unripe,ripe,Misclassified
+Masak (120),7.59,,7.59,unripe,ripe,Misclassified
+Masak (121),8.49,,8.49,unripe,ripe,Misclassified
+Masak (126),13.18,,13.18,unripe,ripe,Misclassified
+Masak (130),8.71,,8.71,unripe,ripe,Misclassified
+Masak (138),10.01,,10.01,unripe,ripe,Misclassified
+Masak (139),8.71,,8.71,unripe,ripe,Misclassified
+Masak (140),8.6,,8.6,unripe,ripe,Misclassified
+Masak (141),7.91,,7.91,unripe,ripe,Misclassified
+Masak (142),9.59,,9.59,unripe,ripe,Misclassified
+Masak (143),3.88,,3.88,unripe,ripe,Misclassified
+Masak (144),4.29,,4.29,unripe,ripe,Misclassified
+Masak (145),4.38,,4.38,unripe,ripe,Misclassified
+Masak (149),5.79,,5.79,unripe,ripe,Misclassified
+Masak (150),7.11,,7.11,unripe,ripe,Misclassified
+Masak (151),9.7,,9.7,unripe,ripe,Misclassified
+Masak (152),11.08,,11.08,unripe,ripe,Misclassified
+Masak (153),11.18,,11.18,unripe,ripe,Misclassified
+Masak (157),3.39,,3.39,unripe,ripe,Misclassified
+Masak (159),4.47,,4.47,unripe,ripe,Misclassified
+Masak (161),6.89,,6.89,unripe,ripe,Misclassified
+Masak (166),8.94,,8.94,unripe,ripe,Misclassified
+Masak (167),9.3,,9.3,unripe,ripe,Misclassified
+Masak (170),5.39,,5.39,unripe,ripe,Misclassified
+Masak (173),7.8,,7.8,unripe,ripe,Misclassified
+Masak (174),6.62,,6.62,unripe,ripe,Misclassified
+Masak (181),5.23,,5.23,unripe,ripe,Misclassified
+Masak (182),5.17,,5.17,unripe,ripe,Misclassified
+Masak (183),4.86,,4.86,unripe,ripe,Misclassified
+Masak (184),5.51,,5.51,unripe,ripe,Misclassified
+Masak (187),4.34,,4.34,unripe,ripe,Misclassified
+Masak (188),6.44,,6.44,unripe,ripe,Misclassified
+Masak (190),6.37,,6.37,unripe,ripe,Misclassified
+Masak (191),7.26,,7.26,unripe,ripe,Misclassified
+Masak (192),9.62,,9.62,unripe,ripe,Misclassified
+Masak (193),7.01,,7.01,unripe,ripe,Misclassified
+Masak (194),8.25,,8.25,unripe,ripe,Misclassified
+Masak (195),8.18,,8.18,unripe,ripe,Misclassified
+Masak (197),5.12,,5.12,unripe,ripe,Misclassified
+Masak (198),4.87,,4.87,unripe,ripe,Misclassified
+Masak (199),4.82,,4.82,unripe,ripe,Misclassified
+Masak (200),3.73,,3.73,unripe,ripe,Misclassified
+Masak (201),3.54,,3.54,unripe,ripe,Misclassified
+Masak (202),3.82,,3.82,unripe,ripe,Misclassified
+Masak (203),4.45,,4.45,unripe,ripe,Misclassified
+Masak (204),8.3,,8.3,unripe,ripe,Misclassified
+Masak (205),11.33,,11.33,unripe,ripe,Misclassified
+Masak (206),8.26,,8.26,unripe,ripe,Misclassified
+Masak (207),8.12,,8.12,unripe,ripe,Misclassified
+Masak (208),10.68,,10.68,unripe,ripe,Misclassified
+Masak (209),14.49,,14.49,unripe,ripe,Misclassified
+Masak (210),19.38,,19.38,unripe,ripe,Misclassified
+Masak (211),21.37,,21.37,under ripe,ripe,Misclassified
+Masak (212),17.92,,17.92,unripe,ripe,Misclassified
+Masak (213),14.4,,14.4,unripe,ripe,Misclassified
+Masak (214),11.66,,11.66,unripe,ripe,Misclassified
+Masak (215),8.02,,8.02,unripe,ripe,Misclassified
+Masak (216),8.93,,8.93,unripe,ripe,Misclassified
+Masak (217),9.64,,9.64,unripe,ripe,Misclassified
+Masak (218),9.13,,9.13,unripe,ripe,Misclassified
+Masak (219),10.95,,10.95,unripe,ripe,Misclassified
+Masak (220),13.98,,13.98,unripe,ripe,Misclassified
+Masak (221),13.2,,13.2,unripe,ripe,Misclassified
+Masak (222),14.02,,14.02,unripe,ripe,Misclassified
+Masak (223),13.38,,13.38,unripe,ripe,Misclassified
+Masak (224),13.69,,13.69,unripe,ripe,Misclassified
+Masak (225),11.48,,11.48,unripe,ripe,Misclassified
+Masak (226),11.31,,11.31,unripe,ripe,Misclassified
+Masak (227),7.63,,7.63,unripe,ripe,Misclassified
+Masak (228),11.01,,11.01,unripe,ripe,Misclassified
+Masak (229),10.89,,10.89,unripe,ripe,Misclassified
+Masak (230),10.43,,10.43,unripe,ripe,Misclassified
+Masak (231),11.04,,11.04,unripe,ripe,Misclassified
+Masak (232),10.02,,10.02,unripe,ripe,Misclassified
+Masak (233),9.96,,9.96,unripe,ripe,Misclassified
+Masak (234),9.27,,9.27,unripe,ripe,Misclassified
+Masak (235),8.37,,8.37,unripe,ripe,Misclassified
+Masak (236),9.78,,9.78,unripe,ripe,Misclassified
+Masak (237),10.73,,10.73,unripe,ripe,Misclassified
+Masak (238),10.62,,10.62,unripe,ripe,Misclassified
+Masak (239),13.59,,13.59,unripe,ripe,Misclassified
+Masak (240),7.23,,7.23,unripe,ripe,Misclassified
+Masak (241),8.1,,8.1,unripe,ripe,Misclassified
+Masak (242),9.66,,9.66,unripe,ripe,Misclassified
+Masak (243),8.1,,8.1,unripe,ripe,Misclassified
+Masak (244),8.04,,8.04,unripe,ripe,Misclassified
+Masak (245),8.35,,8.35,unripe,ripe,Misclassified
+Masak (246),8.6,,8.6,unripe,ripe,Misclassified
+Masak (247),9.28,,9.28,unripe,ripe,Misclassified
+Masak (248),10.36,,10.36,unripe,ripe,Misclassified
+Masak (249),8.62,,8.62,unripe,ripe,Misclassified
+Masak (250),5.03,,5.03,unripe,ripe,Misclassified
+Masak (251),4.61,,4.61,unripe,ripe,Misclassified
+Masak (252),5.86,,5.86,unripe,ripe,Misclassified
+Masak (253),8.55,,8.55,unripe,ripe,Misclassified
+Masak (254),8.45,,8.45,unripe,ripe,Misclassified
+Masak (255),13.43,,13.43,unripe,ripe,Misclassified
+Masak (256),1.67,,1.67,unripe,ripe,Misclassified
+Masak (257),12.15,,12.15,unripe,ripe,Misclassified
+Masak (258),7.41,,7.41,unripe,ripe,Misclassified
+Masak (259),4.63,,4.63,unripe,ripe,Misclassified
+Masak (260),7.31,,7.31,unripe,ripe,Misclassified
+Masak (261),10.61,,10.61,unripe,ripe,Misclassified
+Masak (262),12.66,,12.66,unripe,ripe,Misclassified
+Masak (263),9.97,,9.97,unripe,ripe,Misclassified
+Masak (264),5.03,,5.03,unripe,ripe,Misclassified
+Masak (265),7.22,,7.22,unripe,ripe,Misclassified
+Masak (266),12.71,,12.71,unripe,ripe,Misclassified
+Masak (267),13.83,,13.83,unripe,ripe,Misclassified
+Masak (268),5.0,,5.0,unripe,ripe,Misclassified
+Masak (269),13.51,,13.51,unripe,ripe,Misclassified
+Masak (270),7.47,,7.47,unripe,ripe,Misclassified
+Masak (271),3.95,,3.95,unripe,ripe,Misclassified
+Masak (272),4.18,,4.18,unripe,ripe,Misclassified
+Masak (273),9.77,,9.77,unripe,ripe,Misclassified
+Masak (274),7.49,,7.49,unripe,ripe,Misclassified
+Masak (275),10.07,,10.07,unripe,ripe,Misclassified
+Masak (276),5.57,,5.57,unripe,ripe,Misclassified
+Masak (277),4.63,,4.63,unripe,ripe,Misclassified
+Masak (278),6.41,,6.41,unripe,ripe,Misclassified
+Masak (279),10.78,,10.78,unripe,ripe,Misclassified
+Masak (280),5.05,,5.05,unripe,ripe,Misclassified
+Masak (281),9.75,,9.75,unripe,ripe,Misclassified
+Masak (282),7.78,,7.78,unripe,ripe,Misclassified
+Masak (283),4.38,,4.38,unripe,ripe,Misclassified
+Masak (284),2.72,,2.72,unripe,ripe,Misclassified
+Masak (285),1.25,,1.25,unripe,ripe,Misclassified
+Masak (286),3.83,,3.83,unripe,ripe,Misclassified
+Masak (287),20.39,,20.39,under ripe,ripe,Misclassified
+Masak (288),22.98,,22.98,under ripe,ripe,Misclassified
+Masak (289),11.88,,11.88,unripe,ripe,Misclassified
+Masak (290),12.3,,12.3,unripe,ripe,Misclassified
+Masak (291),3.98,,3.98,unripe,ripe,Misclassified
+Masak (292),19.6,,19.6,unripe,ripe,Misclassified
+Masak (293),3.37,,3.37,unripe,ripe,Misclassified
+Masak (294),4.63,,4.63,unripe,ripe,Misclassified
+Masak (295),9.26,,9.26,unripe,ripe,Misclassified
+Masak (296),6.0,,6.0,unripe,ripe,Misclassified
+Masak (297),5.29,,5.29,unripe,ripe,Misclassified
+Masak (298),1.47,,1.47,unripe,ripe,Misclassified
+Masak (299),5.62,,5.62,unripe,ripe,Misclassified
+Masak (300),2.84,,2.84,unripe,ripe,Misclassified
+Masak (301),2.07,,2.07,unripe,ripe,Misclassified
+Masak (302),3.55,,3.55,unripe,ripe,Misclassified
+Masak (303),4.6,,4.6,unripe,ripe,Misclassified
+Masak (304),3.38,,3.38,unripe,ripe,Misclassified
+Masak (305),4.46,,4.46,unripe,ripe,Misclassified
+Masak (306),3.25,,3.25,unripe,ripe,Misclassified
+Masak (307),4.32,,4.32,unripe,ripe,Misclassified
+Masak (308),4.48,,4.48,unripe,ripe,Misclassified
+Masak (309),3.24,,3.24,unripe,ripe,Misclassified
+Masak (310),5.19,,5.19,unripe,ripe,Misclassified
+Masak (311),6.49,,6.49,unripe,ripe,Misclassified
+Masak (312),5.0,,5.0,unripe,ripe,Misclassified
+Masak (313),4.99,,4.99,unripe,ripe,Misclassified
+Masak (314),4.17,,4.17,unripe,ripe,Misclassified
+Masak (315),41.26,,41.26,under ripe,ripe,Misclassified
+Masak (316),40.85,,40.85,under ripe,ripe,Misclassified
+Masak (317),40.82,,40.82,under ripe,ripe,Misclassified
+Masak (318),13.62,,13.62,unripe,ripe,Misclassified
+Masak (319),10.59,,10.59,unripe,ripe,Misclassified
+Masak (320),14.27,,14.27,unripe,ripe,Misclassified
+Masak (321),3.04,,3.04,unripe,ripe,Misclassified
+Masak (322),5.46,,5.46,unripe,ripe,Misclassified
+Masak (323),7.18,,7.18,unripe,ripe,Misclassified
+Masak (324),15.75,,15.75,unripe,ripe,Misclassified
+Masak (325),13.97,,13.97,unripe,ripe,Misclassified
+Masak (326),2.14,,2.14,unripe,ripe,Misclassified
+Masak (327),10.8,,10.8,unripe,ripe,Misclassified
+Masak (328),9.21,,9.21,unripe,ripe,Misclassified
+Masak (329),4.15,,4.15,unripe,ripe,Misclassified
+Masak (330),9.22,,9.22,unripe,ripe,Misclassified
+Masak (331),3.91,,3.91,unripe,ripe,Misclassified
+Masak (332),3.0,,3.0,unripe,ripe,Misclassified
+Masak (333),1.93,,1.93,unripe,ripe,Misclassified
+Masak (334),9.25,,9.25,unripe,ripe,Misclassified
+Masak (335),6.8,,6.8,unripe,ripe,Misclassified
+Masak (336),3.09,,3.09,unripe,ripe,Misclassified
+Masak (337),1.67,,1.67,unripe,ripe,Misclassified
+Masak (338),2.32,,2.32,unripe,ripe,Misclassified
+Masak (339),4.13,,4.13,unripe,ripe,Misclassified
+Masak (340),3.34,,3.34,unripe,ripe,Misclassified
+Masak (341),13.02,,13.02,unripe,ripe,Misclassified
+Masak (342),4.6,,4.6,unripe,ripe,Misclassified
+Masak (343),9.34,,9.34,unripe,ripe,Misclassified
+Masak (344),2.97,,2.97,unripe,ripe,Misclassified
+Masak (345),2.3,,2.3,unripe,ripe,Misclassified
+Masak (346),1.71,,1.71,unripe,ripe,Misclassified
+Masak (347),3.44,,3.44,unripe,ripe,Misclassified
+Masak (348),0.77,,0.77,unripe,ripe,Misclassified
+Masak (349),0.09,,0.09,unripe,ripe,Misclassified
+Masak (350),2.19,,2.19,unripe,ripe,Misclassified
+Masak (351),0.2,,0.2,unripe,ripe,Misclassified
+Masak (352),2.71,,2.71,unripe,ripe,Misclassified
+Masak (353),0.3,,0.3,unripe,ripe,Misclassified
+Masak (354),2.27,,2.27,unripe,ripe,Misclassified
+Masak (355),3.35,,3.35,unripe,ripe,Misclassified
+Masak (356),1.38,,1.38,unripe,ripe,Misclassified
+Masak (357),2.12,,2.12,unripe,ripe,Misclassified
+Masak (358),0.24,,0.24,unripe,ripe,Misclassified
+Masak (359),4.63,,4.63,unripe,ripe,Misclassified
+Masak (360),14.15,,14.15,unripe,ripe,Misclassified
+Masak (361),2.57,,2.57,unripe,ripe,Misclassified
+Masak (362),14.63,,14.63,unripe,ripe,Misclassified
+Masak (363),2.25,,2.25,unripe,ripe,Misclassified
+Masak (364),11.2,,11.2,unripe,ripe,Misclassified
+Masak (365),14.05,,14.05,unripe,ripe,Misclassified
+Masak (366),9.82,,9.82,unripe,ripe,Misclassified
+Masak (367),2.17,,2.17,unripe,ripe,Misclassified
+Masak (368),2.02,,2.02,unripe,ripe,Misclassified
+Masak (369),1.67,,1.67,unripe,ripe,Misclassified
+Masak (370),4.98,,4.98,unripe,ripe,Misclassified
+Masak (371),6.93,,6.93,unripe,ripe,Misclassified
+Masak (372),6.88,,6.88,unripe,ripe,Misclassified
+Masak (373),8.03,,8.03,unripe,ripe,Misclassified
+Masak (374),6.11,,6.11,unripe,ripe,Misclassified
+Masak (375),12.1,,12.1,unripe,ripe,Misclassified
+Masak (376),39.02,,39.02,under ripe,ripe,Misclassified
+Masak (377),2.62,,2.62,unripe,ripe,Misclassified
+Masak (378),0.97,,0.97,unripe,ripe,Misclassified
+Masak (379),20.0,,20.0,unripe,ripe,Misclassified
+Masak (380),18.89,,18.89,unripe,ripe,Misclassified
+Masak (381),2.66,,2.66,unripe,ripe,Misclassified
+Masak (382),12.79,,12.79,unripe,ripe,Misclassified
+Masak (383),12.79,,12.79,unripe,ripe,Misclassified
+Masak (384),12.94,,12.94,unripe,ripe,Misclassified
+Masak (385),16.92,,16.92,unripe,ripe,Misclassified
+Masak (386),32.23,,32.23,under ripe,ripe,Misclassified
+Masak (387),7.47,,7.47,unripe,ripe,Misclassified
+Masak (388),9.1,,9.1,unripe,ripe,Misclassified
+Masak (389),5.49,,5.49,unripe,ripe,Misclassified
+Masak (390),4.45,,4.45,unripe,ripe,Misclassified
+Masak (391),10.25,,10.25,unripe,ripe,Misclassified
+Masak (392),5.83,,5.83,unripe,ripe,Misclassified
+Masak (393),2.29,,2.29,unripe,ripe,Misclassified
+Masak (394),36.26,,36.26,under ripe,ripe,Misclassified
+Masak (395),25.67,,25.67,under ripe,ripe,Misclassified
+Masak (396),2.85,,2.85,unripe,ripe,Misclassified
+Masak (397),2.16,,2.16,unripe,ripe,Misclassified
+Masak (398),13.19,,13.19,unripe,ripe,Misclassified
+Masak (399),33.23,,33.23,under ripe,ripe,Misclassified
+Masak (400),1.38,,1.38,unripe,ripe,Misclassified
+Masak (401),13.05,,13.05,unripe,ripe,Misclassified
+Masak (402),11.71,,11.71,unripe,ripe,Misclassified
+Masak (403),15.19,,15.19,unripe,ripe,Misclassified
+Masak (404),14.09,,14.09,unripe,ripe,Misclassified
+Masak (405),6.81,,6.81,unripe,ripe,Misclassified
+Masak (406),28.57,,28.57,under ripe,ripe,Misclassified
+Masak (408),8.24,,8.24,unripe,ripe,Misclassified
+Masak (410),6.33,,6.33,unripe,ripe,Misclassified
+Masak (415),1.72,,1.72,unripe,ripe,Misclassified
+Masak (419),3.92,,3.92,unripe,ripe,Misclassified
+Masak (421),16.96,,16.96,unripe,ripe,Misclassified
+Masak (429),1.46,,1.46,unripe,ripe,Misclassified
+Masak (431),25.67,,25.67,under ripe,ripe,Misclassified
+Masak (433),8.17,,8.17,unripe,ripe,Misclassified
+Masak (434),18.39,,18.39,unripe,ripe,Misclassified
+Masak (435),7.95,,7.95,unripe,ripe,Misclassified
+Masak (436),15.3,,15.3,unripe,ripe,Misclassified
+Masak (437),14.8,,14.8,unripe,ripe,Misclassified
+Masak (438),16.91,,16.91,unripe,ripe,Misclassified
+Masak (439),5.66,,5.66,unripe,ripe,Misclassified
+Masak (440),16.09,,16.09,unripe,ripe,Misclassified
+Masak (441),11.48,,11.48,unripe,ripe,Misclassified
+Masak (442),17.05,,17.05,unripe,ripe,Misclassified
+Masak (443),18.6,,18.6,unripe,ripe,Misclassified
+Masak (444),13.34,,13.34,unripe,ripe,Misclassified
+Masak (445),20.69,,20.69,under ripe,ripe,Misclassified
+Masak (446),0.0,,0.0,unripe,ripe,Misclassified
+Masak (447),0.01,,0.01,unripe,ripe,Misclassified
+Masak (448),0.01,,0.01,unripe,ripe,Misclassified
+Masak (449),2.84,,2.84,unripe,ripe,Misclassified
+Masak (450),36.95,,36.95,under ripe,ripe,Misclassified
+Masak (452),8.62,,8.62,unripe,ripe,Misclassified
+Masak (453),9.14,,9.14,unripe,ripe,Misclassified
+Masak (454),6.99,,6.99,unripe,ripe,Misclassified
+Masak (455),21.81,,21.81,under ripe,ripe,Misclassified
+Masak (456),8.66,,8.66,unripe,ripe,Misclassified
+Masak (457),9.25,,9.25,unripe,ripe,Misclassified
+Masak (458),28.59,,28.59,under ripe,ripe,Misclassified
+Masak (459),40.16,,40.16,under ripe,ripe,Misclassified
+Masak (460),49.15,,49.15,ripe,ripe,OK
+Masak (461),11.7,,11.7,unripe,ripe,Misclassified
+Masak (462),44.54,,44.54,under ripe,ripe,Misclassified
+Masak (463),36.37,,36.37,under ripe,ripe,Misclassified
+Masak (464),46.73,,46.73,ripe,ripe,OK
+Masak (465),46.32,,46.32,ripe,ripe,OK
+Masak (466),25.52,,25.52,under ripe,ripe,Misclassified
+Masak (467),21.5,,21.5,under ripe,ripe,Misclassified
+Masak (468),17.74,,17.74,unripe,ripe,Misclassified
+Masak (469),46.76,,46.76,ripe,ripe,OK
+Masak (470),51.63,,51.63,ripe,ripe,OK
+Masak (471),60.83,,60.83,ripe,ripe,OK
+Masak (472),51.05,,51.05,ripe,ripe,OK
+Masak (473),12.44,,12.44,unripe,ripe,Misclassified
+Masak (475),28.64,,28.64,under ripe,ripe,Misclassified
+Masak (476),6.78,,6.78,unripe,ripe,Misclassified
+Masak (477),0.02,,0.02,unripe,ripe,Misclassified
+Masak (478),4.81,,4.81,unripe,ripe,Misclassified
+Masak (479),14.82,,14.82,unripe,ripe,Misclassified
+Masak (480),14.09,,14.09,unripe,ripe,Misclassified
+Masak (481),4.98,,4.98,unripe,ripe,Misclassified
+Masak (482),5.38,,5.38,unripe,ripe,Misclassified
+Masak (483),20.3,,20.3,under ripe,ripe,Misclassified
+Masak (484),11.57,,11.57,unripe,ripe,Misclassified
+Masak (485),13.41,,13.41,unripe,ripe,Misclassified
+Masak (486),30.84,,30.84,under ripe,ripe,Misclassified
+Masak (487),22.08,,22.08,under ripe,ripe,Misclassified
+Masak (488),17.66,,17.66,unripe,ripe,Misclassified
+Masak (489),32.58,,32.58,under ripe,ripe,Misclassified
+Masak (490),26.79,,26.79,under ripe,ripe,Misclassified
+Masak (491),33.88,,33.88,under ripe,ripe,Misclassified
+Masak (492),26.96,,26.96,under ripe,ripe,Misclassified
+Masak (493),24.54,,24.54,under ripe,ripe,Misclassified
+Masak (494),23.3,,23.3,under ripe,ripe,Misclassified
+Masak (495),19.73,,19.73,unripe,ripe,Misclassified
+Masak (496),17.64,,17.64,unripe,ripe,Misclassified
+Masak (497),28.69,,28.69,under ripe,ripe,Misclassified
+Masak (499),18.54,,18.54,unripe,ripe,Misclassified
+Masak (500),20.18,,20.18,under ripe,ripe,Misclassified
+Masak (501),9.88,,9.88,unripe,ripe,Misclassified
+Masak (502),9.91,,9.91,unripe,ripe,Misclassified
+Masak (503),25.5,,25.5,under ripe,ripe,Misclassified
+Masak (504),29.61,,29.61,under ripe,ripe,Misclassified
+Masak (505),41.88,,41.88,under ripe,ripe,Misclassified
+Masak (506),38.4,,38.4,under ripe,ripe,Misclassified
+Masak (507),12.24,,12.24,unripe,ripe,Misclassified
+Masak (509),28.64,,28.64,under ripe,ripe,Misclassified
+Masak (510),10.68,,10.68,unripe,ripe,Misclassified
+Masak (511),13.36,,13.36,unripe,ripe,Misclassified
+Masak (512),28.03,,28.03,under ripe,ripe,Misclassified
+Masak (513),17.41,,17.41,unripe,ripe,Misclassified
+Masak (514),23.19,,23.19,under ripe,ripe,Misclassified
+Masak (515),10.5,,10.5,unripe,ripe,Misclassified
+Masak (516),2.8,,2.8,unripe,ripe,Misclassified
+Masak (517),5.25,,5.25,unripe,ripe,Misclassified
+Masak (518),25.88,,25.88,under ripe,ripe,Misclassified
+Masak (519),14.84,,14.84,unripe,ripe,Misclassified
+Masak (520),32.23,,32.23,under ripe,ripe,Misclassified
+Masak (521),13.16,,13.16,unripe,ripe,Misclassified
+Masak (522),10.13,,10.13,unripe,ripe,Misclassified
+Masak (523),0.45,,0.45,unripe,ripe,Misclassified
+Masak (524),10.05,,10.05,unripe,ripe,Misclassified
+Masak (525),8.25,,8.25,unripe,ripe,Misclassified
+Terlalu Masak (1),2.43,,2.43,unripe,over ripe,Misclassified
+Terlalu Masak (2),11.48,,11.48,unripe,over ripe,Misclassified
+Terlalu Masak (3),14.01,,14.01,unripe,over ripe,Misclassified
+Terlalu Masak (4),3.26,,3.26,unripe,over ripe,Misclassified
+Terlalu Masak (5),2.36,,2.36,unripe,over ripe,Misclassified
+Terlalu Masak (6),5.73,,5.73,unripe,over ripe,Misclassified
+Terlalu Masak (7),4.06,,4.06,unripe,over ripe,Misclassified
+Terlalu Masak (8),3.01,,3.01,unripe,over ripe,Misclassified
+Terlalu Masak (9),32.96,,32.96,under ripe,over ripe,Misclassified
+Terlalu Masak (10),33.4,,33.4,under ripe,over ripe,Misclassified
+Terlalu Masak (11),23.71,,23.71,under ripe,over ripe,Misclassified
+Terlalu Masak (12),20.52,,20.52,under ripe,over ripe,Misclassified
+Terlalu Masak (13),32.44,,32.44,under ripe,over ripe,Misclassified
+Terlalu Masak (14),34.76,,34.76,under ripe,over ripe,Misclassified
+Terlalu Masak (15),35.12,,35.12,under ripe,over ripe,Misclassified
+Terlalu Masak (16),5.06,,5.06,unripe,over ripe,Misclassified
+Terlalu Masak (17),5.17,,5.17,unripe,over ripe,Misclassified
+Terlalu Masak (18),4.54,,4.54,unripe,over ripe,Misclassified
+Terlalu Masak (19),2.79,,2.79,unripe,over ripe,Misclassified
+Terlalu Masak (24),1.72,,1.72,unripe,over ripe,Misclassified
+Terlalu Masak (25),2.95,,2.95,unripe,over ripe,Misclassified
+Terlalu Masak (26),2.05,,2.05,unripe,over ripe,Misclassified
+Terlalu Masak (27),8.21,,8.21,unripe,over ripe,Misclassified
+Terlalu Masak (31),6.94,,6.94,unripe,over ripe,Misclassified
+Terlalu Masak (32),7.97,,7.97,unripe,over ripe,Misclassified
+Terlalu Masak (33),8.6,,8.6,unripe,over ripe,Misclassified
+Terlalu Masak (34),8.24,,8.24,unripe,over ripe,Misclassified
+Terlalu Masak (35),8.26,,8.26,unripe,over ripe,Misclassified
+Terlalu Masak (36),0.48,,0.48,unripe,over ripe,Misclassified
+Terlalu Masak (37),0.54,,0.54,unripe,over ripe,Misclassified
+Terlalu Masak (38),5.08,,5.08,unripe,over ripe,Misclassified
+Terlalu Masak (39),3.69,,3.69,unripe,over ripe,Misclassified
+Terlalu Masak (40),6.75,,6.75,unripe,over ripe,Misclassified
+Terlalu Masak (41),11.7,,11.7,unripe,over ripe,Misclassified
+Terlalu Masak (42),0.5,,0.5,unripe,over ripe,Misclassified
+Terlalu Masak (43),0.65,,0.65,unripe,over ripe,Misclassified
+Terlalu Masak (44),0.69,,0.69,unripe,over ripe,Misclassified
+Terlalu Masak (45),0.98,,0.98,unripe,over ripe,Misclassified
+Terlalu Masak (46),4.78,,4.78,unripe,over ripe,Misclassified
+Terlalu Masak (47),3.85,,3.85,unripe,over ripe,Misclassified
+Terlalu Masak (48),6.23,,6.23,unripe,over ripe,Misclassified
+Terlalu Masak (49),4.27,,4.27,unripe,over ripe,Misclassified
+Terlalu Masak (50),3.45,,3.45,unripe,over ripe,Misclassified
+Terlalu Masak (51),1.96,,1.96,unripe,over ripe,Misclassified
+Terlalu Masak (52),1.28,,1.28,unripe,over ripe,Misclassified
+Terlalu Masak (53),1.42,,1.42,unripe,over ripe,Misclassified
+Terlalu Masak (54),1.28,,1.28,unripe,over ripe,Misclassified
+Terlalu Masak (55),1.96,,1.96,unripe,over ripe,Misclassified
+Terlalu Masak (56),19.66,,19.66,unripe,over ripe,Misclassified
+Terlalu Masak (57),31.92,,31.92,under ripe,over ripe,Misclassified
+Terlalu Masak (58),17.59,,17.59,unripe,over ripe,Misclassified
+Terlalu Masak (59),0.92,,0.92,unripe,over ripe,Misclassified
+Terlalu Masak (60),0.82,,0.82,unripe,over ripe,Misclassified
+Terlalu Masak (61),1.25,,1.25,unripe,over ripe,Misclassified
+Terlalu Masak (62),10.07,,10.07,unripe,over ripe,Misclassified
+Terlalu Masak (63),0.81,,0.81,unripe,over ripe,Misclassified
+Terlalu Masak (64),23.89,,23.89,under ripe,over ripe,Misclassified
+Terlalu Masak (65),19.45,,19.45,unripe,over ripe,Misclassified
+Terlalu Masak (66),6.15,,6.15,unripe,over ripe,Misclassified
+Terlalu Masak (69),2.79,,2.79,unripe,over ripe,Misclassified
+Terlalu Masak (70),4.8,,4.8,unripe,over ripe,Misclassified
+Terlalu Masak (74),8.03,,8.03,unripe,over ripe,Misclassified
+Terlalu Masak (75),12.13,,12.13,unripe,over ripe,Misclassified
+Terlalu Masak (79),5.77,,5.77,unripe,over ripe,Misclassified
+Terlalu Masak (80),9.83,,9.83,unripe,over ripe,Misclassified
+Terlalu Masak (83),11.93,,11.93,unripe,over ripe,Misclassified
+Terlalu Masak (84),36.92,,36.92,under ripe,over ripe,Misclassified
+Terlalu Masak (85),23.3,,23.3,under ripe,over ripe,Misclassified
+Terlalu Masak (86),30.74,,30.74,under ripe,over ripe,Misclassified
+Terlalu Masak (87),33.8,,33.8,under ripe,over ripe,Misclassified
+Terlalu Masak (88),31.84,,31.84,under ripe,over ripe,Misclassified
+Terlalu Masak (92),27.83,,27.83,under ripe,over ripe,Misclassified
+Terlalu Masak (93),38.13,,38.13,under ripe,over ripe,Misclassified
+Terlalu Masak (94),7.73,,7.73,unripe,over ripe,Misclassified
+Terlalu Masak (99),9.75,,9.75,unripe,over ripe,Misclassified
+Terlalu Masak (100),6.36,,6.36,unripe,over ripe,Misclassified
+Terlalu Masak (101),21.29,,21.29,under ripe,over ripe,Misclassified
+Terlalu Masak (102),5.12,,5.12,unripe,over ripe,Misclassified
+Terlalu Masak (103),10.01,,10.01,unripe,over ripe,Misclassified
+Terlalu Masak (104),6.5,,6.5,unripe,over ripe,Misclassified
+Terlalu Masak (105),6.2,,6.2,unripe,over ripe,Misclassified
+Terlalu Masak (107),18.45,,18.45,unripe,over ripe,Misclassified
+Terlalu Masak (108),17.36,,17.36,unripe,over ripe,Misclassified
+Terlalu Masak (109),17.06,,17.06,unripe,over ripe,Misclassified
+Terlalu Masak (110),17.61,,17.61,unripe,over ripe,Misclassified
+Terlalu Masak (111),16.54,,16.54,unripe,over ripe,Misclassified
+Terlalu Masak (113),20.92,,20.92,under ripe,over ripe,Misclassified
+Terlalu Masak (114),20.92,,20.92,under ripe,over ripe,Misclassified
+Terlalu Masak (115),6.69,,6.69,unripe,over ripe,Misclassified
+Terlalu Masak (119),8.93,,8.93,unripe,over ripe,Misclassified
+Terlalu Masak (123),7.92,,7.92,unripe,over ripe,Misclassified
+Terlalu Masak (124),8.78,,8.78,unripe,over ripe,Misclassified
+Terlalu Masak (126),10.21,,10.21,unripe,over ripe,Misclassified
+Terlalu Masak (128),13.53,,13.53,unripe,over ripe,Misclassified
+Terlalu Masak (136),10.03,,10.03,unripe,over ripe,Misclassified
+Terlalu Masak (137),18.64,,18.64,unripe,over ripe,Misclassified
+Terlalu Masak (138),10.52,,10.52,unripe,over ripe,Misclassified
+Terlalu Masak (139),12.71,,12.71,unripe,over ripe,Misclassified
+Terlalu Masak (141),22.12,,22.12,under ripe,over ripe,Misclassified
+Terlalu Masak (142),7.67,,7.67,unripe,over ripe,Misclassified
+Terlalu Masak (143),16.96,,16.96,unripe,over ripe,Misclassified
+Terlalu Masak (145),45.81,,45.81,ripe,over ripe,Misclassified
+Terlalu Masak (146),42.98,,42.98,under ripe,over ripe,Misclassified
+Terlalu Masak (148),11.55,,11.55,unripe,over ripe,Misclassified
+Terlalu Masak (149),10.21,,10.21,unripe,over ripe,Misclassified
+Terlalu Masak (150),17.18,,17.18,unripe,over ripe,Misclassified
+Terlalu Masak (152),17.0,,17.0,unripe,over ripe,Misclassified
+Terlalu Masak (153),9.54,,9.54,unripe,over ripe,Misclassified
+Terlalu Masak (154),33.79,,33.79,under ripe,over ripe,Misclassified
+Terlalu Masak (155),30.65,,30.65,under ripe,over ripe,Misclassified
+Terlalu Masak (157),4.67,,4.67,unripe,over ripe,Misclassified
+Terlalu Masak (158),4.27,,4.27,unripe,over ripe,Misclassified
+Terlalu Masak (159),4.86,,4.86,unripe,over ripe,Misclassified
+Terlalu Masak (162),6.79,,6.79,unripe,over ripe,Misclassified
+Terlalu Masak (163),7.65,,7.65,unripe,over ripe,Misclassified
+Terlalu Masak (164),5.93,,5.93,unripe,over ripe,Misclassified
+Terlalu Masak (165),5.82,,5.82,unripe,over ripe,Misclassified
+Terlalu Masak (166),5.19,,5.19,unripe,over ripe,Misclassified
+Terlalu Masak (167),5.36,,5.36,unripe,over ripe,Misclassified
+Terlalu Masak (168),28.34,,28.34,under ripe,over ripe,Misclassified
+Terlalu Masak (169),28.96,,28.96,under ripe,over ripe,Misclassified
+Terlalu Masak (170),26.22,,26.22,under ripe,over ripe,Misclassified
+Terlalu Masak (173),3.82,,3.82,unripe,over ripe,Misclassified
+Terlalu Masak (175),3.95,,3.95,unripe,over ripe,Misclassified
+Terlalu Masak (178),11.25,,11.25,unripe,over ripe,Misclassified
+Terlalu Masak (179),13.49,,13.49,unripe,over ripe,Misclassified
+Terlalu Masak (180),13.42,,13.42,unripe,over ripe,Misclassified
+Terlalu Masak (181),11.22,,11.22,unripe,over ripe,Misclassified
+Terlalu Masak (182),3.95,,3.95,unripe,over ripe,Misclassified
+Terlalu Masak (183),4.14,,4.14,unripe,over ripe,Misclassified
+Terlalu Masak (184),33.84,,33.84,under ripe,over ripe,Misclassified
+Terlalu Masak (185),29.99,,29.99,under ripe,over ripe,Misclassified
+Terlalu Masak (186),28.42,,28.42,under ripe,over ripe,Misclassified
+Terlalu Masak (187),22.75,,22.75,under ripe,over ripe,Misclassified
+Terlalu Masak (188),26.43,,26.43,under ripe,over ripe,Misclassified
+Terlalu Masak (189),29.31,,29.31,under ripe,over ripe,Misclassified
+Terlalu Masak (190),23.86,,23.86,under ripe,over ripe,Misclassified
+Terlalu Masak (191),26.71,,26.71,under ripe,over ripe,Misclassified
+Terlalu Masak (192),32.76,,32.76,under ripe,over ripe,Misclassified
+Terlalu Masak (193),30.57,,30.57,under ripe,over ripe,Misclassified
+Terlalu Masak (194),5.22,,5.22,unripe,over ripe,Misclassified
+Terlalu Masak (195),20.91,,20.91,under ripe,over ripe,Misclassified
+Terlalu Masak (196),22.59,,22.59,under ripe,over ripe,Misclassified
+Terlalu Masak (197),4.76,,4.76,unripe,over ripe,Misclassified
+Terlalu Masak (198),14.69,,14.69,unripe,over ripe,Misclassified
+Terlalu Masak (199),23.87,,23.87,under ripe,over ripe,Misclassified
+Terlalu Masak (200),27.04,,27.04,under ripe,over ripe,Misclassified
+Terlalu Masak (201),27.58,,27.58,under ripe,over ripe,Misclassified
+Terlalu Masak (202),25.07,,25.07,under ripe,over ripe,Misclassified
+Terlalu Masak (203),32.0,,32.0,under ripe,over ripe,Misclassified
+Terlalu Masak (204),30.89,,30.89,under ripe,over ripe,Misclassified
+Terlalu Masak (205),25.03,,25.03,under ripe,over ripe,Misclassified
+Terlalu Masak (206),25.09,,25.09,under ripe,over ripe,Misclassified
+Terlalu Masak (207),30.75,,30.75,under ripe,over ripe,Misclassified
+Terlalu Masak (208),29.88,,29.88,under ripe,over ripe,Misclassified
+Terlalu Masak (209),28.71,,28.71,under ripe,over ripe,Misclassified
+Terlalu Masak (210),5.03,,5.03,unripe,over ripe,Misclassified
+Terlalu Masak (211),7.83,,7.83,unripe,over ripe,Misclassified
+Terlalu Masak (212),4.41,,4.41,unripe,over ripe,Misclassified
+Terlalu Masak (213),8.77,,8.77,unripe,over ripe,Misclassified
+Terlalu Masak (214),6.01,,6.01,unripe,over ripe,Misclassified
+Terlalu Masak (215),4.31,,4.31,unripe,over ripe,Misclassified
+Terlalu Masak (216),7.86,,7.86,unripe,over ripe,Misclassified
+Terlalu Masak (217),10.99,,10.99,unripe,over ripe,Misclassified
+Terlalu Masak (218),5.92,,5.92,unripe,over ripe,Misclassified
+Terlalu Masak (219),7.47,,7.47,unripe,over ripe,Misclassified
+Terlalu Masak (220),7.95,,7.95,unripe,over ripe,Misclassified
+Terlalu Masak (221),11.97,,11.97,unripe,over ripe,Misclassified
+Terlalu Masak (222),14.09,,14.09,unripe,over ripe,Misclassified
+Terlalu Masak (223),3.51,,3.51,unripe,over ripe,Misclassified
+Terlalu Masak (224),4.6,,4.6,unripe,over ripe,Misclassified
+Terlalu Masak (225),6.19,,6.19,unripe,over ripe,Misclassified
+Terlalu Masak (226),5.14,,5.14,unripe,over ripe,Misclassified
+Terlalu Masak (227),7.06,,7.06,unripe,over ripe,Misclassified
+Terlalu Masak (228),7.14,,7.14,unripe,over ripe,Misclassified
+Terlalu Masak (229),3.86,,3.86,unripe,over ripe,Misclassified
+Terlalu Masak (230),26.51,,26.51,under ripe,over ripe,Misclassified
+Terlalu Masak (231),24.18,,24.18,under ripe,over ripe,Misclassified
+Terlalu Masak (232),28.82,,28.82,under ripe,over ripe,Misclassified
+Terlalu Masak (233),29.2,,29.2,under ripe,over ripe,Misclassified
+Terlalu Masak (234),25.76,,25.76,under ripe,over ripe,Misclassified
+Terlalu Masak (235),25.76,,25.76,under ripe,over ripe,Misclassified
+Terlalu Masak (236),32.27,,32.27,under ripe,over ripe,Misclassified
+Terlalu Masak (237),46.37,,46.37,ripe,over ripe,Misclassified
+Terlalu Masak (238),35.48,,35.48,under ripe,over ripe,Misclassified
+Terlalu Masak (239),13.99,,13.99,unripe,over ripe,Misclassified
+Terlalu Masak (240),37.49,,37.49,under ripe,over ripe,Misclassified
+Terlalu Masak (241),31.54,,31.54,under ripe,over ripe,Misclassified
+Terlalu Masak (242),22.26,,22.26,under ripe,over ripe,Misclassified
+Terlalu Masak (243),27.07,,27.07,under ripe,over ripe,Misclassified
+Terlalu Masak (244),5.46,,5.46,unripe,over ripe,Misclassified
+Terlalu Masak (245),3.79,,3.79,unripe,over ripe,Misclassified
+Terlalu Masak (246),7.06,,7.06,unripe,over ripe,Misclassified
+Terlalu Masak (247),9.7,,9.7,unripe,over ripe,Misclassified
+Terlalu Masak (248),10.05,,10.05,unripe,over ripe,Misclassified
+Terlalu Masak (249),11.15,,11.15,unripe,over ripe,Misclassified
+Terlalu Masak (250),6.89,,6.89,unripe,over ripe,Misclassified
+Terlalu Masak (251),8.64,,8.64,unripe,over ripe,Misclassified
+Terlalu Masak (252),8.81,,8.81,unripe,over ripe,Misclassified
+Terlalu Masak (253),12.9,,12.9,unripe,over ripe,Misclassified
+Terlalu Masak (254),6.66,,6.66,unripe,over ripe,Misclassified
+Terlalu Masak (255),24.41,,24.41,under ripe,over ripe,Misclassified
+Terlalu Masak (256),30.39,,30.39,under ripe,over ripe,Misclassified
+Terlalu Masak (257),7.93,,7.93,unripe,over ripe,Misclassified
+Terlalu Masak (258),9.16,,9.16,unripe,over ripe,Misclassified
+Terlalu Masak (259),6.34,,6.34,unripe,over ripe,Misclassified
+Terlalu Masak (260),10.84,,10.84,unripe,over ripe,Misclassified
+Terlalu Masak (261),22.92,,22.92,under ripe,over ripe,Misclassified
+Terlalu Masak (262),8.07,,8.07,unripe,over ripe,Misclassified
+Terlalu Masak (263),9.14,,9.14,unripe,over ripe,Misclassified
+Terlalu Masak (264),20.42,,20.42,under ripe,over ripe,Misclassified
+Terlalu Masak (265),18.27,,18.27,unripe,over ripe,Misclassified
+Terlalu Masak (266),16.86,,16.86,unripe,over ripe,Misclassified
+Terlalu Masak (267),19.26,,19.26,unripe,over ripe,Misclassified
+Terlalu Masak (268),18.63,,18.63,unripe,over ripe,Misclassified
+Terlalu Masak (269),14.93,,14.93,unripe,over ripe,Misclassified
+Terlalu Masak (270),5.73,,5.73,unripe,over ripe,Misclassified
+Terlalu Masak (271),9.67,,9.67,unripe,over ripe,Misclassified
+Terlalu Masak (272),8.8,,8.8,unripe,over ripe,Misclassified
+Terlalu Masak (273),7.7,,7.7,unripe,over ripe,Misclassified
+Terlalu Masak (274),11.34,,11.34,unripe,over ripe,Misclassified
+Terlalu Masak (275),10.08,,10.08,unripe,over ripe,Misclassified
+Terlalu Masak (276),12.64,,12.64,unripe,over ripe,Misclassified
+Terlalu Masak (277),13.16,,13.16,unripe,over ripe,Misclassified
+Terlalu Masak (278),5.17,,5.17,unripe,over ripe,Misclassified
+Terlalu Masak (279),5.76,,5.76,unripe,over ripe,Misclassified
+Terlalu Masak (280),5.39,,5.39,unripe,over ripe,Misclassified
+Terlalu Masak (281),6.53,,6.53,unripe,over ripe,Misclassified
+Terlalu Masak (282),14.74,,14.74,unripe,over ripe,Misclassified
+Terlalu Masak (283),13.36,,13.36,unripe,over ripe,Misclassified
+Terlalu Masak (284),19.01,,19.01,unripe,over ripe,Misclassified
+Terlalu Masak (285),19.26,,19.26,unripe,over ripe,Misclassified
+Terlalu Masak (286),8.33,,8.33,unripe,over ripe,Misclassified
+Terlalu Masak (287),7.7,,7.7,unripe,over ripe,Misclassified
+Terlalu Masak (288),10.17,,10.17,unripe,over ripe,Misclassified
+Terlalu Masak (289),11.93,,11.93,unripe,over ripe,Misclassified
+Terlalu Masak (290),13.16,,13.16,unripe,over ripe,Misclassified
+Terlalu Masak (291),5.39,,5.39,unripe,over ripe,Misclassified
+Terlalu Masak (292),5.48,,5.48,unripe,over ripe,Misclassified
+Terlalu Masak (293),8.74,,8.74,unripe,over ripe,Misclassified
+Terlalu Masak (294),5.25,,5.25,unripe,over ripe,Misclassified
+Terlalu Masak (295),7.68,,7.68,unripe,over ripe,Misclassified
+Terlalu Masak (296),10.11,,10.11,unripe,over ripe,Misclassified
+Terlalu Masak (297),6.0,,6.0,unripe,over ripe,Misclassified
+Terlalu Masak (298),2.79,,2.79,unripe,over ripe,Misclassified
+Terlalu Masak (299),2.24,,2.24,unripe,over ripe,Misclassified
+Terlalu Masak (300),12.09,,12.09,unripe,over ripe,Misclassified
+Terlalu Masak (301),7.99,,7.99,unripe,over ripe,Misclassified
+Terlalu Masak (302),7.92,,7.92,unripe,over ripe,Misclassified
+Terlalu Masak (303),9.49,,9.49,unripe,over ripe,Misclassified
+Terlalu Masak (304),8.91,,8.91,unripe,over ripe,Misclassified
+Terlalu Masak (305),6.75,,6.75,unripe,over ripe,Misclassified
+Terlalu Masak (306),8.74,,8.74,unripe,over ripe,Misclassified
+Terlalu Masak (307),5.49,,5.49,unripe,over ripe,Misclassified
+Terlalu Masak (308),5.25,,5.25,unripe,over ripe,Misclassified
+Terlalu Masak (309),7.68,,7.68,unripe,over ripe,Misclassified
+Terlalu Masak (310),7.71,,7.71,unripe,over ripe,Misclassified
+Terlalu Masak (311),7.75,,7.75,unripe,over ripe,Misclassified
+Terlalu Masak (312),7.95,,7.95,unripe,over ripe,Misclassified
+Terlalu Masak (313),8.52,,8.52,unripe,over ripe,Misclassified
+Terlalu Masak (314),7.9,,7.9,unripe,over ripe,Misclassified
+Terlalu Masak (315),8.14,,8.14,unripe,over ripe,Misclassified
+Terlalu Masak (316),9.07,,9.07,unripe,over ripe,Misclassified
+Terlalu Masak (317),6.0,,6.0,unripe,over ripe,Misclassified
+Terlalu Masak (318),7.93,,7.93,unripe,over ripe,Misclassified
+Terlalu Masak (319),3.4,,3.4,unripe,over ripe,Misclassified
+Terlalu Masak (320),4.84,,4.84,unripe,over ripe,Misclassified
+Terlalu Masak (321),3.55,,3.55,unripe,over ripe,Misclassified
+Terlalu Masak (322),6.69,,6.69,unripe,over ripe,Misclassified
+Terlalu Masak (323),2.79,,2.79,unripe,over ripe,Misclassified
+Terlalu Masak (325),2.24,,2.24,unripe,over ripe,Misclassified
+Terlalu Masak (326),7.18,,7.18,unripe,over ripe,Misclassified
+Terlalu Masak (327),4.26,,4.26,unripe,over ripe,Misclassified
+Terlalu Masak (328),3.43,,3.43,unripe,over ripe,Misclassified
+Terlalu Masak (329),5.5,,5.5,unripe,over ripe,Misclassified
+Terlalu Masak (330),3.96,,3.96,unripe,over ripe,Misclassified
+Terlalu Masak (331),4.77,,4.77,unripe,over ripe,Misclassified
+Terlalu Masak (332),4.94,,4.94,unripe,over ripe,Misclassified
+Terlalu Masak (333),12.92,,12.92,unripe,over ripe,Misclassified
+Terlalu Masak (335),13.72,,13.72,unripe,over ripe,Misclassified
+Terlalu Masak (336),16.69,,16.69,unripe,over ripe,Misclassified
+Terlalu Masak (337),20.49,,20.49,under ripe,over ripe,Misclassified
+Terlalu Masak (338),16.16,,16.16,unripe,over ripe,Misclassified
+Terlalu Masak (339),19.63,,19.63,unripe,over ripe,Misclassified
+Terlalu Masak (340),19.49,,19.49,unripe,over ripe,Misclassified
+Terlalu Masak (341),17.5,,17.5,unripe,over ripe,Misclassified
+Terlalu Masak (342),12.09,,12.09,unripe,over ripe,Misclassified
+Terlalu Masak (343),13.11,,13.11,unripe,over ripe,Misclassified
+Terlalu Masak (344),17.87,,17.87,unripe,over ripe,Misclassified
+Terlalu Masak (345),20.19,,20.19,under ripe,over ripe,Misclassified
+Terlalu Masak (346),9.32,,9.32,unripe,over ripe,Misclassified
+Terlalu Masak (347),8.41,,8.41,unripe,over ripe,Misclassified
+Terlalu Masak (348),9.25,,9.25,unripe,over ripe,Misclassified
+Terlalu Masak (349),9.01,,9.01,unripe,over ripe,Misclassified
+Terlalu Masak (350),7.99,,7.99,unripe,over ripe,Misclassified
+Terlalu Masak (351),9.99,,9.99,unripe,over ripe,Misclassified
+Terlalu Masak (352),8.49,,8.49,unripe,over ripe,Misclassified
+Terlalu Masak (353),8.87,,8.87,unripe,over ripe,Misclassified
+Terlalu Masak (354),8.64,,8.64,unripe,over ripe,Misclassified
+Terlalu Masak (355),8.49,,8.49,unripe,over ripe,Misclassified
+Terlalu Masak (356),8.2,,8.2,unripe,over ripe,Misclassified
+Terlalu Masak (357),7.92,,7.92,unripe,over ripe,Misclassified
+Terlalu Masak (358),8.59,,8.59,unripe,over ripe,Misclassified
+Terlalu Masak (359),8.59,,8.59,unripe,over ripe,Misclassified
+Terlalu Masak (360),11.2,,11.2,unripe,over ripe,Misclassified
+Terlalu Masak (361),9.3,,9.3,unripe,over ripe,Misclassified
+Terlalu Masak (362),9.49,,9.49,unripe,over ripe,Misclassified
+Terlalu Masak (363),8.28,,8.28,unripe,over ripe,Misclassified
+Terlalu Masak (364),8.91,,8.91,unripe,over ripe,Misclassified
+Terlalu Masak (365),8.6,,8.6,unripe,over ripe,Misclassified
+Terlalu Masak (366),6.75,,6.75,unripe,over ripe,Misclassified
+Terlalu Masak (367),8.02,,8.02,unripe,over ripe,Misclassified
+Terlalu Masak (368),10.25,,10.25,unripe,over ripe,Misclassified
+Terlalu Masak (369),10.16,,10.16,unripe,over ripe,Misclassified
+Terlalu Masak (370),11.36,,11.36,unripe,over ripe,Misclassified
+Terlalu Masak (371),9.36,,9.36,unripe,over ripe,Misclassified
+Terlalu Masak (372),9.55,,9.55,unripe,over ripe,Misclassified
+Terlalu Masak (373),9.28,,9.28,unripe,over ripe,Misclassified
+Terlalu Masak (374),14.88,,14.88,unripe,over ripe,Misclassified
+Terlalu Masak (375),14.74,,14.74,unripe,over ripe,Misclassified
+Terlalu Masak (376),13.66,,13.66,unripe,over ripe,Misclassified
+Terlalu Masak (377),13.09,,13.09,unripe,over ripe,Misclassified
+Terlalu Masak (378),13.36,,13.36,unripe,over ripe,Misclassified
+Terlalu Masak (379),14.04,,14.04,unripe,over ripe,Misclassified
+Terlalu Masak (380),25.19,,25.19,under ripe,over ripe,Misclassified
+Terlalu Masak (381),4.95,,4.95,unripe,over ripe,Misclassified
+Terlalu Masak (382),20.69,,20.69,under ripe,over ripe,Misclassified
+Terlalu Masak (383),2.02,,2.02,unripe,over ripe,Misclassified
+Terlalu Masak (384),12.99,,12.99,unripe,over ripe,Misclassified
+Terlalu Masak (385),3.08,,3.08,unripe,over ripe,Misclassified
+Terlalu Masak (386),19.36,,19.36,unripe,over ripe,Misclassified
+Terlalu Masak (387),15.96,,15.96,unripe,over ripe,Misclassified
+Terlalu Masak (388),12.99,,12.99,unripe,over ripe,Misclassified
+Terlalu Masak (389),8.81,,8.81,unripe,over ripe,Misclassified
+Terlalu Masak (390),12.53,,12.53,unripe,over ripe,Misclassified
+Terlalu Masak (391),8.72,,8.72,unripe,over ripe,Misclassified
+Terlalu Masak (392),3.45,,3.45,unripe,over ripe,Misclassified
+Terlalu Masak (393),20.4,,20.4,under ripe,over ripe,Misclassified
+Terlalu Masak (394),8.59,,8.59,unripe,over ripe,Misclassified
+Terlalu Masak (395),20.46,,20.46,under ripe,over ripe,Misclassified
+Terlalu Masak (396),4.9,,4.9,unripe,over ripe,Misclassified
+Terlalu Masak (397),4.35,,4.35,unripe,over ripe,Misclassified
+Terlalu Masak (398),18.41,,18.41,unripe,over ripe,Misclassified
+Terlalu Masak (399),15.77,,15.77,unripe,over ripe,Misclassified
+Terlalu Masak (400),6.38,,6.38,unripe,over ripe,Misclassified
+Terlalu Masak (401),20.05,,20.05,under ripe,over ripe,Misclassified
+Terlalu Masak (402),10.49,,10.49,unripe,over ripe,Misclassified
+Terlalu Masak (403),20.65,,20.65,under ripe,over ripe,Misclassified
+Terlalu Masak (404),5.35,,5.35,unripe,over ripe,Misclassified
+Terlalu Masak (405),17.78,,17.78,unripe,over ripe,Misclassified
+Terlalu Masak (406),9.98,,9.98,unripe,over ripe,Misclassified
+Terlalu Masak (407),0.85,,0.85,unripe,over ripe,Misclassified
+Terlalu Masak (408),2.47,,2.47,unripe,over ripe,Misclassified
+Terlalu Masak (409),4.78,,4.78,unripe,over ripe,Misclassified
+Terlalu Masak (410),5.28,,5.28,unripe,over ripe,Misclassified
+Terlalu Masak (411),8.81,,8.81,unripe,over ripe,Misclassified
+Terlalu Masak (412),9.87,,9.87,unripe,over ripe,Misclassified
+Terlalu Masak (413),3.38,,3.38,unripe,over ripe,Misclassified
+Terlalu Masak (414),6.0,,6.0,unripe,over ripe,Misclassified
+Terlalu Masak (415),2.43,,2.43,unripe,over ripe,Misclassified
+Terlalu Masak (416),7.92,,7.92,unripe,over ripe,Misclassified
+Terlalu Masak (417),7.42,,7.42,unripe,over ripe,Misclassified
+Terlalu Masak (418),15.47,,15.47,unripe,over ripe,Misclassified
+Terlalu Masak (419),18.3,,18.3,unripe,over ripe,Misclassified
+Terlalu Masak (420),8.98,,8.98,unripe,over ripe,Misclassified
+Terlalu Masak (421),4.66,,4.66,unripe,over ripe,Misclassified
+Terlalu Masak (422),8.28,,8.28,unripe,over ripe,Misclassified
+Terlalu Masak (423),5.96,,5.96,unripe,over ripe,Misclassified
+Terlalu Masak (424),5.5,,5.5,unripe,over ripe,Misclassified
+Terlalu Masak (425),13.98,,13.98,unripe,over ripe,Misclassified
+Terlalu Masak (426),4.51,,4.51,unripe,over ripe,Misclassified
+Terlalu Masak (427),24.91,,24.91,under ripe,over ripe,Misclassified
+Terlalu Masak (428),16.36,,16.36,unripe,over ripe,Misclassified
+Terlalu Masak (429),17.84,,17.84,unripe,over ripe,Misclassified
+Terlalu Masak (430),7.16,,7.16,unripe,over ripe,Misclassified
+Terlalu Masak (431),9.1,,9.1,unripe,over ripe,Misclassified
+Terlalu Masak (432),6.92,,6.92,unripe,over ripe,Misclassified
+Terlalu Masak (433),32.42,,32.42,under ripe,over ripe,Misclassified
+Terlalu Masak (434),21.32,,21.32,under ripe,over ripe,Misclassified
+Terlalu Masak (435),28.84,,28.84,under ripe,over ripe,Misclassified
+Terlalu Masak (436),34.55,,34.55,under ripe,over ripe,Misclassified
+Terlalu Masak (437),16.84,,16.84,unripe,over ripe,Misclassified
+Terlalu Masak (438),8.7,,8.7,unripe,over ripe,Misclassified
+Terlalu Masak (439),37.99,,37.99,under ripe,over ripe,Misclassified
+Terlalu Masak (440),29.64,,29.64,under ripe,over ripe,Misclassified
+Terlalu Masak (441),7.45,,7.45,unripe,over ripe,Misclassified
+Terlalu Masak (442),16.25,,16.25,unripe,over ripe,Misclassified
+Terlalu Masak (443),27.87,,27.87,under ripe,over ripe,Misclassified
+Terlalu Masak (444),7.35,,7.35,unripe,over ripe,Misclassified
+Terlalu Masak (445),17.16,,17.16,unripe,over ripe,Misclassified
+Terlalu Masak (446),21.86,,21.86,under ripe,over ripe,Misclassified
+Terlalu Masak (447),3.93,,3.93,unripe,over ripe,Misclassified
+Terlalu Masak (448),15.95,,15.95,unripe,over ripe,Misclassified
+Terlalu Masak (449),15.43,,15.43,unripe,over ripe,Misclassified
+Terlalu Masak (450),5.88,,5.88,unripe,over ripe,Misclassified
+Terlalu Masak (451),9.87,,9.87,unripe,over ripe,Misclassified
+Terlalu Masak (452),47.88,,47.88,ripe,over ripe,Misclassified
+Terlalu Masak (453),9.55,,9.55,unripe,over ripe,Misclassified
+Terlalu Masak (454),32.54,,32.54,under ripe,over ripe,Misclassified
+Terlalu Masak (455),5.17,,5.17,unripe,over ripe,Misclassified
+Terlalu Masak (456),6.75,,6.75,unripe,over ripe,Misclassified
+Terlalu Masak (457),31.57,,31.57,under ripe,over ripe,Misclassified
+Terlalu Masak (458),3.93,,3.93,unripe,over ripe,Misclassified
+Terlalu Masak (459),11.86,,11.86,unripe,over ripe,Misclassified
+Terlalu Masak (460),31.77,,31.77,under ripe,over ripe,Misclassified
+Terlalu Masak (461),25.69,,25.69,under ripe,over ripe,Misclassified
+Terlalu Masak (462),22.18,,22.18,under ripe,over ripe,Misclassified
+Terlalu Masak (463),31.02,,31.02,under ripe,over ripe,Misclassified
+Terlalu Masak (464),31.72,,31.72,under ripe,over ripe,Misclassified
+Terlalu Masak (465),19.66,,19.66,unripe,over ripe,Misclassified
+Terlalu Masak (466),10.9,,10.9,unripe,over ripe,Misclassified
+Terlalu Masak (467),20.51,,20.51,under ripe,over ripe,Misclassified
+Terlalu Masak (468),6.02,,6.02,unripe,over ripe,Misclassified
+Terlalu Masak (469),7.7,,7.7,unripe,over ripe,Misclassified
+Terlalu Masak (470),24.09,,24.09,under ripe,over ripe,Misclassified
+Terlalu Masak (471),22.38,,22.38,under ripe,over ripe,Misclassified
+Terlalu Masak (472),35.41,,35.41,under ripe,over ripe,Misclassified
+Terlalu Masak (473),6.89,,6.89,unripe,over ripe,Misclassified
+Terlalu Masak (474),4.86,,4.86,unripe,over ripe,Misclassified
+Terlalu Masak (475),32.83,,32.83,under ripe,over ripe,Misclassified
+Terlalu Masak (476),21.88,,21.88,under ripe,over ripe,Misclassified
+Terlalu Masak (477),3.31,,3.31,unripe,over ripe,Misclassified
+Terlalu Masak (478),3.81,,3.81,unripe,over ripe,Misclassified
+Terlalu Masak (479),3.08,,3.08,unripe,over ripe,Misclassified
+Terlalu Masak (480),1.92,,1.92,unripe,over ripe,Misclassified
+Terlalu Masak (481),7.93,,7.93,unripe,over ripe,Misclassified
+Terlalu Masak (482),17.08,,17.08,unripe,over ripe,Misclassified
+Terlalu Masak (483),29.85,,29.85,under ripe,over ripe,Misclassified
+Terlalu Masak (484),10.22,,10.22,unripe,over ripe,Misclassified
+Terlalu Masak (485),6.39,,6.39,unripe,over ripe,Misclassified
+Terlalu Masak (486),7.87,,7.87,unripe,over ripe,Misclassified
+Terlalu Masak (487),4.76,,4.76,unripe,over ripe,Misclassified
+Terlalu Masak (488),28.95,,28.95,under ripe,over ripe,Misclassified
+Terlalu Masak (489),8.98,,8.98,unripe,over ripe,Misclassified
+Terlalu Masak (490),2.18,,2.18,unripe,over ripe,Misclassified
+Terlalu Masak (491),10.01,,10.01,unripe,over ripe,Misclassified
+Terlalu Masak (492),8.83,,8.83,unripe,over ripe,Misclassified
+Terlalu Masak (493),5.89,,5.89,unripe,over ripe,Misclassified
+Terlalu Masak (494),27.97,,27.97,under ripe,over ripe,Misclassified
+Terlalu Masak (495),20.11,,20.11,under ripe,over ripe,Misclassified
+Terlalu Masak (496),4.6,,4.6,unripe,over ripe,Misclassified
+Terlalu Masak (497),11.43,,11.43,unripe,over ripe,Misclassified
+Terlalu Masak (498),27.99,,27.99,under ripe,over ripe,Misclassified
+Terlalu Masak (499),5.1,,5.1,unripe,over ripe,Misclassified
+Terlalu Masak (500),31.89,,31.89,under ripe,over ripe,Misclassified
+Terlalu Masak (501),5.4,,5.4,unripe,over ripe,Misclassified
+Terlalu Masak (502),8.17,,8.17,unripe,over ripe,Misclassified
+Terlalu Masak (503),21.92,,21.92,under ripe,over ripe,Misclassified
+Terlalu Masak (504),12.27,,12.27,unripe,over ripe,Misclassified
+Terlalu Masak (505),2.92,,2.92,unripe,over ripe,Misclassified
+Terlalu Masak (506),6.17,,6.17,unripe,over ripe,Misclassified
+Terlalu Masak (507),5.28,,5.28,unripe,over ripe,Misclassified
+Terlalu Masak (508),5.82,,5.82,unripe,over ripe,Misclassified
+Terlalu Masak (509),3.18,,3.18,unripe,over ripe,Misclassified
+Terlalu Masak (510),6.85,,6.85,unripe,over ripe,Misclassified
+Terlalu Masak (511),28.33,,28.33,under ripe,over ripe,Misclassified
+Terlalu Masak (512),1.95,,1.95,unripe,over ripe,Misclassified
+Terlalu Masak (513),1.72,,1.72,unripe,over ripe,Misclassified
+Terlalu Masak (514),4.93,,4.93,unripe,over ripe,Misclassified
+Terlalu Masak (515),0.33,,0.33,unripe,over ripe,Misclassified

@@ -1,0 +1,76 @@
+{
+  "params": {
+    "s_low": 0.68,
+    "s_high": 1.0,
+    "h_low": 0.0,
+    "h_high": 1.0,
+    "v_low": 0.0,
+    "v_high": 1.0,
+    "unripe_max": 20.0,
+    "underripe_max": 45.0,
+    "ripe_max": 65.0,
+    "morph_radius_frac": 0.005,
+    "min_object_frac": 0.01,
+    "max_size": 1600
+  },
+  "evaluation": {
+    "accuracy": 0.3254,
+    "n": 1380,
+    "confusion_matrix": {
+      "rows=true, cols=predicted": [
+        "unripe",
+        "under ripe",
+        "ripe",
+        "over ripe"
+      ],
+      "matrix": [
+        [
+          442,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          408,
+          45,
+          7,
+          0
+        ],
+        [
+          354,
+          103,
+          3,
+          0
+        ]
+      ]
+    },
+    "per_class": {
+      "unripe": {
+        "precision": 0.367,
+        "recall": 0.961,
+        "support": 460
+      },
+      "under ripe": {
+        "precision": 0.0,
+        "recall": NaN,
+        "support": 0
+      },
+      "ripe": {
+        "precision": 0.7,
+        "recall": 0.015,
+        "support": 460
+      },
+      "over ripe": {
+        "precision": NaN,
+        "recall": 0.0,
+        "support": 460
+      }
+    }
+  }
+}

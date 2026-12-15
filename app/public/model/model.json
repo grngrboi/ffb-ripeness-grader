@@ -1,0 +1,15 @@
+{
+  "name": "STAND-IN (synthetic, not a real model)",
+  "task": "classify",
+  "imgsz": 224,
+  "names": [
+    "Over-ripe",
+    "Ripe",
+    "Under-ripe",
+    "Unripe"
+  ],
+  "preprocess": "resize-short-side, center-crop, RGB, /255, NCHW",
+  "output": "probabilities (softmax already applied)",
+  "exported": "2026-12-09",
+  "source": "stand-in trained on synthetic colour patches; replace with training/export_for_pwa.py"
+}

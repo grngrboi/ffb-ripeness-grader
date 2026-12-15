@@ -1,0 +1,4 @@
+id,front,back,label
+b1,b1_front.jpg,b1_back.jpg,unripe
+b2,b2_front.jpg,b2_back.jpg,ripe
+b3,b3_front.jpg,b3_back.jpg,over ripe

@@ -1,0 +1,106 @@
+{
+  "_about": "Settings for the colour (HSV) baseline. Made automatically from 30 calibration bunches of 'labels.csv' on 01 December 2026 (seed 0).",
+  "_how_to_use": "Leave this file as it is to repeat the same test. To use the paper's original values instead, run without a settings file or press 'Back to the study's settings' in the app.",
+  "ripe_colour": {
+    "_explain": "A pixel of the bunch counts as ripe-coloured only if it passes all three checks below.",
+    "which_colours": {
+      "from_hue": 0.0,
+      "to_hue": 1.0,
+      "meaning": "any colour counts (the paper did not limit this)",
+      "explain": "Hue is the colour itself on a 0-1 circle: 0 (and 1) = red, 0.08 = orange, 0.17 = yellow, 0.33 = green. If from_hue is bigger than to_hue, the range wraps round through red.",
+      "paper_value": "not given (any colour)"
+    },
+    "how_strong_the_colour": {
+      "min_saturation": 0.5,
+      "max_saturation": 1.0,
+      "explain": "0 = grey or washed out, 1 = vivid. Pale pixels below min_saturation are not counted as ripe.",
+      "paper_value": [
+        0.68,
+        1.0
+      ]
+    },
+    "how_bright": {
+      "min_brightness": 0.5,
+      "max_brightness": 1.0,
+      "explain": "0 = black, 1 = white. Shadows and very dark fruit below min_brightness are not counted as ripe.",
+      "paper_value": "not given (any brightness)"
+    }
+  },
+  "grade_cut_offs": {
+    "unripe_up_to_percent": 2.19,
+    "under_ripe_up_to_percent": 2.19,
+    "ripe_up_to_percent": 2.93,
+    "explain": "The ripe-area percentage is the share of the bunch that is ripe-coloured. Above ripe_up_to_percent the bunch is overripe. Two equal cut-offs mean the grade between them is never given.",
+    "paper_value": [
+      20.0,
+      45.0,
+      65.0
+    ]
+  },
+  "finding_the_bunch": {
+    "smoothing": 0.005,
+    "ignore_specks_smaller_than": 0.01,
+    "photo_long_edge_px": 1024,
+    "explain": "How the bunch is separated from the background. Smoothing is the size of the clean-up brush as a share of the photo. photo_long_edge_px shrinks big photos first (0 = full size)."
+  },
+  "calibration": {
+    "bunches_used": 30,
+    "grades_present": [
+      "unripe",
+      "ripe",
+      "over ripe"
+    ],
+    "grades_missing": [
+      "under ripe"
+    ],
+    "accuracy_on_calibration_bunches": 0.6,
+    "balanced_accuracy_on_calibration_bunches": 0.6,
+    "skipped": [],
+    "bunch_ids": [
+      "Belum Masak (63)",
+      "Belum Masak (444)",
+      "Belum Masak (132)",
+      "Belum Masak (452)",
+      "Belum Masak (200)",
+      "Belum Masak (311)",
+      "Belum Masak (347)",
+      "Belum Masak (394)",
+      "Belum Masak (206)",
+      "Belum Masak (305)",
+      "Masak (494)",
+      "Masak (434)",
+      "Masak (497)",
+      "Masak (232)",
+      "Masak (523)",
+      "Masak (287)",
+      "Masak (457)",
+      "Masak (6)",
+      "Masak (76)",
+      "Masak (15)",
+      "Terlalu Masak (36)",
+      "Terlalu Masak (477)",
+      "Terlalu Masak (413)",
+      "Terlalu Masak (482)",
+      "Terlalu Masak (194)",
+      "Terlalu Masak (277)",
+      "Terlalu Masak (48)",
+      "Terlalu Masak (85)",
+      "Terlalu Masak (75)",
+      "Terlalu Masak (222)"
+    ]
+  },
+  "_exact_values": {
+    "s_low": 0.5,
+    "s_high": 1.0,
+    "h_low": 0.0,
+    "h_high": 1.0,
+    "v_low": 0.5,
+    "v_high": 1.0,
+    "unripe_max": 2.19,
+    "underripe_max": 2.19,
+    "ripe_max": 2.93,
+    "morph_radius_frac": 0.005,
+    "min_object_frac": 0.01,
+    "max_size": 1024
+  }
+}

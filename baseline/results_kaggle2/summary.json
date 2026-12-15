@@ -1,0 +1,205 @@
+{
+  "source": "results_kaggle2/labels_eval.csv",
+  "seed": 0,
+  "tests": {
+    "A1": "paper's settings",
+    "A2": "calibrated settings"
+  },
+  "params": {
+    "A1": {
+      "s_low": 0.68,
+      "s_high": 1.0,
+      "h_low": 0.0,
+      "h_high": 1.0,
+      "v_low": 0.0,
+      "v_high": 1.0,
+      "unripe_max": 20.0,
+      "underripe_max": 45.0,
+      "ripe_max": 65.0,
+      "morph_radius_frac": 0.005,
+      "min_object_frac": 0.01,
+      "max_size": 1024
+    },
+    "A2": {
+      "s_low": 0.8,
+      "s_high": 1.0,
+      "h_low": 0.9,
+      "h_high": 0.1,
+      "v_low": 0.2,
+      "v_high": 1.0,
+      "unripe_max": 2.31,
+      "underripe_max": 2.85,
+      "ripe_max": 6.46,
+      "morph_radius_frac": 0.005,
+      "min_object_frac": 0.01,
+      "max_size": 1024
+    }
+  },
+  "calibration": {
+    "bunches_used": 30,
+    "grades_present": [
+      "unripe",
+      "under ripe",
+      "ripe",
+      "over ripe"
+    ],
+    "grades_missing": [],
+    "accuracy_on_calibration_bunches": 0.667,
+    "balanced_accuracy_on_calibration_bunches": 0.652,
+    "skipped": [],
+    "bunch_ids": [
+      "Unripe40",
+      "Unripe96",
+      "Unripe143",
+      "Unripe25",
+      "Unripe147",
+      "Unripe127",
+      "Unripe34",
+      "Unripe86",
+      "UnderRipe139",
+      "UnderRipe4",
+      "UnderRipe138",
+      "UnderRipe239",
+      "UnderRipe189",
+      "UnderRipe255",
+      "UnderRipe314",
+      "UnderRipe190",
+      "Ripe58",
+      "Ripe86",
+      "Ripe45",
+      "Ripe114",
+      "Ripe71",
+      "Ripe111",
+      "Ripe162",
+      "OverRipe103",
+      "OverRipe97",
+      "OverRipe26",
+      "OverRipe108",
+      "OverRipe6",
+      "OverRipe106",
+      "OverRipe17"
+    ]
+  },
+  "evaluation": {
+    "A1": {
+      "accuracy": 0.2046,
+      "n": 259,
+      "confusion_matrix": {
+        "rows=true, cols=predicted": [
+          "unripe",
+          "under ripe",
+          "ripe",
+          "over ripe"
+        ],
+        "matrix": [
+          [
+            51,
+            3,
+            0,
+            0
+          ],
+          [
+            99,
+            2,
+            0,
+            0
+          ],
+          [
+            65,
+            5,
+            0,
+            0
+          ],
+          [
+            32,
+            2,
+            0,
+            0
+          ]
+        ]
+      },
+      "per_class": {
+        "unripe": {
+          "precision": 0.206,
+          "recall": 0.944,
+          "support": 54
+        },
+        "under ripe": {
+          "precision": 0.167,
+          "recall": 0.02,
+          "support": 101
+        },
+        "ripe": {
+          "precision": NaN,
+          "recall": 0.0,
+          "support": 70
+        },
+        "over ripe": {
+          "precision": NaN,
+          "recall": 0.0,
+          "support": 34
+        }
+      }
+    },
+    "A2": {
+      "accuracy": 0.3243,
+      "n": 259,
+      "confusion_matrix": {
+        "rows=true, cols=predicted": [
+          "unripe",
+          "under ripe",
+          "ripe",
+          "over ripe"
+        ],
+        "matrix": [
+          [
+            46,
+            4,
+            4,
+            0
+          ],
+          [
+            80,
+            9,
+            12,
+            0
+          ],
+          [
+            35,
+            6,
+            25,
+            4
+          ],
+          [
+            9,
+            4,
+            17,
+            4
+          ]
+        ]
+      },
+      "per_class": {
+        "unripe": {
+          "precision": 0.271,
+          "recall": 0.852,
+          "support": 54
+        },
+        "under ripe": {
+          "precision": 0.391,
+          "recall": 0.089,
+          "support": 101
+        },
+        "ripe": {
+          "precision": 0.431,
+          "recall": 0.357,
+          "support": 70
+        },
+        "over ripe": {
+          "precision": 0.5,
+          "recall": 0.118,
+          "support": 34
+        }
+      }
+    }
+  }
+}

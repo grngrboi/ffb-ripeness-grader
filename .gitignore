@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Training outputs and data (large, rebuildable)
+training/datasets/
+training/runs/
+*.pt
+*.zip
+results.zip
+pwa_export/
+# Baseline image folders
+baseline/archive/
+baseline/sample/*.jpg
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

@@ -1,0 +1,105 @@
+{
+  "_about": "Settings for the colour (HSV) baseline. Made automatically from 30 calibration bunches of 'results_kaggle2/labels_train.csv' on 09 December 2026 (seed 0).",
+  "_how_to_use": "Leave this file as it is to repeat the same test. To use the paper's original values instead, run without a settings file or press 'Back to the study's settings' in the app.",
+  "ripe_colour": {
+    "_explain": "A pixel of the bunch counts as ripe-coloured only if it passes all three checks below.",
+    "which_colours": {
+      "from_hue": 0.9,
+      "to_hue": 0.1,
+      "meaning": "only red to orange counts: from 0.90 round through red (0) up to 0.10",
+      "explain": "Hue is the colour itself on a 0-1 circle: 0 (and 1) = red, 0.08 = orange, 0.17 = yellow, 0.33 = green. If from_hue is bigger than to_hue, the range wraps round through red.",
+      "paper_value": "not given (any colour)"
+    },
+    "how_strong_the_colour": {
+      "min_saturation": 0.8,
+      "max_saturation": 1.0,
+      "explain": "0 = grey or washed out, 1 = vivid. Pale pixels below min_saturation are not counted as ripe.",
+      "paper_value": [
+        0.68,
+        1.0
+      ]
+    },
+    "how_bright": {
+      "min_brightness": 0.2,
+      "max_brightness": 1.0,
+      "explain": "0 = black, 1 = white. Shadows and very dark fruit below min_brightness are not counted as ripe.",
+      "paper_value": "not given (any brightness)"
+    }
+  },
+  "grade_cut_offs": {
+    "unripe_up_to_percent": 2.31,
+    "under_ripe_up_to_percent": 2.85,
+    "ripe_up_to_percent": 6.46,
+    "explain": "The ripe-area percentage is the share of the bunch that is ripe-coloured. Above ripe_up_to_percent the bunch is overripe. Two equal cut-offs mean the grade between them is never given.",
+    "paper_value": [
+      20.0,
+      45.0,
+      65.0
+    ]
+  },
+  "finding_the_bunch": {
+    "smoothing": 0.005,
+    "ignore_specks_smaller_than": 0.01,
+    "photo_long_edge_px": 1024,
+    "explain": "How the bunch is separated from the background. Smoothing is the size of the clean-up brush as a share of the photo. photo_long_edge_px shrinks big photos first (0 = full size)."
+  },
+  "calibration": {
+    "bunches_used": 30,
+    "grades_present": [
+      "unripe",
+      "under ripe",
+      "ripe",
+      "over ripe"
+    ],
+    "grades_missing": [],
+    "accuracy_on_calibration_bunches": 0.667,
+    "balanced_accuracy_on_calibration_bunches": 0.652,
+    "skipped": [],
+    "bunch_ids": [
+      "Unripe40",
+      "Unripe96",
+      "Unripe143",
+      "Unripe25",
+      "Unripe147",
+      "Unripe127",
+      "Unripe34",
+      "Unripe86",
+      "UnderRipe139",
+      "UnderRipe4",
+      "UnderRipe138",
+      "UnderRipe239",
+      "UnderRipe189",
+      "UnderRipe255",
+      "UnderRipe314",
+      "UnderRipe190",
+      "Ripe58",
+      "Ripe86",
+      "Ripe45",
+      "Ripe114",
+      "Ripe71",
+      "Ripe111",
+      "Ripe162",
+      "OverRipe103",
+      "OverRipe97",
+      "OverRipe26",
+      "OverRipe108",
+      "OverRipe6",
+      "OverRipe106",
+      "OverRipe17"
+    ]
+  },
+  "_exact_values": {
+    "s_low": 0.8,
+    "s_high": 1.0,
+    "h_low": 0.9,
+    "h_high": 0.1,
+    "v_low": 0.2,
+    "v_high": 1.0,
+    "unripe_max": 2.31,
+    "underripe_max": 2.85,
+    "ripe_max": 6.46,
+    "morph_radius_frac": 0.005,
+    "min_object_frac": 0.01,
+    "max_size": 1024
+  }
+}

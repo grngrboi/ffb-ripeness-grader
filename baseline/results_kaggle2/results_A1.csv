@@ -1,0 +1,260 @@
+id,average_pct,predicted,manual,status,check
+UnderRipe286,13.81,unripe,under ripe,Misclassified,
+Ripe9,8.76,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe257,19.16,unripe,under ripe,Misclassified,
+UnderRipe71,13.34,unripe,under ripe,Misclassified,
+Ripe57,7.55,unripe,ripe,Misclassified,
+Unripe157,11.25,unripe,unripe,OK,
+Ripe89,5.93,unripe,ripe,Misclassified,
+Unripe33,3.78,unripe,unripe,OK,
+OverRipe31,9.2,unripe,over ripe,Misclassified,
+UnderRipe45,5.11,unripe,under ripe,Misclassified,
+Unripe149,7.71,unripe,unripe,OK,
+UnderRipe59,15.64,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe104,6.87,unripe,under ripe,Misclassified,
+Ripe135,11.99,unripe,ripe,Misclassified,
+OverRipe44,7.06,unripe,over ripe,Misclassified,
+Unripe150,6.92,unripe,unripe,OK,
+Ripe160,9.87,unripe,ripe,Misclassified,
+Ripe226,22.21,under ripe,ripe,Misclassified,
+OverRipe60,3.5,unripe,over ripe,Misclassified,
+Unripe163,14.23,unripe,unripe,OK,
+Unripe128,16.64,unripe,unripe,OK,
+UnderRipe269,4.19,unripe,under ripe,Misclassified,
+Unripe136,21.96,under ripe,unripe,Misclassified,
+UnderRipe146,6.34,unripe,under ripe,Misclassified,
+UnderRipe22,12.89,unripe,under ripe,Misclassified,
+UnderRipe159,10.93,unripe,under ripe,Misclassified,
+OverRipe45,10.72,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe134,11.47,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe168,15.29,unripe,ripe,Misclassified,
+OverRipe57,12.23,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe21,11.41,unripe,unripe,OK,
+Ripe2,6.68,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe319,5.91,unripe,under ripe,Misclassified,
+UnderRipe298,10.05,unripe,under ripe,Misclassified,
+UnderRipe167,11.83,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe18,6.54,unripe,unripe,OK,
+Unripe84,4.78,unripe,unripe,OK,
+UnderRipe252,18.87,unripe,under ripe,Misclassified,
+OverRipe40,17.04,unripe,over ripe,Misclassified,
+Unripe103,3.28,unripe,unripe,OK,
+Unripe98,7.12,unripe,unripe,OK,
+Ripe70,11.52,unripe,ripe,Misclassified,
+Ripe1,5.1,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe48,8.9,unripe,ripe,Misclassified,
+Unripe145,14.36,unripe,unripe,OK,
+Ripe72,12.18,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe187,19.03,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe223,15.68,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+OverRipe42,15.5,unripe,over ripe,Misclassified,
+Ripe123,6.6,unripe,ripe,Misclassified,
+UnderRipe283,9.46,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe141,4.24,unripe,under ripe,Misclassified,
+Ripe28,17.98,unripe,ripe,Misclassified,
+UnderRipe229,9.91,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe113,10.09,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe203,14.36,unripe,ripe,Misclassified,
+Unripe123,11.13,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe136,12.91,unripe,under ripe,Misclassified,
+Ripe76,13.41,unripe,ripe,Misclassified,
+Unripe156,8.77,unripe,unripe,OK,
+Unripe46,5.69,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+OverRipe36,11.22,unripe,over ripe,Misclassified,
+UnderRipe241,6.94,unripe,under ripe,Misclassified,
+Ripe124,6.78,unripe,ripe,Misclassified,
+UnderRipe158,16.1,unripe,under ripe,Misclassified,
+UnderRipe67,5.41,unripe,under ripe,Misclassified,
+OverRipe35,8.45,unripe,over ripe,Misclassified,
+OverRipe39,17.23,unripe,over ripe,Misclassified,
+Ripe167,8.08,unripe,ripe,Misclassified,
+UnderRipe224,14.22,unripe,under ripe,Misclassified,
+UnderRipe10,5.09,unripe,under ripe,Misclassified,
+OverRipe47,4.82,unripe,over ripe,Misclassified,
+Unripe137,20.37,under ripe,unripe,Misclassified,
+Unripe102,16.08,unripe,unripe,OK,
+Ripe157,8.72,unripe,ripe,Misclassified,
+Ripe125,6.82,unripe,ripe,Misclassified,
+UnderRipe193,3.88,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe11,5.95,unripe,ripe,Misclassified,
+OverRipe56,12.34,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe60,5.7,unripe,under ripe,Misclassified,
+UnderRipe267,3.36,unripe,under ripe,Misclassified,
+OverRipe41,18.63,unripe,over ripe,Misclassified,
+Ripe100,14.32,unripe,ripe,Misclassified,
+UnderRipe301,10.82,unripe,under ripe,Misclassified,
+OverRipe48,4.67,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe213,14.51,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+OverRipe49,6.92,unripe,over ripe,Misclassified,
+UnderRipe294,13.69,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe178,20.66,under ripe,ripe,Misclassified,
+Unripe154,9.34,unripe,unripe,OK,
+UnderRipe279,14.96,unripe,under ripe,Misclassified,
+UnderRipe264,2.13,unripe,under ripe,Misclassified,
+Unripe44,5.38,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe166,9.9,unripe,unripe,OK,
+Ripe14,10.53,unripe,ripe,Misclassified,
+UnderRipe228,4.91,unripe,under ripe,Misclassified,
+UnderRipe331,6.76,unripe,under ripe,Misclassified,
+UnderRipe299,14.92,unripe,under ripe,Misclassified,
+OverRipe54,20.31,under ripe,over ripe,Misclassified,
+Unripe83,9.59,unripe,unripe,OK,
+UnderRipe271,8.92,unripe,under ripe,Misclassified,
+Unripe110,3.39,unripe,unripe,OK,
+UnderRipe153,14.41,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe41,7.81,unripe,unripe,OK,
+UnderRipe168,2.31,unripe,under ripe,Misclassified,
+UnderRipe118,14.58,unripe,under ripe,Misclassified,
+Unripe45,5.0,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe220,18.32,unripe,ripe,Misclassified,
+UnderRipe115,7.17,unripe,under ripe,Misclassified,
+UnderRipe214,17.18,unripe,under ripe,Misclassified,
+UnderRipe196,6.34,unripe,under ripe,Misclassified,
+Ripe214,13.07,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe240,4.74,unripe,under ripe,Misclassified,
+OverRipe46,12.1,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe61,11.73,unripe,ripe,Misclassified,
+UnderRipe194,5.4,unripe,under ripe,Misclassified,
+UnderRipe122,7.62,unripe,under ripe,Misclassified,
+Ripe97,6.94,unripe,ripe,Misclassified,
+UnderRipe148,6.37,unripe,under ripe,Misclassified,
+UnderRipe152,14.98,unripe,under ripe,Misclassified,
+Ripe46,4.57,unripe,ripe,Misclassified,
+Ripe197,12.79,unripe,ripe,Misclassified,
+Unripe170,6.84,unripe,unripe,OK,
+OverRipe32,12.4,unripe,over ripe,Misclassified,
+Ripe30,6.04,unripe,ripe,Misclassified,
+Ripe35,6.69,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe70,12.0,unripe,under ripe,Misclassified,
+Ripe144,4.04,unripe,ripe,Misclassified,
+UnderRipe82,9.67,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe313,11.18,unripe,under ripe,Misclassified,
+UnderRipe14,8.81,unripe,under ripe,Misclassified,
+OverRipe52,12.4,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe296,16.16,unripe,under ripe,Misclassified,
+UnderRipe262,25.41,under ripe,under ripe,OK,
+Unripe61,14.49,unripe,unripe,OK,
+Ripe74,15.35,unripe,ripe,Misclassified,
+UnderRipe323,6.06,unripe,under ripe,Misclassified,
+OverRipe58,10.62,unripe,over ripe,Misclassified,
+Ripe215,17.57,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe134,16.54,unripe,unripe,OK,
+Unripe108,12.93,unripe,unripe,OK,
+Unripe117,5.11,unripe,unripe,OK,
+Unripe125,11.67,unripe,unripe,OK,
+OverRipe51,6.95,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe136,10.75,unripe,ripe,Misclassified,
+OverRipe43,17.74,unripe,over ripe,Misclassified,
+UnderRipe324,10.06,unripe,under ripe,Misclassified,
+Ripe73,12.74,unripe,ripe,Misclassified,
+UnderRipe117,14.92,unripe,under ripe,Misclassified,
+Ripe134,7.47,unripe,ripe,Misclassified,
+Unripe105,6.3,unripe,unripe,OK,
+UnderRipe302,10.81,unripe,under ripe,Misclassified,
+UnderRipe311,14.92,unripe,under ripe,Misclassified,
+Ripe185,25.38,under ripe,ripe,Misclassified,
+UnderRipe150,14.45,unripe,under ripe,Misclassified,
+UnderRipe78,5.87,unripe,under ripe,Misclassified,
+Unripe148,5.71,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe30,14.93,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe133,10.58,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe188,28.36,under ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe119,14.17,unripe,under ripe,Misclassified,
+Unripe177,12.05,unripe,unripe,OK,
+Ripe206,13.85,unripe,ripe,Misclassified,
+Unripe158,8.1,unripe,unripe,OK,
+Ripe38,9.74,unripe,ripe,Misclassified,
+Ripe75,13.62,unripe,ripe,Misclassified,
+UnderRipe173,8.64,unripe,under ripe,Misclassified,
+Unripe114,10.93,unripe,unripe,OK,
+UnderRipe170,6.11,unripe,under ripe,Misclassified,
+UnderRipe226,16.27,unripe,under ripe,Misclassified,
+Ripe191,16.51,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe93,4.31,unripe,under ripe,Misclassified,
+Ripe63,5.78,unripe,ripe,Misclassified,
+Ripe62,7.59,unripe,ripe,Misclassified,
+Unripe140,9.51,unripe,unripe,OK,
+UnderRipe171,8.24,unripe,under ripe,Misclassified,
+OverRipe37,29.4,under ripe,over ripe,Misclassified,
+UnderRipe211,10.56,unripe,under ripe,Misclassified,
+Ripe94,11.51,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe31,12.31,unripe,under ripe,Misclassified,
+UnderRipe243,5.13,unripe,under ripe,Misclassified,
+Unripe104,5.59,unripe,unripe,OK,
+UnderRipe102,6.43,unripe,under ripe,Misclassified,
+OverRipe53,15.45,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+OverRipe59,13.94,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe198,6.2,unripe,under ripe,Misclassified,
+Ripe15,8.03,unripe,ripe,Misclassified,
+Unripe174,11.63,unripe,unripe,OK,
+Ripe228,23.01,under ripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe16,7.38,unripe,ripe,Misclassified,
+Unripe6,5.45,unripe,unripe,OK,
+UnderRipe220,15.4,unripe,under ripe,Misclassified,
+OverRipe34,9.07,unripe,over ripe,Misclassified,
+Ripe182,18.05,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+OverRipe50,10.48,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe222,10.77,unripe,ripe,Misclassified,
+Unripe118,7.56,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe85,7.49,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe27,9.22,unripe,unripe,OK,
+UnderRipe91,6.3,unripe,under ripe,Misclassified,
+Unripe67,15.36,unripe,unripe,OK,
+Ripe190,15.47,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe237,1.29,unripe,under ripe,Misclassified,
+Ripe95,7.42,unripe,ripe,Misclassified,
+Ripe87,3.24,unripe,ripe,Misclassified,
+UnderRipe16,3.36,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe160,11.89,unripe,under ripe,Misclassified,
+Ripe130,7.3,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe11,13.36,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe300,12.62,unripe,under ripe,Misclassified,
+OverRipe38,19.48,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe24,8.19,unripe,unripe,OK,
+UnderRipe27,10.58,unripe,under ripe,Misclassified,
+UnderRipe94,5.89,unripe,under ripe,Misclassified,
+Unripe13,9.66,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe145,5.64,unripe,under ripe,Misclassified,
+Ripe93,9.27,unripe,ripe,Misclassified,
+UnderRipe209,15.41,unripe,under ripe,Misclassified,
+OverRipe30,8.03,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe216,18.31,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe244,7.75,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe9,7.33,unripe,unripe,OK,
+UnderRipe97,11.98,unripe,under ripe,Misclassified,
+Unripe35,8.85,unripe,unripe,OK,
+Unripe159,11.83,unripe,unripe,OK,
+Ripe25,12.08,unripe,ripe,Misclassified,
+UnderRipe130,8.0,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe65,9.21,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe132,12.99,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe39,7.33,unripe,ripe,Misclassified,
+OverRipe33,16.07,unripe,over ripe,Misclassified,
+UnderRipe90,5.44,unripe,under ripe,Misclassified,
+Ripe204,13.3,unripe,ripe,Misclassified,
+OverRipe112,1.0,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Unripe80,20.61,under ripe,unripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe238,3.66,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe156,9.7,unripe,ripe,Misclassified,
+UnderRipe49,9.72,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe53,8.1,unripe,under ripe,Misclassified,
+UnderRipe26,13.48,unripe,under ripe,Misclassified,
+OverRipe69,17.89,unripe,over ripe,Misclassified,
+UnderRipe281,7.51,unripe,under ripe,Misclassified,
+Unripe73,13.98,unripe,unripe,OK,
+Unripe43,5.13,unripe,unripe,OK,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe131,9.89,unripe,ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+Ripe12,5.49,unripe,ripe,Misclassified,
+UnderRipe46,7.54,unripe,under ripe,Misclassified,
+OverRipe25,10.69,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe23,12.85,unripe,under ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe58,5.15,unripe,under ripe,Misclassified,
+Unripe85,7.86,unripe,unripe,OK,
+Ripe198,13.58,unripe,ripe,Misclassified,
+UnderRipe41,20.74,under ripe,under ripe,OK,
+OverRipe55,11.36,unripe,over ripe,Misclassified,almost the whole photo was taken as the bunch: the background could not be separated
+UnderRipe95,6.18,unripe,under ripe,Misclassified,
+Ripe212,10.01,unripe,ripe,Misclassified,
+UnderRipe147,6.88,unripe,under ripe,Misclassified,
+UnderRipe332,10.02,unripe,under ripe,Misclassified,
+Unripe97,5.42,unripe,unripe,OK,
