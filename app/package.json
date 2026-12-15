@@ -23,5 +23,9 @@
     "onnxruntime-web": "^1.31.1"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.13"
+  }
 }
