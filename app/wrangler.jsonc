@@ -1,0 +1,12 @@
+// Cloudflare Workers static-assets config for the FFB Ripeness Grader PWA.
+// No server code: Cloudflare just serves the built dist/ folder over HTTPS.
+// See ../docs/deploy-cloudflare.md for the dashboard steps.
+{
+  "name": "ffb-ripeness-grader",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths fall back to index.html, same as the service worker's navigateFallback.
+    "not_found_handling": "single-page-application"
+  }
+}
